@@ -1,0 +1,23 @@
+{
+ "id": "console-3d",
+ "name": "Early console 3D",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "A 320-pixel picture of chunky triangles, textures the size of stamps that bend and swim, corners that snap to the pixel grid, and fog that hides the end of the world.",
+ "motion": "Fifteen frames a second. The camera follows on a stiff arm; everything far away pops in all at once.",
+ "use": "Gaming nostalgia, late-night internet mood, horror, racing, jokes",
+ "dur": 5,
+ "palette": [
+  "#675765",
+  "#418137",
+  "#33304e",
+  "#a27468",
+  "#cc895f",
+  "#bb3c2a",
+  "#d7cebc"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #602 Early home-console 3D"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"console-3d\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A 320-pixel picture of chunky triangles, textures the size of stamps that bend and swim, corners that snap to the pixel grid, and fog that hides the end of the world.\nMotion: Fifteen frames a second. The camera follows on a stiff arm; everything far away pops in all at once.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,23 @@
+{
+ "id": "candlelight",
+ "name": "Candlelight chiaroscuro",
+ "family": "Paint",
+ "engine": "raymarched GLSL",
+ "look": "A dark room and one small flame. Warm light touches brass, clay and fruit, then falls off fast into brown black; edges are lost on the shadow side, with a varnish crackle.",
+ "motion": "Only the flame moves, so every shadow in the picture breathes with it. A slow push in and nothing else.",
+ "use": "Confession, prayer, old letters, history, festivals, food",
+ "dur": 5,
+ "palette": [
+  "#0a0300",
+  "#351203",
+  "#6f3009",
+  "#b64909",
+  "#e7d6b4",
+  "#e2a432",
+  "#dcb45f"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #340 Baroque chiaroscuro, #396 Dutch Golden Age still life, #568 Single practical lighting, #333 Renaissance"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"candlelight\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A dark room and one small flame. Warm light touches brass, clay and fruit, then falls off fast into brown black; edges are lost on the shadow side, with a varnish crackle.\nMotion: Only the flame moves, so every shadow in the picture breathes with it. A slow push in and nothing else.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

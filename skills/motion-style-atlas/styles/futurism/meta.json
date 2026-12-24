@@ -1,0 +1,23 @@
+{
+ "id": "futurism",
+ "name": "Futurist speed painting",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "The same vehicle or body repeated in overlapping phases, wheels turned into arcs, wedges of light and noise driving forward, dabbed paint in ochre, violet and steel.",
+ "motion": "Trails lead and lag the subject. Force lines sweep through every half second. The picture is never sharp in one place only.",
+ "use": "Speed, sport, traffic, city energy, music",
+ "dur": 4,
+ "palette": [
+  "#604950",
+  "#a0967b",
+  "#8d754b",
+  "#352742",
+  "#beb692",
+  "#7a6c6f",
+  "#bfae46"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #382 Futurism"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"futurism\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: The same vehicle or body repeated in overlapping phases, wheels turned into arcs, wedges of light and noise driving forward, dabbed paint in ochre, violet and steel.\nMotion: Trails lead and lag the subject. Force lines sweep through every half second. The picture is never sharp in one place only.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

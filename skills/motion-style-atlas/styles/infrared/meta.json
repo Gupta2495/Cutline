@@ -1,0 +1,23 @@
+{
+ "id": "infrared",
+ "name": "Infrared photograph",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "Leaves and grass burn white, the sky drops to near black, clouds stand out like marble, soft glow around foliage and a fine grain.",
+ "motion": "Clouds race while the land holds still. A slow push in; wind passes through the white leaves.",
+ "use": "Dreams, memory, places without people, music films",
+ "dur": 5,
+ "palette": [
+  "#cfc7bc",
+  "#b2aba2",
+  "#050505",
+  "#898681",
+  "#ebe2d5",
+  "#585756",
+  "#2e2e2e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #572 Reflected infrared photography, #504 High-key black-and-white photography"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"infrared\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Leaves and grass burn white, the sky drops to near black, clouds stand out like marble, soft glow around foliage and a fine grain.\nMotion: Clouds race while the land holds still. A slow push in; wind passes through the white leaves.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "technicolor",
+ "name": "Three-strip musical",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "Studio stage with a painted sunset, a wide white staircase, satin curtains and dancers in one colour each; lipstick reds, emerald and butter yellow, soft bloom.",
+ "motion": "Crane up as the chorus steps in canon. Umbrellas or skirts open like flowers on the beat, then everyone holds the pose.",
+ "use": "Songs, weddings, celebrations, love letters to cinema",
+ "dur": 5,
+ "palette": [
+  "#790912",
+  "#c66166",
+  "#da9c9b",
+  "#e4dfcc",
+  "#6c3974",
+  "#e0ba13",
+  "#119d50"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #257 Golden Age Hollywood musical, #264 Three-strip Technicolor",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): technicolor"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"technicolor\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Studio stage with a painted sunset, a wide white staircase, satin curtains and dancers in one colour each; lipstick reds, emerald and butter yellow, soft bloom.\nMotion: Crane up as the chorus steps in canon. Umbrellas or skirts open like flowers on the beat, then everyone holds the pose.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

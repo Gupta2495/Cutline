@@ -1,0 +1,796 @@
+{
+"claymation": {
+"cpp": [
+192,
+370
+]
+},
+"soap-film": {
+"cpp": [
+59,
+287,
+469,
+581
+]
+},
+"film-noir": {
+"cpp": [
+250,
+568
+]
+},
+"lowpoly-island": {
+"cpp": [
+227,
+535,
+601
+],
+"lemo": [
+"lowpoly-island"
+]
+},
+"tilt-shift": {
+"cpp": [
+241,
+271,
+612
+],
+"lemo": [
+"tilt-shift"
+]
+},
+"voxel-world": {
+"cpp": [
+234
+]
+},
+"origami": {
+"cpp": [
+217,
+279
+]
+},
+"cubism": {
+"cpp": [
+361
+]
+},
+"cel-anime": {
+"cpp": [
+136,
+475,
+489,
+519,
+529,
+530,
+592,
+593
+]
+},
+"rubber-hose": {
+"cpp": [
+433,
+549
+]
+},
+"ascii-terminal": {
+"cpp": [
+533
+]
+},
+"onebit-dither": {
+"cpp": [
+534
+]
+},
+"code-rain": {
+"cpp": [
+510
+]
+},
+"lidar": {
+"cpp": [
+476,
+512
+]
+},
+"attractor": {
+"cpp": [
+164,
+554
+]
+},
+"caustics": {
+"cpp": [
+86,
+98,
+278
+]
+},
+"ocean": {
+"cpp": [
+71,
+143
+]
+},
+"cloud-tank": {
+"cpp": [
+187,
+374,
+587
+]
+},
+"moire": {
+"cpp": [
+253,
+280,
+294,
+327
+]
+},
+"double-exposure": {
+"cpp": [
+621
+]
+},
+"neon-street": {
+"cpp": [
+341,
+503,
+566
+]
+},
+"marble-sculpture": {
+"cpp": [
+26,
+28,
+58
+]
+},
+"product-packshot": {
+"cpp": [
+506,
+528,
+603,
+613,
+614,
+618,
+622
+],
+"cut": [
+"121"
+]
+},
+"glass-product": {
+"cpp": [
+62,
+330,
+586
+]
+},
+"mosaic": {
+"cpp": [
+26,
+114
+]
+},
+"stained-glass": {
+"cpp": [
+9,
+62
+]
+},
+"ink-wash": {
+"cpp": [
+596
+]
+},
+"watercolor": {
+"cpp": [
+550
+]
+},
+"impasto": {
+"cpp": [
+354
+]
+},
+"scratch-film": {
+"cpp": [
+481
+]
+},
+"vhs": {
+"cpp": [
+425,
+481
+]
+},
+"synthwave": {
+"cpp": [
+425
+]
+},
+"flow-field": {
+"cpp": [
+14,
+336,
+565
+]
+},
+"fireflies": {
+"cpp": [
+394,
+450,
+464
+]
+},
+"xray": {
+"cpp": [
+52,
+154
+]
+},
+"thermal": {
+"cpp": [
+40
+]
+},
+"microscope": {
+"cpp": [
+69,
+78,
+561
+]
+},
+"radar": {
+"cpp": [
+140,
+562
+]
+},
+"crystal": {
+"cpp": [
+57,
+69,
+276,
+350
+]
+},
+"topo-contour": {
+"cpp": [
+105,
+210,
+217,
+353
+]
+},
+"wood-marquetry": {
+"cpp": [
+1,
+77
+]
+},
+"brass-repousse": {
+"cpp": [
+16,
+18,
+20,
+175,
+423
+]
+},
+"sandstone-relief": {
+"cpp": [
+65,
+67,
+182
+]
+},
+"embroidery": {
+"cpp": [
+118,
+251
+]
+},
+"silk-cloth": {
+"cpp": [
+43,
+111,
+132
+]
+},
+"knit": {
+"cpp": [
+10,
+13,
+265
+]
+},
+"felt": {
+"cpp": [
+14
+]
+},
+"collage": {
+"cpp": [
+368,
+453
+]
+},
+"papercut-layers": {
+"cpp": [
+39,
+171
+]
+},
+"papercut-red": {
+"cpp": [
+578
+]
+},
+"paper-lightbox": {
+"cpp": [
+97,
+163
+]
+},
+"quilling": {
+"cpp": [
+209,
+226
+]
+},
+"popup-book": {
+"cpp": [
+308,
+416,
+609
+],
+"cut": [
+"124"
+]
+},
+"shadow-puppet": {
+"cpp": [
+137,
+261
+]
+},
+"sand-animation": {
+"cpp": [
+139,
+343,
+364,
+422,
+545
+]
+},
+"liquid-blobs": {
+"cpp": [
+236,
+420,
+462
+]
+},
+"one-line": {
+"cpp": [
+218,
+424
+]
+},
+"newspaper": {
+"cpp": [
+298
+]
+},
+"duotone": {
+"cpp": [
+594
+]
+},
+"halftone-pop": {
+"cpp": [
+54
+]
+},
+"linocut": {
+"cpp": [
+172
+]
+},
+"engraving": {
+"cpp": [
+172
+]
+},
+"travel-poster": {
+"cpp": [
+599
+]
+},
+"art-deco": {
+"cpp": [
+267,
+358
+]
+},
+"constructivist": {
+"cpp": [
+382
+]
+},
+"exploded-view": {
+"cpp": [
+252,
+273
+]
+},
+"toon-3d": {
+"cpp": [
+482,
+501,
+518,
+520,
+531,
+546,
+547,
+548
+]
+},
+"wooden-toy": {
+"cpp": [
+129,
+377,
+532
+]
+},
+"white-model": {
+"cpp": [
+243,
+600,
+603
+]
+},
+"cutaway-room": {
+"cpp": [
+597
+],
+"cut": [
+"85"
+]
+},
+"risograph": {
+"cpp": [
+417
+]
+},
+"blue-pottery": {
+"cpp": [
+60
+]
+},
+"slit-scan": {
+"cpp": [
+133,
+366,
+488
+]
+},
+"grain-gradient": {
+"cpp": [
+508
+]
+},
+"silent-film": {
+"cpp": [
+334
+],
+"lemo": [
+"city-symphony"
+]
+},
+"card-shuffle": {
+"cpp": [
+620
+]
+},
+"telestrator": {
+"cpp": [
+348,
+560
+],
+"lemo": [
+"telestrator"
+]
+},
+"swiss-grid": {
+"cpp": [
+559
+]
+},
+"launch-film": {
+"cpp": [
+560
+]
+},
+"cinematic-title": {
+"cpp": [
+355,
+570,
+582,
+583
+],
+"cut": [
+"10"
+]
+},
+"infrared": {
+"cpp": [
+432,
+504
+]
+},
+"strobe-motion": {
+"cpp": [
+72,
+122,
+126,
+188,
+290
+]
+},
+"light-painting": {
+"cpp": [
+156,
+470
+]
+},
+"lenticular": {
+"cpp": [
+85,
+604
+]
+},
+"schlieren": {
+"cpp": [
+149,
+161,
+255,
+301
+]
+},
+"concrete": {
+"cpp": [
+262,
+314,
+359,
+413,
+458
+]
+},
+"candlelight": {
+"cpp": [
+56,
+94,
+285,
+333,
+389,
+588
+]
+},
+"technicolor": {
+"cpp": [
+169
+]
+},
+"art-nouveau": {
+"cpp": [
+410
+]
+},
+"lacquer": {
+"cpp": [
+59
+]
+},
+"patchwork": {
+"cpp": [
+405
+]
+},
+"kente": {
+"cpp": [
+391
+]
+},
+"fauvism": {
+"cpp": [
+452,
+494
+]
+},
+"dream-objects": {
+"cpp": [
+151,
+311,
+360
+]
+},
+"expressionist-set": {
+"cpp": [
+170,
+445
+]
+},
+"console-3d": {
+"cpp": [
+603
+]
+},
+"truck-art": {
+"cpp": [
+494
+]
+},
+"pattachitra": {
+"cpp": [
+480
+]
+},
+"gear-train": {
+"cpp": [
+223,
+400
+]
+},
+"print-layers": {
+"cpp": [
+320
+]
+},
+"pin-screen": {
+"cpp": [
+41
+]
+},
+"gallery-walk": {
+"cpp": [
+359,
+418
+]
+},
+"page-turn": {
+"cpp": [
+24
+]
+},
+"domino-run": {
+"cpp": [
+477
+]
+},
+"satellite": {
+"cpp": [
+492,
+615
+]
+},
+"neon-tubes": {
+"cpp": [
+484,
+513
+]
+},
+"led-wall": {
+"cpp": [
+393,
+513
+]
+},
+"mandana": {
+"cpp": [
+65,
+144
+]
+},
+"block-print": {
+"cpp": [
+204,
+277
+]
+},
+"inflatable-type": {
+"cpp": [
+295,
+498
+]
+},
+"clockwork": {
+"cpp": [
+19,
+378
+]
+},
+"particle-net": {
+"cpp": [
+184
+]
+},
+"news-package": {
+"lemo": [
+"caption-news",
+"news-package"
+],
+"cut": [
+"88"
+]
+},
+"quiz-card": {
+"lemo": [
+"game-show"
+],
+"cut": [
+"69",
+"75"
+]
+},
+"film-countdown": {
+"lemo": [
+"countdown"
+]
+},
+"karaoke-caption": {
+"cut": [
+"2",
+"63"
+]
+},
+"split-screen": {
+"cut": [
+"18"
+]
+},
+"flat-vector": {
+"cut": [
+"31",
+"108"
+]
+},
+"vinyl-mascot": {
+"cut": [
+"40"
+]
+},
+"pictogram": {
+"cut": [
+"87"
+]
+},
+"visual-investigation": {
+"cut": [
+"120"
+]
+},
+"stagger-grid": {
+"cut": [
+"102",
+"103"
+]
+},
+"flat-cosmos": {
+"cut": [
+"127"
+]
+},
+"manual-art": {
+"cut": [
+"86"
+]
+},
+"comic-panels": {
+"cut": [
+"70"
+]
+}
+}

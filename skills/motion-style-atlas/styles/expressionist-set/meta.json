@@ -1,0 +1,24 @@
+{
+ "id": "expressionist-set",
+ "name": "Expressionist film set",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "A painted street where nothing is straight. Shards of light and shadow are brushed on the walls, windows are crooked, and the frame is tinted tobacco or blue.",
+ "motion": "Hold the set still and move only the light. The shadow arrives before the person, grows, and climbs the wall.",
+ "use": "Dread, dreams, folk horror, guilt, stylised history",
+ "dur": 5,
+ "palette": [
+  "#090e1c",
+  "#222d3c",
+  "#3f4e60",
+  "#5b6e84",
+  "#8ca9c3",
+  "#728aa2",
+  "#a7c8e5"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #439 German Expressionist cinema, #340 Baroque chiaroscuro, #445 Expressionism",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): film-noir"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"expressionist-set\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A painted street where nothing is straight. Shards of light and shadow are brushed on the walls, windows are crooked, and the frame is tinted tobacco or blue.\nMotion: Hold the set still and move only the light. The shadow arrives before the person, grows, and climbs the wall.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

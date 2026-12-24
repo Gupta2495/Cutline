@@ -1,0 +1,23 @@
+{
+ "id": "strobe-motion",
+ "name": "Strobe motion study",
+ "family": "Science",
+ "engine": "canvas + GLSL",
+ "look": "Black studio, one figure lit from the side, every phase of a jump or throw kept on the same frame, joints joined by thin light lines over a measuring grid.",
+ "motion": "Flash, flash, flash: poses appear one at a time and stay. Then the curve through the joints draws itself, and the last pose lands.",
+ "use": "Sport, dance, physics of movement, body stories, craft skills",
+ "dur": 4.5,
+ "palette": [
+  "#07080a",
+  "#1e2126",
+  "#8d939a",
+  "#aeb1b3",
+  "#6b7580",
+  "#464f5d",
+  "#cbcdcf"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #119 Chronophotographic ranks, #385 Stroboscopic whirl"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"strobe-motion\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Black studio, one figure lit from the side, every phase of a jump or throw kept on the same frame, joints joined by thin light lines over a measuring grid.\nMotion: Flash, flash, flash: poses appear one at a time and stay. Then the curve through the joints draws itself, and the last pose lands.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

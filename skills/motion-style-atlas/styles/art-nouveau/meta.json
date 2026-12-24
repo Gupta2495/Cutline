@@ -1,0 +1,23 @@
+{
+ "id": "art-nouveau",
+ "name": "Art Nouveau",
+ "family": "Graphic",
+ "engine": "canvas + GLSL",
+ "look": "Long curving stems that whip back on themselves, a round halo behind the subject, muted olive, plum and old gold, thick outer contour and thin inner line.",
+ "motion": "Stems grow in one slow breath, curling at the tip before the flower opens. Hair, smoke and water follow the same curve.",
+ "use": "Perfume, jewellery, tea, theatre, invitations, spring",
+ "dur": 5,
+ "palette": [
+  "#d6bf8e",
+  "#536948",
+  "#c0ab7f",
+  "#353129",
+  "#68495c",
+  "#927d4f",
+  "#b88d46"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #169 Art Nouveau, #410 Symbolism"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"art-nouveau\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Long curving stems that whip back on themselves, a round halo behind the subject, muted olive, plum and old gold, thick outer contour and thin inner line.\nMotion: Stems grow in one slow breath, curling at the tip before the flower opens. Hair, smoke and water follow the same curve.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

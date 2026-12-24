@@ -1,0 +1,23 @@
+{
+ "id": "lacquer",
+ "name": "Lacquer and eggshell",
+ "family": "Craft",
+ "engine": "canvas + GLSL",
+ "look": "Deep black and red lacquer polished like water, with white areas built from crushed eggshell and gold leaf rubbed through in patches.",
+ "motion": "Move the light, not the object: a slow sheen crosses the panel and gold appears where it passes. The subject glides under the surface.",
+ "use": "Luxury, night stories, Asia, tea, craft, chapter cards",
+ "dur": 5,
+ "palette": [
+  "#2c0908",
+  "#9c8a46",
+  "#aa3014",
+  "#79622c",
+  "#5c3112",
+  "#a79f7e",
+  "#c3c0b7"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #349 Vietnamese lacquer painting, #186 Spirits in wet lacquer, #356 Filipino capiz shell windows"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"lacquer\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Deep black and red lacquer polished like water, with white areas built from crushed eggshell and gold leaf rubbed through in patches.\nMotion: Move the light, not the object: a slow sheen crosses the panel and gold appears where it passes. The subject glides under the surface.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

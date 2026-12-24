@@ -1,0 +1,23 @@
+{
+ "id": "kente",
+ "name": "Kente strip weave",
+ "family": "Textile",
+ "engine": "canvas + GLSL",
+ "look": "Narrow silk strips side by side. Blocks of warp stripes alternate with dense geometric weft: steps, zigzags and checks in gold, green, red and black.",
+ "motion": "Each strip weaves itself upward row by row at its own pace, then the whole cloth ripples once.",
+ "use": "Celebration, graduation, African stories, music, bold patterns",
+ "dur": 5,
+ "palette": [
+  "#1e1318",
+  "#aa982b",
+  "#7e7326",
+  "#af3532",
+  "#ccbc3b",
+  "#613220",
+  "#178c5c"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #391 Ghanaian kente weaving"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"kente\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Narrow silk strips side by side. Blocks of warp stripes alternate with dense geometric weft: steps, zigzags and checks in gold, green, red and black.\nMotion: Each strip weaves itself upward row by row at its own pace, then the whole cloth ripples once.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,23 @@
+{
+ "id": "dream-objects",
+ "name": "Surreal dreamscape",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "A smooth empty plain under a clean sky. A door stands alone and opens on the sea, a boat rests on a cloud, stairs stop in mid-air, and every object throws one long shadow.",
+ "motion": "Everything floats at a different slow speed, and one impossible thing happens calmly: the door opens and the tide comes out.",
+ "use": "Dreams, poetry, psychology, songs, brand riddles",
+ "dur": 6,
+ "palette": [
+  "#4e8991",
+  "#275571",
+  "#9ab2ac",
+  "#dfd5b6",
+  "#cb9855",
+  "#6f381c",
+  "#9b6645"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #375 Surrealism, #368 Dada"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"dream-objects\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A smooth empty plain under a clean sky. A door stands alone and opens on the sea, a boat rests on a cloud, stairs stop in mid-air, and every object throws one long shadow.\nMotion: Everything floats at a different slow speed, and one impossible thing happens calmly: the door opens and the tide comes out.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

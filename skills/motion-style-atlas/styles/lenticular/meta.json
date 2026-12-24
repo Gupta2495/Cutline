@@ -1,0 +1,23 @@
+{
+ "id": "lenticular",
+ "name": "Lenticular flip card",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "A glossy card with fine vertical ridges. Two pictures are sliced together, so at the turning point stripes of both show at once with a slight rainbow edge.",
+ "motion": "Tilt the card slowly left and right. The change sweeps across like a blind opening, never as a cut.",
+ "use": "Before and after, day and night, truth and rumour, toys",
+ "dur": 5,
+ "palette": [
+  "#afa8a0",
+  "#837e77",
+  "#dbce63",
+  "#7377a1",
+  "#69b99f",
+  "#c7c2c7",
+  "#91c2c7"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #604 Lenticular 3D print"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"lenticular\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A glossy card with fine vertical ridges. Two pictures are sliced together, so at the turning point stripes of both show at once with a slight rainbow edge.\nMotion: Tilt the card slowly left and right. The change sweeps across like a blind opening, never as a cut.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

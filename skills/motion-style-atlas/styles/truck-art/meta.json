@@ -1,0 +1,21 @@
+{
+ "id": "truck-art",
+ "name": "Truck art",
+ "family": "Culture",
+ "engine": "canvas + GLSL",
+ "look": "Glossy enamel in orange, pink, green and blue, petals blended in one brush load, drop-shadow lettering, painted birds, reflectors and black tassels.",
+ "motion": "The whole panel rattles like an engine at idle. Lettering pops on, petals open, lamps blink and tassels swing late.",
+ "use": "Road trips, food, humour, small business, India city stories",
+ "dur": 5,
+ "palette": [
+  "#178388",
+  "#93216a",
+  "#96722f",
+  "#bdb137",
+  "#a4618e",
+  "#211617",
+  "#ada59f"
+ ],
+ "sources": [],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"truck-art\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Glossy enamel in orange, pink, green and blue, petals blended in one brush load, drop-shadow lettering, painted birds, reflectors and black tassels.\nMotion: The whole panel rattles like an engine at idle. Lettering pops on, petals open, lamps blink and tassels swing late.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -34,8 +34,8 @@ Thirteen lines per voice: five longer ones with a number, a price, a date, a sto
 
 | Voice | Words the checker heard wrong | What went wrong | Number and price | Verdict |
 | --- | --- | --- | --- | --- |
-| Supertonic F1 (female) | 2 | कुएँ, बारिश | right | Clearest of the test. First choice for Hindi |
-| Supertonic M1 (male) | 1 or 2 | कुएँ | right | As clear, and slower to make than the small voices |
+| Supertonic M1 (male) | 1 | कुएँ | right | Fewest mistakes of all. First choice for a male voice |
+| Supertonic F1 (female) | 2 | कुएँ, बारिश | right | First choice for a female voice |
 | Piper rohan (male) | 3 | टोकरी, बारिश, राजा ने मंत्री ran together | right | Best small voice. Check its data licence |
 | Piper priyamvada (female) | about 7 | ढलते, गोपू तेरी पतंग | right | Good on long lines, weak on names. Not for paid work |
 | Piper pratham (male, 5 lines only) | about 4 | नर्मदा के किनारे सूरज निकलते | right | Fine for drafts. Not for paid work |

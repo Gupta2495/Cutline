@@ -14,6 +14,7 @@ styles/<id>/STYLE.md     look, motion rule, palette, knobs, prompt, sources
 styles/<id>/sheet.jpg    wide and vertical frames, five moments, palette
 styles/<id>/clip.mp4     the sample
 references/styles.md     one line per style, by family
+references/coverage.md   which style covers which idea from the source collections
 references/engine.md     drawing helpers, shader helpers, how to add a style
 references/film.md       beats, rhythm, joining shots, launch films, sound
 tools/check.mjs          measures a finished film: shots, stillness, loudness

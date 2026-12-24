@@ -1,0 +1,23 @@
+{
+ "id": "concrete",
+ "name": "Raw concrete",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "Huge raw concrete forms with timber board marks, tie holes and rain stains, hard sunlight cutting through a slot, one small person for scale.",
+ "motion": "The building never moves. The sun does: shadows slide a whole day in five seconds while the camera drifts a hand’s width.",
+ "use": "Architecture, power, silence, city history, serious titles",
+ "dur": 5,
+ "palette": [
+  "#131416",
+  "#a79f92",
+  "#968c7e",
+  "#bdb2a2",
+  "#2e3036",
+  "#597388",
+  "#73685d"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #190 Brutalism, #243 Concrete tide, #210 Contours of sunlight"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"concrete\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Huge raw concrete forms with timber board marks, tie holes and rain stains, hard sunlight cutting through a slot, one small person for scale.\nMotion: The building never moves. The sun does: shadows slide a whole day in five seconds while the camera drifts a hand’s width.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

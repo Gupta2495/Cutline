@@ -1,4 +1,4 @@
-# 181 styles
+# 201 styles
 
 ## Print
 
@@ -10,6 +10,7 @@
 | [`gold-foil`](../styles/gold-foil/STYLE.md) | Gold foil stamp | Weddings, premium invites, title cards, awards | canvas + GLSL |
 | [`halftone-pop`](../styles/halftone-pop/STYLE.md) | Halftone pop art | Punchlines, reactions, product drops, comic panels | canvas + GLSL |
 | [`stipple`](../styles/stipple/STYLE.md) | Ink stipple | Scientific illustration, tattoo-like portraits, quiet nature pieces | canvas |
+| [`lenticular`](../styles/lenticular/STYLE.md) | Lenticular flip card | Before and after, day and night, truth and rumour, toys | canvas + GLSL |
 | [`linocut`](../styles/linocut/STYLE.md) | Linocut woodblock | Folk tales, history, protest and harvest themes, book covers | canvas + GLSL |
 | [`newspaper`](../styles/newspaper/STYLE.md) | Newspaper print | History, breaking news, evidence, period pieces | canvas + GLSL |
 | [`risograph`](../styles/risograph/STYLE.md) | Risograph | Event posters, indie music, zines, playful explainers | canvas + GLSL |
@@ -21,12 +22,16 @@
 
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
+| [`candlelight`](../styles/candlelight/STYLE.md) | Candlelight chiaroscuro | Confession, prayer, old letters, history, festivals, food | raymarched GLSL |
 | [`charcoal`](../styles/charcoal/STYLE.md) | Charcoal smudge | Memory, grief, struggle, documentary portraits | canvas + GLSL |
 | [`colored-pencil`](../styles/colored-pencil/STYLE.md) | Coloured pencil | Nature facts, school science, gentle explainers | canvas + GLSL |
 | [`cubism`](../styles/cubism/STYLE.md) | Cubism | Identity, portraits, music, inner conflict | canvas + GLSL |
+| [`fauvism`](../styles/fauvism/STYLE.md) | Fauvism | Travel, joy, summer, food, music, artist stories | canvas + GLSL |
+| [`futurism`](../styles/futurism/STYLE.md) | Futurist speed painting | Speed, sport, traffic, city energy, music | canvas + GLSL |
 | [`impasto`](../styles/impasto/STYLE.md) | Impasto oil | Emotional history, poetry, sunrise and storm scenes | canvas + GLSL |
 | [`ink-wash`](../styles/ink-wash/STYLE.md) | Ink wash | Poetry, meditation, legends, rivers and mist | canvas + GLSL |
 | [`pointillism`](../styles/pointillism/STYLE.md) | Pointillism | Sunlight on water, gardens, slow mornings | canvas + GLSL |
+| [`dream-objects`](../styles/dream-objects/STYLE.md) | Surreal dreamscape | Dreams, poetry, psychology, songs, brand riddles | canvas + GLSL |
 | [`watercolor`](../styles/watercolor/STYLE.md) | Watercolour wash | Storybooks, travel, monsoon, gentle narration | canvas + GLSL |
 | [`crayon`](../styles/crayon/STYLE.md) | Wax crayon | Children’s stories, preschool rhymes, first-person kid narration | canvas + GLSL |
 
@@ -55,8 +60,11 @@
 | [`madhubani`](../styles/madhubani/STYLE.md) | Madhubani | Folk legends, nature, women’s art, festivals | canvas + GLSL |
 | [`mandana`](../styles/mandana/STYLE.md) | Mandana wall art | Malwa and Rajasthan stories, Diwali, episode frames | canvas + GLSL |
 | [`pahari-miniature`](../styles/pahari-miniature/STYLE.md) | Pahari miniature | Krishna stories, court history, love poems, Puranic tales | canvas + GLSL |
+| [`pattachitra`](../styles/pattachitra/STYLE.md) | Pattachitra | Mythology, temple stories, Odisha, festivals, scroll storytelling | canvas + GLSL |
 | [`rangoli`](../styles/rangoli/STYLE.md) | Rangoli | Diwali, Pongal, weddings, greetings, countdowns | canvas + GLSL |
 | [`shadow-puppet`](../styles/shadow-puppet/STYLE.md) | Shadow puppet theatre | Ramayana and Mahabharata episodes, battles, night stories | canvas + GLSL |
+| [`truck-art`](../styles/truck-art/STYLE.md) | Truck art | Road trips, food, humour, small business, India city stories | canvas + GLSL |
+| [`warli`](../styles/warli/STYLE.md) | Warli | Village life, harvest, community, farming, counting stories | canvas + GLSL |
 | [`parchment-folk`](../styles/parchment-folk/STYLE.md) | Warm parchment (Pandora Box C) | Food, farming, places, history told with a local character | canvas + GLSL |
 
 ## Craft
@@ -64,6 +72,7 @@
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
 | [`brass-repousse`](../styles/brass-repousse/STYLE.md) | Hammered brass | Royal history, awards, festival metalware, titles | canvas + GLSL |
+| [`lacquer`](../styles/lacquer/STYLE.md) | Lacquer and eggshell | Luxury, night stories, Asia, tea, craft, chapter cards | canvas + GLSL |
 | [`plasticine`](../styles/plasticine/STYLE.md) | Plasticine relief | Kids’ rhymes, playful explainers, food | canvas + GLSL |
 | [`sandstone-relief`](../styles/sandstone-relief/STYLE.md) | Sandstone relief | Temples, forts, archaeology, epics | canvas + GLSL |
 | [`stained-glass`](../styles/stained-glass/STYLE.md) | Stained glass | Devotional, festive and legend sequences | canvas + GLSL |
@@ -76,7 +85,9 @@
 | --- | --- | --- | --- |
 | [`cross-stitch`](../styles/cross-stitch/STYLE.md) | Cross-stitch | Kids, home, festival greetings, craft brands | canvas + GLSL |
 | [`silk-cloth`](../styles/silk-cloth/STYLE.md) | Flowing silk | Saris, luxury, dance, title backgrounds | canvas + GLSL |
+| [`kente`](../styles/kente/STYLE.md) | Kente strip weave | Celebration, graduation, African stories, music, bold patterns | canvas + GLSL |
 | [`knit`](../styles/knit/STYLE.md) | Knitted wool | Winter, home, gifts, cosy seasonal posts | canvas + GLSL |
+| [`patchwork`](../styles/patchwork/STYLE.md) | Patchwork quilt | Home, grandmothers, memory, family history, winter, charity | canvas + GLSL |
 | [`embroidery`](../styles/embroidery/STYLE.md) | Silk embroidery | Weddings, textile heritage, fashion, invitations | canvas + GLSL |
 | [`felt`](../styles/felt/STYLE.md) | Wool felt | Preschool, lullabies, cosy product stories | canvas + GLSL |
 
@@ -98,6 +109,7 @@
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
 | [`art-deco`](../styles/art-deco/STYLE.md) | Art Deco | Cinema, hotels, awards, jewellery, vintage city stories | canvas + GLSL |
+| [`art-nouveau`](../styles/art-nouveau/STYLE.md) | Art Nouveau | Perfume, jewellery, tea, theatre, invitations, spring | canvas + GLSL |
 | [`bauhaus`](../styles/bauhaus/STYLE.md) | Bauhaus shapes | Brand idents, loops, title cards, music | canvas + GLSL |
 | [`card-shuffle`](../styles/card-shuffle/STYLE.md) | Card deck shuffle | Lists, features, tips, choices, event line-ups | anime.js |
 | [`constructivist`](../styles/constructivist/STYLE.md) | Constructivist poster | Manifestos, labour, sport, industry, bold hooks | canvas + GLSL |
@@ -150,6 +162,7 @@
 | [`code-rain`](../styles/code-rain/STYLE.md) | Code rain | Hacking, language, AI, data, big reveals | canvas + GLSL |
 | [`dark-keynote`](../styles/dark-keynote/STYLE.md) | Dark tech keynote | Product launches, premium tech, chapter breaks | raymarched GLSL |
 | [`glitch`](../styles/glitch/STYLE.md) | Digital glitch | Tension, tech failure, reveals, transitions | canvas + GLSL |
+| [`console-3d`](../styles/console-3d/STYLE.md) | Early console 3D | Gaming nostalgia, late-night internet mood, horror, racing, jokes | canvas + GLSL |
 | [`glass-ui`](../styles/glass-ui/STYLE.md) | Frosted glass interface | Assistants, weather, health, OS-style product films | canvas + GLSL |
 | [`hologram-hud`](../styles/hologram-hud/STYLE.md) | Hologram HUD | Future tech, briefings, games, product internals | canvas + GLSL |
 | [`led-wall`](../styles/led-wall/STYLE.md) | LED dot board | Stations, scores, tickers, event signage | canvas + GLSL |
@@ -163,11 +176,13 @@
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
 | [`double-exposure`](../styles/double-exposure/STYLE.md) | Double exposure | Portraits, documentaries, memory, title sequences | canvas + GLSL |
+| [`expressionist-set`](../styles/expressionist-set/STYLE.md) | Expressionist film set | Dread, dreams, folk horror, guilt, stylised history | canvas + GLSL |
 | [`film-noir`](../styles/film-noir/STYLE.md) | Film noir | Crime, investigations, confession, parody | canvas + GLSL |
 | [`groovy-70s`](../styles/groovy-70s/STYLE.md) | Groovy seventies | Music, food, nostalgia, summer | canvas + GLSL |
 | [`scratch-film`](../styles/scratch-film/STYLE.md) | Scratch film | Jazz, punk, energy, transitions, credits | canvas + GLSL |
 | [`silent-film`](../styles/silent-film/STYLE.md) | Silent film | Comedy, history, romance, parody | canvas + GLSL |
 | [`synthwave`](../styles/synthwave/STYLE.md) | Synthwave | Tech nostalgia, music, gaming, night drives | canvas + GLSL |
+| [`technicolor`](../styles/technicolor/STYLE.md) | Three-strip musical | Songs, weddings, celebrations, love letters to cinema | canvas + GLSL |
 | [`vaporwave`](../styles/vaporwave/STYLE.md) | Vaporwave | Irony, music, internet nostalgia, malls and sunsets | canvas + GLSL |
 | [`vhs`](../styles/vhs/STYLE.md) | VHS tape | Family memory, nineties, horror, music videos | canvas + GLSL |
 | [`y2k-chrome`](../styles/y2k-chrome/STYLE.md) | Y2K liquid chrome | Fashion, music, beauty, tech throwbacks | canvas + GLSL |
@@ -190,7 +205,9 @@
 | [`fireworks`](../styles/fireworks/STYLE.md) | Fireworks | Diwali, New Year, launches, finales | canvas + GLSL |
 | [`flow-field`](../styles/flow-field/STYLE.md) | Flow field | Wind, migration, markets, music visuals | canvas + GLSL |
 | [`grain-gradient`](../styles/grain-gradient/STYLE.md) | Grainy gradient | Backgrounds, meditation, music, premium openers | canvas + GLSL |
+| [`infrared`](../styles/infrared/STYLE.md) | Infrared photograph | Dreams, memory, places without people, music films | canvas + GLSL |
 | [`cloud-tank`](../styles/cloud-tank/STYLE.md) | Ink in water | Titles, creation myths, mood, mystery | canvas + GLSL |
+| [`light-painting`](../styles/light-painting/STYLE.md) | Light painting | Wishes, festivals, signatures, music, night reveals | canvas + GLSL |
 | [`caustics`](../styles/caustics/STYLE.md) | Light through water | Summer, spas, sea life, calm titles | canvas + GLSL |
 | [`moire`](../styles/moire/STYLE.md) | Moiré interference | Music, science, tension, abstract loops, posters | canvas + GLSL |
 | [`neon-tubes`](../styles/neon-tubes/STYLE.md) | Neon tubes | Night food, music, street stories, hooks | canvas + GLSL |
@@ -219,6 +236,7 @@
 | [`ocean`](../styles/ocean/STYLE.md) | Procedural ocean | Epics, monsoon, trade, calm openers | GLSL |
 | [`product-packshot`](../styles/product-packshot/STYLE.md) | Product packshot | Shops, launches, ads, menus | raymarched GLSL |
 | [`white-model`](../styles/white-model/STYLE.md) | Projection-mapped model | Architecture, urban plans, data on a place, launches | raymarched GLSL |
+| [`concrete`](../styles/concrete/STYLE.md) | Raw concrete | Architecture, power, silence, city history, serious titles | raymarched GLSL |
 | [`soap-film`](../styles/soap-film/STYLE.md) | Soap bubbles | Childhood, fragility, physics, beauty, dream scenes | GLSL |
 | [`exploded-machine`](../styles/exploded-machine/STYLE.md) | Take-apart 3D model | How it works, product launches, repair guides, teaching | Forma + three.js |
 | [`tilt-shift`](../styles/tilt-shift/STYLE.md) | Tilt-shift miniature | City stories, traffic, logistics, tourism | canvas + GLSL |
@@ -237,9 +255,11 @@
 | [`oscilloscope`](../styles/oscilloscope/STYLE.md) | Oscilloscope beam | Sound, maths, electronics, live music | canvas + GLSL |
 | [`crystal`](../styles/crystal/STYLE.md) | Polarised crystals | Chemistry, sugar and salt, wonder, abstract loops | GLSL |
 | [`radar`](../styles/radar/STYLE.md) | Radar sweep | Aviation, sea, weather, investigation, countdown | canvas + GLSL |
+| [`schlieren`](../styles/schlieren/STYLE.md) | Schlieren air image | Physics, cooking, breath and illness, sound, engineering | canvas + GLSL |
 | [`xray`](../styles/xray/STYLE.md) | Security X-ray | Hidden contents, travel, investigations, product insides | canvas + GLSL |
 | [`planet`](../styles/planet/STYLE.md) | Space and planets | Astronomy, myth, scale, science fiction | canvas + GLSL |
 | [`attractor`](../styles/attractor/STYLE.md) | Strange attractor | Chaos, weather, mathematics, ambient music | canvas + GLSL |
+| [`strobe-motion`](../styles/strobe-motion/STYLE.md) | Strobe motion study | Sport, dance, physics of movement, body stories, craft skills | canvas + GLSL |
 | [`thermal`](../styles/thermal/STYLE.md) | Thermal camera | Health, energy loss, wildlife, suspense | canvas + GLSL |
 | [`microscope`](../styles/microscope/STYLE.md) | Under the microscope | Biology, health, food safety, hidden worlds | GLSL |
 

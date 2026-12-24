@@ -1,0 +1,24 @@
+{
+ "id": "light-painting",
+ "name": "Light painting",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "A dark street or field at blue hour, one continuous glowing line drawn in the air, brighter where the hand slowed, with its reflection on wet ground.",
+ "motion": "The line is drawn in one take behind a moving spark and stays. Stars and traffic smear while it happens.",
+ "use": "Wishes, festivals, signatures, music, night reveals",
+ "dur": 5,
+ "palette": [
+  "#050b28",
+  "#0d226e",
+  "#88a4c4",
+  "#2c5ba1",
+  "#6187aa",
+  "#c1cbd9",
+  "#60466d"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #91 Light in flight, #385 Stroboscopic whirl",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): light-graffiti"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"light-painting\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A dark street or field at blue hour, one continuous glowing line drawn in the air, brighter where the hand slowed, with its reflection on wet ground.\nMotion: The line is drawn in one take behind a moving spark and stays. Stars and traffic smear while it happens.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

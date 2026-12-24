@@ -1,0 +1,23 @@
+{
+ "id": "schlieren",
+ "name": "Schlieren air image",
+ "family": "Science",
+ "engine": "canvas + GLSL",
+ "look": "A round mirror field in soft grey green. Objects are black silhouettes; heat, breath and sound appear as rippling light and dark smoke with no colour of its own.",
+ "motion": "Real time or slower. Plumes climb, shear and roll up. Start with nothing visible, then light the flame.",
+ "use": "Physics, cooking, breath and illness, sound, engineering",
+ "dur": 5,
+ "palette": [
+  "#060606",
+  "#727e74",
+  "#535d56",
+  "#919f93",
+  "#262d2a",
+  "#c5d6c6",
+  "#f6f9e1"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #84 Knife-edge schlieren, #79 Refracted breath"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"schlieren\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A round mirror field in soft grey green. Objects are black silhouettes; heat, breath and sound appear as rippling light and dark smoke with no colour of its own.\nMotion: Real time or slower. Plumes climb, shear and roll up. Start with nothing visible, then light the flame.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -6,7 +6,7 @@ Video skills for coding agents. The agent writes the film as code, so every fram
 
 ## Motion Style Atlas
 
-181 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
+201 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
 
 | | | |
 | --- | --- | --- |
@@ -67,9 +67,9 @@ Claude Code: `claude mcp add --transport http cutline https://cutline-skills-mcp
 
 ## Status
 
-Done: the engine, the gallery, the styles listed above, the voices and Forma skills, and the read-only MCP server.
+Complete: 201 styles with code, clip and sheet, the gallery, the voices and Forma skills, and the read-only MCP server.
 
-Still being added: a few more art styles, and a map from every source idea to the style that covers it.
+Not every idea in the studied collections became a style. The [coverage map](skills/motion-style-atlas/references/coverage.md) shows what is covered, what is close, and what is not. Online voices are written from their documents and have not been run.
 
 ## Licence
 

@@ -1,0 +1,23 @@
+{
+ "id": "fauvism",
+ "name": "Fauvism",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "Raw colour straight from the tube: pink water, orange trees, green shadows. Wide flat dabs with bare canvas showing between them and loose blue contours.",
+ "motion": "Repaint at 6 fps. Let one colour change its mind every second while the drawing stays put.",
+ "use": "Travel, joy, summer, food, music, artist stories",
+ "dur": 5,
+ "palette": [
+  "#e07f9a",
+  "#1395a5",
+  "#224964",
+  "#bba88e",
+  "#537bbb",
+  "#d84d2a",
+  "#e3bf2f"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #270 Fauvism"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"fauvism\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Raw colour straight from the tube: pink water, orange trees, green shadows. Wide flat dabs with bare canvas showing between them and loose blue contours.\nMotion: Repaint at 6 fps. Let one colour change its mind every second while the drawing stays put.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}
