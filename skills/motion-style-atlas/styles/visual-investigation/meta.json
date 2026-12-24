@@ -1,0 +1,24 @@
+{
+ "id": "visual-investigation",
+ "name": "Visual investigation",
+ "family": "Editorial",
+ "engine": "canvas",
+ "look": "Evidence frames on flat grey, thin yellow boxes and lines, small factual captions, coordinates and time stamps.",
+ "motion": "Show the whole, box the detail, enlarge it, draw the match. One claim per move, and hold it long enough to check.",
+ "use": "Journalism, fact checks, legal, incident reviews",
+ "dur": 6,
+ "palette": [
+  "#1c1e21",
+  "#b6bbb8",
+  "#6b7375",
+  "#514c48",
+  "#fdd13d",
+  "#f7f7f7",
+  "#ac9032"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #558 Split-screen match cut",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Visual Investigation, satellite-map"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"visual-investigation\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Evidence frames on flat grey, thin yellow boxes and lines, small factual captions, coordinates and time stamps.\nMotion: Show the whole, box the detail, enlarge it, draw the match. One claim per move, and hold it long enough to check.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

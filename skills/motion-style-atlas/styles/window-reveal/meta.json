@@ -1,0 +1,25 @@
+{
+ "id": "window-reveal",
+ "name": "Window-mask title reveal",
+ "family": "Editorial",
+ "engine": "canvas + GLSL",
+ "look": "The place framed by a dark doorway or cave edge, a wide title tucked behind the frame, picture strips sliding at the sides.",
+ "motion": "Push through the opening while the title rises from behind its lower edge. Frame, title and view move at three speeds.",
+ "use": "Travel reels, heritage, hotels, chapter openers",
+ "dur": 6,
+ "palette": [
+  "#170e10",
+  "#e2a880",
+  "#74576f",
+  "#623842",
+  "#ba8472",
+  "#f3e8d3",
+  "#e3d2b6"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): papercut",
+  "Cinetic (MIT): Mask reveal, Parallax",
+  "Cutline style library: #111 Anime opening, #130 Storytime reaction"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"window-reveal\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: The place framed by a dark doorway or cave edge, a wide title tucked behind the frame, picture strips sliding at the sides.\nMotion: Push through the opening while the title rises from behind its lower edge. Frame, title and view move at three speeds.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

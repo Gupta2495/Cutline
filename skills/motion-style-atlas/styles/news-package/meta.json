@@ -1,0 +1,25 @@
+{
+ "id": "news-package",
+ "name": "Broadcast news graphics",
+ "family": "Editorial",
+ "engine": "canvas",
+ "look": "Deep blue and one hot accent, stacked bars, bold condensed type, a live tag, ticker and map or picture behind.",
+ "motion": "Bars slide in as one family with tiny offsets, text wipes after them. In and out in the same half second every time.",
+ "use": "News, sport, live streams, updates",
+ "dur": 5,
+ "palette": [
+  "#081d44",
+  "#f9fbfc",
+  "#3c5479",
+  "#93a1b6",
+  "#f7b500",
+  "#e5231b",
+  "#ef7c78"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #558 Split-screen match cut",
+  "Cinetic (MIT): Broadcast",
+  "Cutline style library: #68 Quote card, #91 Rangoli mandala, #118 Flat pop with photos"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"news-package\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Deep blue and one hot accent, stacked bars, bold condensed type, a live tag, ticker and map or picture behind.\nMotion: Bars slide in as one family with tiny offsets, text wipes after them. In and out in the same half second every time.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

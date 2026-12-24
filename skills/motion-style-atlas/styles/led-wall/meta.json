@@ -1,0 +1,24 @@
+{
+ "id": "led-wall",
+ "name": "LED dot board",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "A dark panel of round lamps, three colours at most, letters built from dots, unlit lamps still faintly visible.",
+ "motion": "Scroll at one steady speed by whole lamps, or wipe line by line. Hold every message long enough to read twice.",
+ "use": "Stations, scores, tickers, event signage",
+ "dur": 5,
+ "palette": [
+  "#0b0a07",
+  "#46220b",
+  "#785b06",
+  "#1c5f1e",
+  "#b6a803",
+  "#8ecc8f",
+  "#50a365"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #500 Electrical contact drawing",
+  "Cutline style library: #92 Madhubani folk"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"led-wall\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A dark panel of round lamps, three colours at most, letters built from dots, unlit lamps still faintly visible.\nMotion: Scroll at one steady speed by whole lamps, or wipe line by line. Hold every message long enough to read twice.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

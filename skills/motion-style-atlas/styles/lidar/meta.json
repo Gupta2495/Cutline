@@ -1,0 +1,25 @@
+{
+ "id": "lidar",
+ "name": "LiDAR point cloud",
+ "family": "Science",
+ "engine": "canvas + GLSL",
+ "look": "Thousands of coloured points on black, height mapped to hue, gaps where the laser could not see.",
+ "motion": "Sweep the laser first so points arrive in arcs. Then orbit slowly; parallax makes the shape.",
+ "use": "Archaeology, mapping, surveys, memory of places",
+ "dur": 5,
+ "palette": [
+  "#050a15",
+  "#0f3e67",
+  "#1b80c5",
+  "#2fa183",
+  "#4e583f",
+  "#b9894b",
+  "#dffa62"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #558 Split-screen match cut",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): LiDAR Survey",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Terrain contour visual"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"lidar\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Thousands of coloured points on black, height mapped to hue, gaps where the laser could not see.\nMotion: Sweep the laser first so points arrive in arcs. Then orbit slowly; parallax makes the shape.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

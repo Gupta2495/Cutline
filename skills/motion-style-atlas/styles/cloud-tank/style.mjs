@@ -1,0 +1,9 @@
+// Ink in water: a cloud tank.
+export default { id: 'cloud-tank', name: 'Ink in water', family: 'Light', crf: 28, dur: 5, text: { t: 'before the storm' },
+  look: 'Coloured ink billowing through clear water on white or black, cauliflower edges, thin veils and no straight lines.',
+  motion: 'Fast at the drop, then endlessly slower. Shoot at double speed and play back at half; reverse it to gather a title.',
+  use: 'Titles, creation myths, mood, mystery', refs: { cpp: [57, 201] },
+  layers: [(c, t, E) => { c.globalAlpha = E.ease.io(E.seg(t, 2.6, 3.8)); E.text(c, E.txt.t, 0, E.tall ? 52 : 34, E.tall ? 9 : 9, 'Tiro', '#1d1730', { weight: 'italic', fit: E.hw * 1.8 }); c.globalAlpha = 1; }],
+  glsl: `vec2 curl(vec2 p,float t){float e=.05;float a=fbm(p+vec2(0,e)+t),b=fbm(p-vec2(0,e)+t),c=fbm(p+vec2(e,0)+t),d=fbm(p-vec2(e,0)+t);return vec2(a-b,d-c)/(2.*e);}
+float ink(vec2 p,vec2 o,float t,float s){if(t<=0.)return 0.;float g=1.-exp(-t*.7);vec2 q=(p-o)/50.;float fall=g*1.5;for(int i=0;i<5;i++){float k=pow(1.7,float(i));q-=curl(q*k*1.5+s,t*.09)*.075*g/pow(k,.8);}q.y-=0.;float y=q.y/fall;float hd=length((q-vec2(0,fall*.8))*vec2(1.,1.15))/(.24+.3*g);float d=smoothstep(1.,.45,hd);float st=smoothstep(.13+.15*g*max(y,0.),.0,abs(q.x))*smoothstep(-.35,-.02,y)*smoothstep(.95,.6,y);d=max(d,st*.8);float ed=fbm(q*7.+s*3.+t*.1);d*=.55+.75*ed;return clamp(d*1.25,0.,1.);}
+vec3 shade(vec2 uv,vec2 p){bool tl=RES.y>RES.x;float H=.5*RES.y/UNIT;vec3 c=mix(vec3(.98,.97,.95),vec3(.86,.89,.93),length(uv-vec2(.5,.35)));float a=ink(p,vec2(tl?-6.:-20.,-H),T,3.),b=ink(p,vec2(tl?12.:22.,-H-2.),T-.45,11.),d=ink(p,vec2(tl?0.:2.,-H-4.),T-1.1,23.);c*=mix(vec3(1),vec3(.10,.12,.42),a);c*=mix(vec3(1),vec3(.88,.12,.3),b);c*=mix(vec3(1),vec3(.98,.55,.08),d*.95);float e=.6;float a2=ink(p+vec2(-e,-e),vec2(tl?-6.:-20.,-H),T,3.);c+=(a-a2)*.25;vec4 t=texture(U0,uv);c=mix(c,vec3(.11,.09,.19),t.a);return c*(.9+.1*vig(uv))+grain(uv*RES)*.012;}` };

@@ -1,0 +1,24 @@
+{
+ "id": "radar",
+ "name": "Radar sweep",
+ "family": "Science",
+ "engine": "canvas + GLSL",
+ "look": "A green or amber disc, range rings, a rotating beam with a decaying tail, and targets that exist only when touched.",
+ "motion": "One revolution every two to three seconds, always. New information may appear only as the beam passes it.",
+ "use": "Aviation, sea, weather, investigation, countdown",
+ "dur": 5,
+ "palette": [
+  "#010704",
+  "#0a3317",
+  "#1ea247",
+  "#c9ebd1",
+  "#6b7d71",
+  "#46644f",
+  "#99af9e"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Radar Sweep Documentary",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Target tracking animation"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"radar\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A green or amber disc, range rings, a rotating beam with a decaying tail, and targets that exist only when touched.\nMotion: One revolution every two to three seconds, always. New information may appear only as the beam passes it.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

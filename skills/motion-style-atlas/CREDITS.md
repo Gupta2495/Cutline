@@ -7,6 +7,10 @@ All render code, shaders, drawings and sample clips in this folder were written 
 | [cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | Peter Gostev | MIT | Style names and ideas |
 | [Cinetic](https://github.com/Leonxlnx/cinetic) | Leonxlnx | MIT | Style names and ideas |
 | [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | lemomo-ai | Code MIT, guides CC BY-NC 4.0, films CC BY 4.0 | Style names and the idea of a gallery with a prompt per style. No guide text or film was reused |
+| [onetake](https://github.com/feitangyuan/onetake) | feitangyuan | PolyForm Noncommercial 1.0.0 | Read for ideas only (uneven shot lengths, one element carried across scenes). No code or text was reused |
+| [brag](https://github.com/latent-spaces/brag) | latent-spaces | MIT | The idea of building a short launch film from the project itself |
+| [HTML Anime](https://github.com/blixvip/html-anime) | blixvip | MIT | Ideas for the cel anime style |
+| [Teardown](https://github.com/elvarofficial/teardown), [Anatomy](https://github.com/wheresryan22/anatomy), [Hairline](https://github.com/lucasmarkes/hairline) | Their authors | MIT | Ideas for exploded and cutaway views |
 | Cutline style library | Nikhilesh Gupta | Own work | Style names and ideas |
 
 `sources/index.json` lists the names of the source styles so each one can be traced.

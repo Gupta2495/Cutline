@@ -1,0 +1,26 @@
+{
+ "id": "ui-reel",
+ "name": "UI component reel",
+ "family": "Screen",
+ "engine": "canvas",
+ "look": "Single interface parts, enlarged and alone on a flat ground: toggle, button, slider, chart, search. No device frame.",
+ "motion": "Each part does its one real job, with a cursor or thumb, then slides out as the next slides in on the same axis.",
+ "use": "Design systems, product teasers, app stores, portfolios",
+ "dur": 7,
+ "palette": [
+  "#23212f",
+  "#363052",
+  "#f9f9f9",
+  "#8a8893",
+  "#514b6e",
+  "#b4b1c0",
+  "#9e92ee"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Tabletop App Flythrough, motion-tokens",
+  "Cinetic (MIT): UI choreography",
+  "Cutline style library: #54 App walkthrough, #60 Space & planets, #116 Product tour with claims",
+  "Library: brag (idea: film the real product, not a mock)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"ui-reel\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Single interface parts, enlarged and alone on a flat ground: toggle, button, slider, chart, search. No device frame.\nMotion: Each part does its one real job, with a cursor or thumb, then slides out as the next slides in on the same axis.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

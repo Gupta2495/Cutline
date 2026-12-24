@@ -1,0 +1,24 @@
+{
+ "id": "thermal",
+ "name": "Thermal camera",
+ "family": "Science",
+ "engine": "canvas + GLSL",
+ "look": "Blurred heat blobs in an iron palette, low resolution, a colour scale, crosshair and temperature read-outs.",
+ "motion": "Heat lingers. Leave fading handprints and trails; numbers update four times a second.",
+ "use": "Health, energy loss, wildlife, suspense",
+ "dur": 4.5,
+ "palette": [
+  "#260345",
+  "#3a055e",
+  "#cf7020",
+  "#8a1a55",
+  "#dfb943",
+  "#e6e3d0",
+  "#a899b4"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #502 Minimalist character animation",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Thermal Camera"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"thermal\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Blurred heat blobs in an iron palette, low resolution, a colour scale, crosshair and temperature read-outs.\nMotion: Heat lingers. Leave fading handprints and trails; numbers update four times a second.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

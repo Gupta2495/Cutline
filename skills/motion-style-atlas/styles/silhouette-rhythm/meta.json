@@ -5,7 +5,7 @@
  "engine": "canvas",
  "look": "Solid black figures against a single flat colour, with one white detail. The ground colour changes on every beat.",
  "motion": "Pose to pose on the beat with a small overshoot, and swap figure and ground on the accents.",
- "use": "Dance, sport, music, garba, iPod-era promos",
+ "use": "Dance, sport, music, garba, upbeat promos",
  "dur": 4,
  "palette": [
   "#ffb400",

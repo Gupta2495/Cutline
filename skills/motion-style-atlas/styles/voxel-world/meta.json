@@ -1,0 +1,25 @@
+{
+ "id": "voxel-world",
+ "name": "Voxel world",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "A tiny world of equal cubes with flat colour per block, crisp top light, soft corner shade and a floating slab edge.",
+ "motion": "Orbit steadily while blocks pop in by height. Water shifts one block at a time; nothing moves by half a cube.",
+ "use": "Games, maps, kids, city data",
+ "dur": 5,
+ "palette": [
+  "#c6d3d4",
+  "#a4c48f",
+  "#73b9d2",
+  "#5c9662",
+  "#205544",
+  "#b87b5f",
+  "#4d362d"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #281 Magnetic flip signs",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): voxel-world",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Voxel world"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"voxel-world\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A tiny world of equal cubes with flat colour per block, crisp top light, soft corner shade and a floating slab edge.\nMotion: Orbit steadily while blocks pop in by height. Water shifts one block at a time; nothing moves by half a cube.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

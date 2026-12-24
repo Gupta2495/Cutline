@@ -1,0 +1,26 @@
+{
+ "id": "launch-film",
+ "name": "Launch film",
+ "family": "Editorial",
+ "engine": "canvas",
+ "look": "Quiet, near-empty frames: a prompt box, the real result shown large, a name in confident type. One accent colour.",
+ "motion": "Hook in the first second, show the product doing the work, speed up through three results, then stop dead for the name.",
+ "use": "Shipping announcements, side projects, app launches",
+ "dur": 8,
+ "palette": [
+  "#f1eae0",
+  "#1e535b",
+  "#fec149",
+  "#c33c53",
+  "#2b214b",
+  "#e25035",
+  "#678360"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Mascot Screencast",
+  "Cinetic (MIT): Launch film",
+  "Cutline style library: #54 App walkthrough, #131 Keynote UI",
+  "Library: brag (idea: 15 to 25 s built from the project itself), onetake (idea: uneven shot lengths, real stillness)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"launch-film\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Quiet, near-empty frames: a prompt box, the real result shown large, a name in confident type. One accent colour.\nMotion: Hook in the first second, show the product doing the work, speed up through three results, then stop dead for the name.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

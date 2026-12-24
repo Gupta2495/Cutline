@@ -1,0 +1,25 @@
+{
+ "id": "tilt-shift",
+ "name": "Tilt-shift miniature",
+ "family": "3D",
+ "engine": "canvas + GLSL",
+ "look": "A real place seen from above that reads as a toy: a thin band of sharp focus, heavy blur above and below, boosted colour.",
+ "motion": "Time-lapse at twelve frames a second. Cars and people jerk along their paths; the camera is locked off.",
+ "use": "City stories, traffic, logistics, tourism",
+ "dur": 5,
+ "palette": [
+  "#e9dec1",
+  "#c95632",
+  "#9a9e98",
+  "#5a575c",
+  "#f4b054",
+  "#4cb91c",
+  "#2e98d6"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #42 Prismatic lantern glass",
+  "Cinetic (MIT): Miniature / tilt-shift",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Tilt-shift miniature"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"tilt-shift\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A real place seen from above that reads as a toy: a thin band of sharp focus, heavy blur above and below, boosted colour.\nMotion: Time-lapse at twelve frames a second. Cars and people jerk along their paths; the camera is locked off.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

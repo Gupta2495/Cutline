@@ -8,13 +8,13 @@
  "use": "Assistants, weather, health, OS-style product films",
  "dur": 4,
  "palette": [
-  "#2e2050",
-  "#c67081",
-  "#945981",
-  "#633b6c",
-  "#f7d5a4",
-  "#fefefe",
-  "#67caf6"
+  "#2f2151",
+  "#ba6880",
+  "#794977",
+  "#e5a09c",
+  "#ffeca2",
+  "#fffefe",
+  "#67c7f3"
  ],
  "sources": [
   "cpp-3d-styles (MIT): #538 Frosted glass interface, #626 Neumorphic controls, #537 Soft 3D app icon",

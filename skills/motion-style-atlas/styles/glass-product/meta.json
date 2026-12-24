@@ -1,0 +1,26 @@
+{
+ "id": "glass-product",
+ "name": "Glass product render",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "A clear bottle on a coloured seamless ground: bent background, bright rims, tinted liquid and a pool of light in the shadow.",
+ "motion": "Turn slowly at one speed. Move the light, not the camera, and let the caustic slide across the floor.",
+ "use": "Perfume, drinks, skincare, premium launches",
+ "dur": 4,
+ "palette": [
+  "#997f6f",
+  "#b59784",
+  "#7b675a",
+  "#ad5f44",
+  "#a03e2f",
+  "#c6bfbb",
+  "#e0d3d1"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #42 Prismatic lantern glass, #312 Javanese batik",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Glass Product Render",
+  "Cutline style library: #51 3D product spin",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Shaped light and glass"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"glass-product\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A clear bottle on a coloured seamless ground: bent background, bright rims, tinted liquid and a pool of light in the shadow.\nMotion: Turn slowly at one speed. Move the light, not the camera, and let the caustic slide across the floor.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,23 @@
+{
+ "id": "caustics",
+ "name": "Light through water",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "A net of bright refracted lines sliding over pale tiles, turquoise depth, bent grout and one clear shadow.",
+ "motion": "Layer two nets drifting at different speeds and take the brighter. Subjects glide; their shadows arrive a beat later.",
+ "use": "Summer, spas, sea life, calm titles",
+ "dur": 4,
+ "palette": [
+  "#bdd6d4",
+  "#93c0c5",
+  "#73a5aa",
+  "#3a7480",
+  "#bb905b",
+  "#b7b3a2",
+  "#48a5c3"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #312 Javanese batik, #104 Flameworked glass calligraphy, #266 Strain grid in gel"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"caustics\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A net of bright refracted lines sliding over pale tiles, turquoise depth, bent grout and one clear shadow.\nMotion: Layer two nets drifting at different speeds and take the brighter. Subjects glide; their shadows arrive a beat later.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

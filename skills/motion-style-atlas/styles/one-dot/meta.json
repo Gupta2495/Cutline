@@ -1,0 +1,26 @@
+{
+ "id": "one-dot",
+ "name": "One dot, one take",
+ "family": "Graphic",
+ "engine": "canvas",
+ "look": "Almost nothing on screen: one round shape, one colour change per scene, huge margins and a few well-set words.",
+ "motion": "No cuts. The same shape turns into each next thing, and the background flips when it fills the frame. Rest after every change.",
+ "use": "Product stories, brand films, explainers, short essays",
+ "dur": 8,
+ "palette": [
+  "#bfe3f2",
+  "#2f6e62",
+  "#7fb8a8",
+  "#ffc02e",
+  "#1a1a20",
+  "#608284",
+  "#e8cc72"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): shape-morph",
+  "Cinetic (MIT): Morph chain, Match cut",
+  "Cutline style library: #33 Kawaii chibi",
+  "Library: onetake (idea: something must cross every boundary)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"one-dot\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Almost nothing on screen: one round shape, one colour change per scene, huge margins and a few well-set words.\nMotion: No cuts. The same shape turns into each next thing, and the background flips when it fills the frame. Rest after every change.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

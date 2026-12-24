@@ -1,0 +1,25 @@
+{
+ "id": "audio-visualizer",
+ "name": "Audio visualiser",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "A ring of bars around a central picture, one gradient, dark ground, soft glow and quiet track text.",
+ "motion": "Bars follow real frequency bands, with fast attack and slow fall. The centre breathes on the kick, nothing else does.",
+ "use": "Music, podcasts, lyric videos, audiograms",
+ "dur": 5,
+ "palette": [
+  "#0a0419",
+  "#41174d",
+  "#892992",
+  "#5f4760",
+  "#b671a1",
+  "#d3acbe",
+  "#a4a6a1"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): kinetic-type",
+  "Cinetic (MIT): Music-visualizer beatwave",
+  "Cutline style library: #82 Testimonial"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"audio-visualizer\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A ring of bars around a central picture, one gradient, dark ground, soft glow and quiet track text.\nMotion: Bars follow real frequency bands, with fast attack and slow fall. The centre breathes on the kick, nothing else does.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

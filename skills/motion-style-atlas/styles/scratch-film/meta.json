@@ -1,0 +1,24 @@
+{
+ "id": "scratch-film",
+ "name": "Scratch film",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "White scratches gouged through black emulsion, green and amber edges, hand-inked colour, sprocket holes and dirt.",
+ "motion": "Redraw everything from nothing every frame. Forms agree only roughly from frame to frame; cut to sound, not sense.",
+ "use": "Jazz, punk, energy, transitions, credits",
+ "dur": 4.5,
+ "palette": [
+  "#090909",
+  "#f2f1e5",
+  "#1c4b2b",
+  "#fdc435",
+  "#c0bc7f",
+  "#7e8f4e",
+  "#98d2db"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #104 Flameworked glass calligraphy",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Scratch Film"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"scratch-film\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: White scratches gouged through black emulsion, green and amber edges, hand-inked colour, sprocket holes and dirt.\nMotion: Redraw everything from nothing every frame. Forms agree only roughly from frame to frame; cut to sound, not sense.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

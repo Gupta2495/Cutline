@@ -1,0 +1,25 @@
+{
+ "id": "hologram-hud",
+ "name": "Hologram HUD",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "Cyan light in dark air: a wireframe object on an emitter ring, thin arcs, tiny labels, scan lines and slight flicker.",
+ "motion": "Everything assembles from its centre outward in under a second, then rotates or ticks. Flicker in on, never off.",
+ "use": "Future tech, briefings, games, product internals",
+ "dur": 4.5,
+ "palette": [
+  "#04090f",
+  "#18333e",
+  "#65a8b1",
+  "#316f7d",
+  "#a0c8cb",
+  "#637074",
+  "#989493"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #558 Split-screen match cut",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Sci-fi Hologram HUD",
+  "Cutline style library: #55 Holographic HUD"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"hologram-hud\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Cyan light in dark air: a wireframe object on an emitter ring, thin arcs, tiny labels, scan lines and slight flicker.\nMotion: Everything assembles from its centre outward in under a second, then rotates or ticks. Flicker in on, never off.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

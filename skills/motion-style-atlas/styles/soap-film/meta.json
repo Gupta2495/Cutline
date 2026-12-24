@@ -1,0 +1,23 @@
+{
+ "id": "soap-film",
+ "name": "Soap bubbles",
+ "family": "3D",
+ "engine": "GLSL",
+ "look": "Near-invisible spheres that show only as swirling interference colour at the rim, window reflections and a dark ground.",
+ "motion": "Drift and wobble slowly while the colour bands drain downward. End with one pop, two frames long.",
+ "use": "Childhood, fragility, physics, beauty, dream scenes",
+ "dur": 4,
+ "palette": [
+  "#070818",
+  "#23273f",
+  "#6c217f",
+  "#138a2f",
+  "#437973",
+  "#a7adb7",
+  "#979445"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #2 Pulled amber, #263 Post-Impressionism, #455 Hydraulic jump relief"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"soap-film\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Near-invisible spheres that show only as swirling interference colour at the rim, window reflections and a dark ground.\nMotion: Drift and wobble slowly while the colour bands drain downward. End with one pop, two frames long.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

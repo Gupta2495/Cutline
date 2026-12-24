@@ -1,0 +1,25 @@
+{
+ "id": "karaoke-caption",
+ "name": "Karaoke captions",
+ "family": "Editorial",
+ "engine": "canvas + GLSL",
+ "look": "Two or three big words at a time, heavy sans with a dark edge, the spoken word in a colour block, footage behind.",
+ "motion": "The highlight lands on the word as it is spoken, never early. A small pop per word; phrases replace each other on a cut.",
+ "use": "Reels, talking heads, lyric videos, silent viewing",
+ "dur": 5,
+ "palette": [
+  "#28244c",
+  "#4e3360",
+  "#804c6c",
+  "#ffffff",
+  "#fcba6c",
+  "#9d7b72",
+  "#dedce1"
+ ],
+ "sources": [
+  "Cinetic (MIT): Kinetic captions",
+  "Cutline style library: #66, #67 Before / after, #90 Annual report",
+  "Library: onetake (idea: cut on the word, not the beat grid)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"karaoke-caption\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Two or three big words at a time, heavy sans with a dark edge, the spoken word in a colour block, footage behind.\nMotion: The highlight lands on the word as it is spoken, never early. A small pop per word; phrases replace each other on a cut.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

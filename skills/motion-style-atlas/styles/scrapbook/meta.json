@@ -1,0 +1,26 @@
+{
+ "id": "scrapbook",
+ "name": "Polaroid scrapbook",
+ "family": "Editorial",
+ "engine": "canvas + GLSL",
+ "look": "Instant photos with white borders on dotted paper, washi tape, handwriting, ticket stubs and tiny doodles.",
+ "motion": "Drop each photo with a small spin and settle, develop the picture after it lands, then write the caption.",
+ "use": "Travel, birthdays, year in review, friendships",
+ "dur": 5,
+ "palette": [
+  "#f2e7ce",
+  "#b9c4b5",
+  "#ebb252",
+  "#d3673b",
+  "#717a57",
+  "#6c9b9c",
+  "#483944"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #95 White correction pen",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Archive Light Table",
+  "Cutline style library: #48 Polaroid scrapbook, #95 Ken Burns photos, #26 Sticky-note board",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Animated contact sheet"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"scrapbook\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Instant photos with white borders on dotted paper, washi tape, handwriting, ticket stubs and tiny doodles.\nMotion: Drop each photo with a small spin and settle, develop the picture after it lands, then write the caption.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

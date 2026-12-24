@@ -1,0 +1,23 @@
+{
+ "id": "slit-scan",
+ "name": "Slit-scan corridor",
+ "family": "Light",
+ "engine": "GLSL",
+ "look": "Two walls of streaked coloured light rushing out of a vanishing line, sharp at the centre, smeared at the edges.",
+ "motion": "Constant acceleration toward the viewer, no cuts. Change palette every few seconds, not the direction.",
+ "use": "Time travel, altered states, title openers, drops",
+ "dur": 4,
+ "palette": [
+  "#b0b45c",
+  "#855762",
+  "#879e95",
+  "#1c99a9",
+  "#3d4328",
+  "#193b90",
+  "#c4d4bb"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #295 Electrophoretic luggage tags, #402 Landscapes inside jaws"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"slit-scan\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Two walls of streaked coloured light rushing out of a vanishing line, sharp at the centre, smeared at the edges.\nMotion: Constant acceleration toward the viewer, no cuts. Change palette every few seconds, not the direction.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

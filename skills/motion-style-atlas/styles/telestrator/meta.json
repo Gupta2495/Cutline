@@ -1,0 +1,25 @@
+{
+ "id": "telestrator",
+ "name": "Sports telestrator",
+ "family": "Editorial",
+ "engine": "canvas",
+ "look": "A frozen top view of play with glowing marker rings, arrows and zones drawn on top, plus one measured distance.",
+ "motion": "Play, freeze, draw, release. Strokes land at speaking pace; players move again only when the point is made.",
+ "use": "Sport analysis, tactics, logistics, walk-throughs",
+ "dur": 5,
+ "palette": [
+  "#36a14e",
+  "#e3f0e7",
+  "#14171b",
+  "#f2dc0a",
+  "#eb5630",
+  "#c0d6a3",
+  "#2f52cb"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #558 Split-screen match cut",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): data-physicalization",
+  "Cutline style library: #113 Creator roundup"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"telestrator\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A frozen top view of play with glowing marker rings, arrows and zones drawn on top, plus one measured distance.\nMotion: Play, freeze, draw, release. Strokes land at speaking pace; players move again only when the point is made.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

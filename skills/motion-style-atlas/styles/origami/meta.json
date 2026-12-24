@@ -1,0 +1,24 @@
+{
+ "id": "origami",
+ "name": "Origami",
+ "family": "Paper",
+ "engine": "canvas + GLSL",
+ "look": "Flat-shaded paper facets, one side coloured and one white, sharp creases and soft shadows on a plain ground.",
+ "motion": "Each fold is one hinge: lift, swing over, settle. Show the crease a moment before the fold happens.",
+ "use": "Calm stories, peace, craft, transformations",
+ "dur": 5,
+ "palette": [
+  "#e8dcc8",
+  "#dacdb9",
+  "#da463b",
+  "#ba332c",
+  "#e8695e",
+  "#9d9587",
+  "#e99f96"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #63 Brilliant cut",
+  "Cutline style library: #23 Paper cut-out"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"origami\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Flat-shaded paper facets, one side coloured and one white, sharp creases and soft shadows on a plain ground.\nMotion: Each fold is one hinge: lift, swing over, settle. Show the crease a moment before the fold happens.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

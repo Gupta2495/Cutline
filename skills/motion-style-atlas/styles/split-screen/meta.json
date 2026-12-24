@@ -1,0 +1,25 @@
+{
+ "id": "split-screen",
+ "name": "Split-screen comparison",
+ "family": "Editorial",
+ "engine": "canvas + GLSL",
+ "look": "Two halves of one frame, matched exactly, each with its own light and one short label. A clean line divides them.",
+ "motion": "Both halves run in step. The divider travels once each way, eases, and rests so the eye can compare.",
+ "use": "Before and after, choices, history, product tests",
+ "dur": 5,
+ "palette": [
+  "#67764f",
+  "#eddcc1",
+  "#72c3f1",
+  "#b0a37f",
+  "#43372f",
+  "#bc3d26",
+  "#1f5fa8"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #558 Split-screen match cut",
+  "Cinetic (MIT): Split-screen contrast",
+  "Cutline style library: #38 Low-poly, #95 Ken Burns photos"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"split-screen\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Two halves of one frame, matched exactly, each with its own light and one short label. A clean line divides them.\nMotion: Both halves run in step. The divider travels once each way, eases, and rests so the eye can compare.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

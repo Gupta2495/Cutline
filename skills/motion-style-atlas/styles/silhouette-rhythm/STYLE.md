@@ -8,7 +8,7 @@
 
 **Motion.** Pose to pose on the beat with a small overshoot, and swap figure and ground on the accents.
 
-**Good for.** Dance, sport, music, garba, iPod-era promos.
+**Good for.** Dance, sport, music, garba, upbeat promos.
 
 **Palette.** `#ffb400` `#0d0d10` `#de9d02` `#553f0b` `#ffffff` `#ad7b05` `#ffc438`
 

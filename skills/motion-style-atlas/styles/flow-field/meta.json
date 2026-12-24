@@ -1,0 +1,27 @@
+{
+ "id": "flow-field",
+ "name": "Flow field",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "Fine tapered strokes combed along a smooth invisible field, a limited palette, dense in the folds and bare in the calm.",
+ "motion": "Grow every line at the same speed from its seed. The field itself turns slowly so the whole surface leans.",
+ "use": "Wind, migration, markets, music visuals",
+ "dur": 5,
+ "palette": [
+  "#e9e0cf",
+  "#e7a767",
+  "#8d9ea4",
+  "#3c7086",
+  "#17385c",
+  "#de603a",
+  "#84354a"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #11 Slipstream basalt, #25 Solar flux filaments, #104 Flameworked glass calligraphy",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Flow-field Wind Lines",
+  "Cinetic (MIT): Particle river",
+  "Cutline style library: #52 Particle field",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Generative particle portrait"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"flow-field\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fine tapered strokes combed along a smooth invisible field, a limited palette, dense in the folds and bare in the calm.\nMotion: Grow every line at the same speed from its seed. The field itself turns slowly so the whole surface leans.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

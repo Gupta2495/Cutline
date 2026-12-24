@@ -1,0 +1,26 @@
+{
+ "id": "app-walkthrough",
+ "name": "App walkthrough",
+ "family": "Screen",
+ "engine": "canvas",
+ "look": "One device on a soft tint, real interface at readable size, a touch dot, short captions beside it and nothing else.",
+ "motion": "Tap, respond, move on. The tapped element becomes the next screen; the camera leans in on what matters.",
+ "use": "App launches, onboarding, support, stores",
+ "dur": 6,
+ "palette": [
+  "#d8f0dc",
+  "#2f7d5c",
+  "#14221f",
+  "#ffffff",
+  "#adcdbc",
+  "#29433b",
+  "#769f8c"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Tabletop App Flythrough, Mascot Screencast",
+  "Cinetic (MIT): Product surface push-in",
+  "Cutline style library: #54 App walkthrough, #116 Product tour with claims, #131 Keynote UI",
+  "Library: onetake (ideas on carrying one element across scenes), brag (launch film from your own project)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"app-walkthrough\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: One device on a soft tint, real interface at readable size, a touch dot, short captions beside it and nothing else.\nMotion: Tap, respond, move on. The tapped element becomes the next screen; the camera leans in on what matters.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

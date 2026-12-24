@@ -1,0 +1,25 @@
+{
+ "id": "text-behind",
+ "name": "Text behind the subject",
+ "family": "Editorial",
+ "engine": "canvas + GLSL",
+ "look": "Giant condensed type sits between background and subject, so the figure overlaps the letters and the flat shot gains depth.",
+ "motion": "Type arrives from behind the figure and drifts opposite to it. The subject never moves off its spot.",
+ "use": "Reels, talking heads, sport, posters",
+ "dur": 5,
+ "palette": [
+  "#914522",
+  "#512824",
+  "#c67337",
+  "#eaa648",
+  "#eee3d2",
+  "#dcceb7",
+  "#b8afa2"
+ ],
+ "sources": [
+  "Cinetic (MIT): Depth text",
+  "Cutline style library: #94 2.5D parallax, #130 Storytime reaction",
+  "Library: Segment the person first (rembg or SAM), then place the type between"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"text-behind\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Giant condensed type sits between background and subject, so the figure overlaps the letters and the flat shot gains depth.\nMotion: Type arrives from behind the figure and drifts opposite to it. The subject never moves off its spot.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

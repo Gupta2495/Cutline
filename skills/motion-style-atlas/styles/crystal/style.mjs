@@ -1,0 +1,7 @@
+// Crystals under polarised light.
+export default { id: 'crystal', name: 'Polarised crystals', family: 'Science', crf: 28, dur: 5,
+  look: 'Fans and feathers of crystal in impossible stained-glass colours on black, with sharp grain boundaries.',
+  motion: 'Grow outward from seeds at a steady rate until fronts meet. Turning the filter rotates every colour at once.',
+  use: 'Chemistry, sugar and salt, wonder, abstract loops', refs: { cpp: [12, 63] },
+  glsl: `vec3 bire(float d){vec3 l=vec3(.65,.54,.45);vec3 s=sin(PI*d/l);return s*s;}
+vec3 shade(vec2 uv,vec2 p){float b=1e9,b2=1e9;vec2 id=vec2(0),dl=vec2(0);vec2 w=p+vec2(fbm(p*.12)-.5,fbm(p*.12+9.)-.5)*5.;float g=26.;vec2 ip=floor(w/g);for(int y=-2;y<=2;y++)for(int x=-2;x<=2;x++){vec2 c=ip+vec2(x,y);vec2 s=(c+.15+.7*h22(c+3.))*g;float t0=h21(c+7.)*1.4;float d=length(w-s)+t0*15.;if(d<b){b2=b;b=d;id=c;dl=w-s;}else b2=min(b2,d);}float r=length(dl),a=atan(dl.y,dl.x);float t0=h21(id+7.)*1.4;float R=(T-t0)*15.;float fe=fbm(vec2(a*(10.+8.*h21(id)),r*.16))+.6*fbm(vec2(a*34.,r*.4+3.));float fr=R+ (fe-.8)*7.;float on=smoothstep(fr,fr-.7,r);float pol=T*.32;float ax=a+fe*1.1+h21(id+2.)*3.;float ext=pow(sin(2.*(ax-pol)),2.);float th=.35+.55*h21(id+5.)+fe*.75+r*.012;vec3 c=bire(th*1.15+.1*sin(pol))*(.12+.95*ext);float bd=smoothstep(.0,1.1,b2-b);c*=.35+.65*bd;c*=.72+.5*vn(vec2(a*60.,r*.9));vec3 bg=vec3(.012,.012,.02)+vec3(.05,.04,.09)*fbm(p*.06);float ed=exp(-pow((r-fr)/.8,2.));c=mix(bg,c*1.25,on)+ed*vec3(.7,.85,1.)*.35*step(0.,R);return aces(c*1.3)*(.8+.22*vig(uv));}` };

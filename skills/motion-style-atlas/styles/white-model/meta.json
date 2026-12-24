@@ -1,0 +1,24 @@
+{
+ "id": "white-model",
+ "name": "Projection-mapped model",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "An all-white foam-board city under one soft light, then colour projected onto its faces: grids, stripes, a sunrise.",
+ "motion": "Hold white long enough to understand the shape. Then let the light do everything: sweep, flood, count, go dark.",
+ "use": "Architecture, urban plans, data on a place, launches",
+ "dur": 5,
+ "palette": [
+  "#08060a",
+  "#665053",
+  "#81676a",
+  "#441b1c",
+  "#7a3237",
+  "#9c6348",
+  "#b99062"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #231 Exploded axial drawing",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Projection-Mapped Model, Data Physicalization"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"white-model\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: An all-white foam-board city under one soft light, then colour projected onto its faces: grids, stripes, a sunrise.\nMotion: Hold white long enough to understand the shape. Then let the light do everything: sweep, flood, count, go dark.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

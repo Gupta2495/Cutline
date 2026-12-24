@@ -1,0 +1,24 @@
+{
+ "id": "fireflies",
+ "name": "Firefly night",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "Deep blue-green dusk, hundreds of warm lights with soft halos, reed silhouettes, and a shape you notice late.",
+ "motion": "Lights blink on their own clocks, drift, then fall slowly into step until the shape is there. Hold. Let it scatter.",
+ "use": "Childhood, longing, nature, quiet endings",
+ "dur": 5,
+ "palette": [
+  "#030c17",
+  "#09232d",
+  "#113e41",
+  "#87855e",
+  "#4b5140",
+  "#bfb480",
+  "#d8d2ae"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Firefly Pointillism",
+  "Cutline style library: #52 Particle field"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"fireflies\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Deep blue-green dusk, hundreds of warm lights with soft halos, reed silhouettes, and a shape you notice late.\nMotion: Lights blink on their own clocks, drift, then fall slowly into step until the shape is there. Hold. Let it scatter.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

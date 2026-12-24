@@ -1,0 +1,25 @@
+{
+ "id": "ascii-terminal",
+ "name": "ASCII terminal",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "Phosphor characters on black glass: a typed command, a picture built only from letters, scan lines and slight curve.",
+ "motion": "Type, wait, print. The picture prints row by row, then shimmers as characters swap for neighbours of equal weight.",
+ "use": "Hackers, AI, old tech, dry humour",
+ "dur": 5,
+ "palette": [
+  "#040201",
+  "#382205",
+  "#684a12",
+  "#8d6b1c",
+  "#a98626",
+  "#b99f37",
+  "#ceb84c"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #558 Split-screen match cut",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): CRT ASCII Terminal, Mascot Screencast",
+  "Cutline style library: #53 Terminal typing"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"ascii-terminal\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Phosphor characters on black glass: a typed command, a picture built only from letters, scan lines and slight curve.\nMotion: Type, wait, print. The picture prints row by row, then shimmers as characters swap for neighbours of equal weight.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

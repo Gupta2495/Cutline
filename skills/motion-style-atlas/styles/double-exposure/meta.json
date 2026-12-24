@@ -1,0 +1,24 @@
+{
+ "id": "double-exposure",
+ "name": "Double exposure",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "A dark profile on pale ground filled with another scene, soft edges where they meet, gentle grain and faded colour.",
+ "motion": "Two slow movements against each other: the figure drifts one way, the world inside it the other. Dissolve, never cut.",
+ "use": "Portraits, documentaries, memory, title sequences",
+ "dur": 5,
+ "palette": [
+  "#c6beb3",
+  "#ecdac4",
+  "#dccdbb",
+  "#434f4d",
+  "#d69d7c",
+  "#53625f",
+  "#9d8773"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #21 Solarised silver, #402 Landscapes inside jaws",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Double Exposure"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"double-exposure\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A dark profile on pale ground filled with another scene, soft edges where they meet, gentle grain and faded colour.\nMotion: Two slow movements against each other: the figure drifts one way, the world inside it the other. Dissolve, never cut.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

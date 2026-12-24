@@ -6,7 +6,7 @@ Video skills for coding agents. The agent writes the film as code, so every fram
 
 ## Motion Style Atlas
 
-86 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
+166 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
 
 | | | |
 | --- | --- | --- |
@@ -40,8 +40,7 @@ Copy `skills/motion-style-atlas` into your agent's skills folder. For Claude Cod
 
 Done: engine, gallery, and the styles listed above.
 
-Still being added: more styles (film, comics, 3D, science instruments), styles made with three.js, particles and anime.js, a Forma 3D skill, voice options, and a read-only MCP server.
-
+Still being added: styles made with three.js, particles and anime.js, a Forma 3D skill, voice options, and a read-only MCP server.
 
 ## Licence
 

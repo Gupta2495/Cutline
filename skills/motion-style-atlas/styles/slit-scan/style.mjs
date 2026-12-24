@@ -1,0 +1,7 @@
+// Slit-scan corridor: time smeared into space.
+export default { id: 'slit-scan', name: 'Slit-scan corridor', family: 'Light', crf: 28, aa: false,
+  look: 'Two walls of streaked coloured light rushing out of a vanishing line, sharp at the centre, smeared at the edges.',
+  motion: 'Constant acceleration toward the viewer, no cuts. Change palette every few seconds, not the direction.',
+  use: 'Time travel, altered states, title openers, drops', refs: { cpp: [295, 402] },
+  glsl: `vec3 pl(float k,float s){return s<.5?pal(k,vec3(.55,.3,.35),vec3(.5,.35,.4),vec3(1.,.8,.6),vec3(.0,.15,.35)):pal(k,vec3(.3,.45,.55),vec3(.35,.4,.45),vec3(.8,1.,.7),vec3(.6,.25,.1));}
+vec3 shade(vec2 uv,vec2 p){bool tl=RES.y>RES.x;vec2 q=tl?vec2(p.y,p.x):p;float s=sign(q.y);float y=abs(q.y)+.35;float z=34./y;float x=q.x*z*.028;float v=T*(5.+T*1.1);float ph=smoothstep(1.7,2.3,T);vec3 c=vec3(0);for(int i=0;i<6;i++){float f=float(i);float zz=z*(1.+.022*f)+v;float a=vn(vec2(x*3.+s*20.,zz*.33));float b=vn(vec2(x*9.+s*7.,zz*.12));float g=step(.5,fract(zz*.5))*step(.42,vn(vec2(floor(x*5.),floor(zz*.5))+s*3.));float ln=pow(vn(vec2(x*26.,zz*.05+s*9.)),5.)*2.2;float m=a*b*1.7+g*.3+ln;c+=m*pl(x*.12+zz*.018+f*.02,ph)/6.;}c*=smoothstep(.0,6.,y)*1.4;c*=1.+.9*smoothstep(10.,48.,y);float ho=exp(-y*.55);c+=mix(vec3(1.,.75,.5),vec3(.6,.9,1.),ph)*ho*1.6*exp(-pow(q.x/70.,2.));c+=vec3(1.)*smoothstep(.5,.0,abs(q.y))*exp(-pow(q.x/55.,2.));return aces(c*1.35)*vig(uv)+grain(uv*RES)*.03;}` };

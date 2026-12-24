@@ -1,0 +1,23 @@
+{
+ "id": "attractor",
+ "name": "Strange attractor",
+ "family": "Science",
+ "engine": "canvas + GLSL",
+ "look": "A luminous knot of millions of accumulated points on black: silk where the path is busy, single threads where it is rare.",
+ "motion": "Change one parameter very slowly and let the shape breathe. Rotate no more than twenty degrees in a shot.",
+ "use": "Chaos, weather, mathematics, ambient music",
+ "dur": 6,
+ "palette": [
+  "#020101",
+  "#271d1e",
+  "#d0cccd",
+  "#b6aba9",
+  "#51474f",
+  "#9b8c8a",
+  "#846e68"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #25 Solar flux filaments, #104 Flameworked glass calligraphy"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"attractor\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A luminous knot of millions of accumulated points on black: silk where the path is busy, single threads where it is rare.\nMotion: Change one parameter very slowly and let the shape breathe. Rotate no more than twenty degrees in a shot.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

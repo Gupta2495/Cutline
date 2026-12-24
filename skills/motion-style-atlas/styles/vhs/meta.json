@@ -1,0 +1,25 @@
+{
+ "id": "vhs",
+ "name": "VHS tape",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "Soft smeared colour, bleeding reds, wavy scan lines, head-switch noise at the bottom and a blocky date stamp.",
+ "motion": "Tape faults arrive in waves: tracking bar, jitter, dropouts, then calm. Zoom like a home camcorder, a little late.",
+ "use": "Family memory, nineties, horror, music videos",
+ "dur": 5,
+ "palette": [
+  "#7daed9",
+  "#4e7848",
+  "#bb6822",
+  "#853f15",
+  "#7b938c",
+  "#e1d4ab",
+  "#28231e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #553 Digital glitch",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Liminal Found Footage",
+  "Cutline style library: #43 VHS 80s"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"vhs\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Soft smeared colour, bleeding reds, wavy scan lines, head-switch noise at the bottom and a blocky date stamp.\nMotion: Tape faults arrive in waves: tracking bar, jitter, dropouts, then calm. Zoom like a home camcorder, a little late.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "vaporwave",
+ "name": "Vaporwave",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "Pink and teal haze, a marble-grey object, checkerboard floor, old dialog windows stacked in trails, full-width type.",
+ "motion": "Everything drifts too slowly. Windows multiply behind the cursor. Rotate the object at a dream pace and never stop.",
+ "use": "Irony, music, internet nostalgia, malls and sunsets",
+ "dur": 5,
+ "palette": [
+  "#d4d0df",
+  "#eea6c7",
+  "#805dcb",
+  "#bb7cc9",
+  "#63b1c5",
+  "#cd62a4",
+  "#f9f460"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #295 Electrophoretic luggage tags",
+  "Cutline style library: #41 Vaporwave"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"vaporwave\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Pink and teal haze, a marble-grey object, checkerboard floor, old dialog windows stacked in trails, full-width type.\nMotion: Everything drifts too slowly. Windows multiply behind the cursor. Rotate the object at a dream pace and never stop.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

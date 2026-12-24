@@ -1,0 +1,26 @@
+{
+ "id": "clockwork",
+ "name": "Clockwork mechanism",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "Brass and blued-steel wheels on a dark plate, cut teeth, jewel bearings, engraved rings and a raking warm light.",
+ "motion": "Every gear turns at its true ratio. Tick, do not slide: move, stop, settle, five times a second.",
+ "use": "Time, history, systems, cause and effect",
+ "dur": 4,
+ "palette": [
+  "#474b4d",
+  "#070606",
+  "#c7b16a",
+  "#807e76",
+  "#c4ba98",
+  "#a78846",
+  "#c9183e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #19 Folded brass automata, #278 Chiaroscuro cinematography, #500 Electrical contact drawing",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Color-Coded Mechanism, Line-Art Cutaway",
+  "Cutline style library: #109 Domino reveal",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Mechanical toy animation, Industrial process 3D"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"clockwork\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Brass and blued-steel wheels on a dark plate, cut teeth, jewel bearings, engraved rings and a raking warm light.\nMotion: Every gear turns at its true ratio. Tick, do not slide: move, stop, settle, five times a second.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

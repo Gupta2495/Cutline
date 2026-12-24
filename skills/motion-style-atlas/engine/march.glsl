@@ -18,3 +18,6 @@ float shadow(vec3 ro,vec3 rd,float k,float mx){float r=1.,t=.03;for(int i=0;i<28
 float ao(vec3 p,vec3 n){float o=0.,s=1.;for(int i=0;i<5;i++){float h=.02+.11*float(i);o+=(h-mapd(p+n*h))*s;s*=.8;}return clamp(1.-1.5*o,0.,1.);}
 void camera(vec2 p,vec3 ro,vec3 ta,float fl,out vec3 rd){vec3 w=normalize(ta-ro),u=normalize(cross(w,vec3(0,1,0))),v=cross(u,w);rd=normalize(p.x*u-p.y*v+fl*w);}
 float ggx(vec3 n,vec3 v,vec3 l,float r){vec3 h=normalize(v+l);float a=r*r,d=max(dot(n,h),0.);float q=d*d*(a*a-1.)+1.;return a*a/(PI*q*q)*.25/max(.1,pow(max(dot(l,h),0.),2.))*max(dot(n,l),0.);}
+// shared studio light: warm key with soft shadow, sky fill, ground bounce, ambient occlusion
+vec3 KEY=vec3(.45,.75,-.5),KEYC=vec3(1.,.95,.86)*2.6,SKYC=vec3(.62,.72,.9)*.75,GNDC=vec3(.5,.4,.32)*.35;
+vec3 studio(vec3 P,vec3 n,vec3 rd,vec3 base,float rough,float spec){vec3 l=normalize(KEY);float s=dot(n,l)>0.?shadow(P+n*.01,l,9.,6.):0.,a=ao(P,n);vec3 c=base*(KEYC*max(dot(n,l),0.)*s+SKYC*(.5+.5*n.y)*a+GNDC*(.5-.5*n.y)*a);float f=.04+.96*pow(1.-max(dot(n,-rd),0.),5.);c+=KEYC*ggx(n,-rd,l,rough)*s*spec;c+=SKYC*f*spec*a*(1.-rough);return c;}

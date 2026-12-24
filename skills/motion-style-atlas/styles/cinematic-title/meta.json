@@ -1,0 +1,25 @@
+{
+ "id": "cinematic-title",
+ "name": "Cinematic title",
+ "family": "Editorial",
+ "engine": "canvas + GLSL",
+ "look": "Wide-tracked capitals in worn metal on near black, one moving light, lens streak, drifting dust and lots of empty space.",
+ "motion": "Letters separate very slightly the whole time while light crosses once. Fade up slowly, cut out hard.",
+ "use": "Film titles, trailers, chapter cards, brand films",
+ "dur": 5,
+ "palette": [
+  "#080504",
+  "#1d120b",
+  "#352317",
+  "#a59b8b",
+  "#cfc8b9",
+  "#7b6f61",
+  "#564a49"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): wuxia-ink, Radar Sweep Documentary",
+  "Cinetic (MIT): Cinematic title, Dark cinematic",
+  "Cutline style library: #89 Weather report, #24 Blueprint"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"cinematic-title\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Wide-tracked capitals in worn metal on near black, one moving light, lens streak, drifting dust and lots of empty space.\nMotion: Letters separate very slightly the whole time while light crosses once. Fade up slowly, cut out hard.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "quiz-card",
+ "name": "Quiz card",
+ "family": "Editorial",
+ "engine": "canvas",
+ "look": "One question, four fat answer tiles in different colours, a visible timer, bold rounded type and a big correct mark.",
+ "motion": "Tiles deal in, the timer drains, tension wobble in the last second, then wrong answers fall away and the right one swells.",
+ "use": "Learning, engagement posts, events, kids",
+ "dur": 6,
+ "palette": [
+  "#5f32d4",
+  "#fcfbfd",
+  "#f5a719",
+  "#2c1271",
+  "#aea4c9",
+  "#ffcb6b",
+  "#2fcf7a"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #189 Contact print under suction",
+  "Cutline style library: #73 Vocab flashcards, #74 Phonics ABC"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"quiz-card\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: One question, four fat answer tiles in different colours, a visible timer, bold rounded type and a big correct mark.\nMotion: Tiles deal in, the timer drains, tension wobble in the last second, then wrong answers fall away and the right one swells.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

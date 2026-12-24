@@ -1,0 +1,24 @@
+{
+ "id": "silent-film",
+ "name": "Silent film",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "Orthochromatic greys with a warm tint, heavy vignette, dust and scratches, ornate title cards and an iris that closes.",
+ "motion": "Sixteen frames a second with uneven speed. Cut to a card whenever someone speaks. End on an iris.",
+ "use": "Comedy, history, romance, parody",
+ "dur": 6,
+ "palette": [
+  "#040403",
+  "#faecc4",
+  "#e0cfac",
+  "#b9ab8e",
+  "#8f846e",
+  "#696050",
+  "#2e2b24"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #21 Solarised silver",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): 1920s Silent Film, 1920s Newsreel"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"silent-film\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Orthochromatic greys with a warm tint, heavy vignette, dust and scratches, ornate title cards and an iris that closes.\nMotion: Sixteen frames a second with uneven speed. Cut to a card whenever someone speaks. End on an iris.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

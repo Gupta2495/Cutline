@@ -1,0 +1,25 @@
+{
+ "id": "comic-panels",
+ "name": "Comic panels",
+ "family": "Cartoon",
+ "engine": "canvas + GLSL",
+ "look": "Heavy ink outlines, flat colour with Ben-Day shadow, white gutters, caption boxes and one panel that breaks the grid.",
+ "motion": "Slam panels in on the beat, hold the camera on each, then pull out to the full page. Move inside a panel only slightly.",
+ "use": "History, jokes, heroes, step-by-step drama",
+ "dur": 5,
+ "palette": [
+  "#f0c664",
+  "#f8f0dc",
+  "#3e3759",
+  "#407e95",
+  "#db5b2d",
+  "#1b171d",
+  "#7f442c"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #406 Gravity histogram",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Comic History Cartoon",
+  "Cutline style library: #34 Comic panels"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"comic-panels\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Heavy ink outlines, flat colour with Ben-Day shadow, white gutters, caption boxes and one panel that breaks the grid.\nMotion: Slam panels in on the beat, hold the camera on each, then pull out to the full page. Move inside a panel only slightly.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

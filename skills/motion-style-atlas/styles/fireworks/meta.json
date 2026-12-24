@@ -1,0 +1,25 @@
+{
+ "id": "fireworks",
+ "name": "Fireworks",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "Bursting shells of glowing trails on deep blue, smoke lit from inside, a dark skyline and its reflection.",
+ "motion": "Rise, a held breath, burst, droop. Each spark follows gravity and drag, so everything slows as it falls.",
+ "use": "Diwali, New Year, launches, finales",
+ "dur": 5,
+ "palette": [
+  "#04040f",
+  "#18162d",
+  "#3f374c",
+  "#69606d",
+  "#908990",
+  "#ded1d6",
+  "#b8b0b5"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #160 Elastic mould over plaster",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): diwali",
+  "Cutline style library: #22 Doodle notes"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"fireworks\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Bursting shells of glowing trails on deep blue, smoke lit from inside, a dark skyline and its reflection.\nMotion: Rise, a held breath, burst, droop. Each spark follows gravity and drag, so everything slows as it falls.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

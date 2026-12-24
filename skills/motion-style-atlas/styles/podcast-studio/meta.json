@@ -1,0 +1,24 @@
+{
+ "id": "podcast-studio",
+ "name": "Podcast frame",
+ "family": "Editorial",
+ "engine": "canvas",
+ "look": "Flat portraits in tinted tiles, one accent colour per voice, a waveform, episode label and one quote in large serif.",
+ "motion": "Only the speaker moves: ring, jaw and wave follow the voice. Swap emphasis on the turn, not on a timer.",
+ "use": "Podcasts, interviews, audiograms, clips",
+ "dur": 6,
+ "palette": [
+  "#f0eadf",
+  "#291e1e",
+  "#357672",
+  "#c1613f",
+  "#979f98",
+  "#69564b",
+  "#cc8b60"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #189 Contact print under suction",
+  "Cutline style library: #71 Equation solver, #72 Science diagram, #82 Testimonial"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"podcast-studio\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Flat portraits in tinted tiles, one accent colour per voice, a waveform, episode label and one quote in large serif.\nMotion: Only the speaker moves: ring, jaw and wave follow the voice. Swap emphasis on the turn, not on a timer.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

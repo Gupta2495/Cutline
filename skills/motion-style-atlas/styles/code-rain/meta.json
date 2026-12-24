@@ -1,0 +1,24 @@
+{
+ "id": "code-rain",
+ "name": "Code rain",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "Columns of green glyphs falling at different speeds, white-hot heads, fading tails, and a figure that only the density shows.",
+ "motion": "Columns fall at fixed speeds and glyphs change as they pass. Let the hidden shape appear by brightness, never by outline.",
+ "use": "Hacking, language, AI, data, big reveals",
+ "dur": 5,
+ "palette": [
+  "#000502",
+  "#02240c",
+  "#054a1f",
+  "#0b6e35",
+  "#109c55",
+  "#3c9966",
+  "#71aa89"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #500 Electrical contact drawing",
+  "Cutline style library: #59 Code rain"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"code-rain\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Columns of green glyphs falling at different speeds, white-hot heads, fading tails, and a figure that only the density shows.\nMotion: Columns fall at fixed speeds and glyphs change as they pass. Let the hidden shape appear by brightness, never by outline.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

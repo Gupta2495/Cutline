@@ -1,0 +1,25 @@
+{
+ "id": "neon-street",
+ "name": "Wet neon street",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "A narrow night street, saturated signs, rain streaks, silhouettes, and the whole picture melted again in the wet road.",
+ "motion": "One slow push forward. Signs flicker rarely; rain and ripples never stop. A figure crosses with an umbrella.",
+ "use": "City nights, crime, music, longing",
+ "dur": 5,
+ "palette": [
+  "#2a276a",
+  "#0c0d2c",
+  "#604c8c",
+  "#9963c3",
+  "#bcaace",
+  "#978892",
+  "#5c84a2"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #302 Edge-lit acrylic annunciators, #551 Early ray-traced CGI",
+  "Cutline style library: #56 Cyberpunk city",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Wet neon street"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"neon-street\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A narrow night street, saturated signs, rain streaks, silhouettes, and the whole picture melted again in the wet road.\nMotion: One slow push forward. Signs flicker rarely; rain and ripples never stop. A figure crosses with an umbrella.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

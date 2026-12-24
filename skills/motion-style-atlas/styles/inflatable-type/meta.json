@@ -1,0 +1,24 @@
+{
+ "id": "inflatable-type",
+ "name": "Inflatable lettering",
+ "family": "3D",
+ "engine": "canvas + GLSL",
+ "look": "Fat shiny vinyl letters with pinched seams, window highlights and coloured bounce, floating over a flat bright ground.",
+ "motion": "Pump each letter up in turn, overshoot, then let the whole word bob. Squeak, do not slam.",
+ "use": "Sales, birthdays, festivals, youth brands",
+ "dur": 4,
+ "palette": [
+  "#fec32c",
+  "#ac8520",
+  "#cb2934",
+  "#0fa66d",
+  "#2f5ad3",
+  "#68eaa5",
+  "#fb5b85"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #351 International Style glass architecture, #134 Swiss International Typographic Style",
+  "Cutline style library: #115 Poster colour-block type"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"inflatable-type\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fat shiny vinyl letters with pinched seams, window highlights and coloured bounce, floating over a flat bright ground.\nMotion: Pump each letter up in turn, overshoot, then let the whole word bob. Squeak, do not slam.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

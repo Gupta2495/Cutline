@@ -1,0 +1,25 @@
+{
+ "id": "film-noir",
+ "name": "Film noir",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "High-contrast black and white, venetian-blind light, a hat in profile, rising smoke, wet highlights, deep empty black.",
+ "motion": "Slow. A match flares, smoke climbs, blinds slide across a face. Let voice-over do the talking.",
+ "use": "Crime, investigations, confession, parody",
+ "dur": 5,
+ "palette": [
+  "#080808",
+  "#bcbec2",
+  "#1c1c1c",
+  "#3c3d3e",
+  "#5e5f61",
+  "#858689",
+  "#fdfdfe"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #21 Solarised silver",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): 60s Spy Title Sequence, Radar Sweep Documentary",
+  "Cutline style library: #47 Film noir"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"film-noir\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: High-contrast black and white, venetian-blind light, a hat in profile, rising smoke, wet highlights, deep empty black.\nMotion: Slow. A match flares, smoke climbs, blinds slide across a face. Let voice-over do the talking.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

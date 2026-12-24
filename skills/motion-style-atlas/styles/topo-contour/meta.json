@@ -1,0 +1,24 @@
+{
+ "id": "topo-contour",
+ "name": "Contour lines",
+ "family": "Data",
+ "engine": "canvas + GLSL",
+ "look": "Even thin contour lines with every fifth one heavier, elevation numbers set into the line, two inks on tinted paper.",
+ "motion": "Raise the water level or time through the field, and let the lines flow outward from the peaks.",
+ "use": "Trekking, terrain, sound, calm backgrounds",
+ "dur": 5,
+ "palette": [
+  "#d6dbc1",
+  "#a3c5c1",
+  "#ad6c45",
+  "#c0a17f",
+  "#2e6b82",
+  "#6d9ea9",
+  "#0f3a35"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #33 Echo contours, #420 Stylus topography, #371 String envelopes",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Terrain contour visual"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"topo-contour\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Even thin contour lines with every fifth one heavier, elevation numbers set into the line, two inks on tinted paper.\nMotion: Raise the water level or time through the field, and let the lines flow outward from the peaks.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

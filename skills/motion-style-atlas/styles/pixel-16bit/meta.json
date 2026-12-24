@@ -1,0 +1,25 @@
+{
+ "id": "pixel-16bit",
+ "name": "16-bit pixel art",
+ "family": "Screen",
+ "engine": "canvas",
+ "look": "A tiny fixed palette on a true low-resolution grid, one-pixel outlines, tiled ground, parallax hills and a text box.",
+ "motion": "Two to four frames per action, no in-betweens. Move whole pixels only; scroll layers at different whole speeds.",
+ "use": "Games, nostalgia, folk quests, playful lessons",
+ "dur": 5,
+ "palette": [
+  "#363364",
+  "#7e4a85",
+  "#d66d72",
+  "#85978f",
+  "#9f5b3a",
+  "#f8f8f9",
+  "#fddd87"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #281 Magnetic flip signs",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): 16-bit Pixel RPG, 2.5D Pixel Art, Microgame Frenzy",
+  "Cutline style library: #37 Pixel art 8-bit"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"pixel-16bit\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A tiny fixed palette on a true low-resolution grid, one-pixel outlines, tiled ground, parallax hills and a text box.\nMotion: Two to four frames per action, no in-betweens. Move whole pixels only; scroll layers at different whole speeds.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

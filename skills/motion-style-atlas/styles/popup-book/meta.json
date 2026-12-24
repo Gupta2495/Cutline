@@ -1,0 +1,25 @@
+{
+ "id": "popup-book",
+ "name": "Pop-up book",
+ "family": "Paper",
+ "engine": "canvas + GLSL",
+ "look": "Thick card layers standing on an open book, white cut edges, cast shadows and slightly naive printed colour.",
+ "motion": "The spread opens and every layer rises on its hinge at a different speed. Close it to end the scene.",
+ "use": "Fairy tales, festivals, places, children",
+ "dur": 5,
+ "palette": [
+  "#875537",
+  "#a1bb86",
+  "#fdb965",
+  "#e97638",
+  "#64944c",
+  "#fbf7e0",
+  "#42889b"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #189 Contact print under suction",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Paper Pop-up Book",
+  "Cutline style library: #39 Storybook"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"popup-book\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Thick card layers standing on an open book, white cut edges, cast shadows and slightly naive printed colour.\nMotion: The spread opens and every layer rises on its hinge at a different speed. Close it to end the scene.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

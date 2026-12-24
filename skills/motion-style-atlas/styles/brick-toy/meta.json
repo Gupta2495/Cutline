@@ -1,0 +1,25 @@
+{
+ "id": "brick-toy",
+ "name": "Toy brick build",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "Glossy ABS bricks with round studs, primary colours, tiny gaps between parts and shallow desk-top focus.",
+ "motion": "Bricks drop in one at a time with a click and a tiny bounce. Everything moves on the stud grid, never between studs.",
+ "use": "Kids, engineering, step-by-step builds, nostalgia",
+ "dur": 4,
+ "palette": [
+  "#b7d3d9",
+  "#7da5b0",
+  "#1a6aac",
+  "#a51510",
+  "#207c39",
+  "#3e0d0c",
+  "#b2a698"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #281 Magnetic flip signs",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Brick Toy",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Toy brick world"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"brick-toy\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Glossy ABS bricks with round studs, primary colours, tiny gaps between parts and shallow desk-top focus.\nMotion: Bricks drop in one at a time with a click and a tiny bounce. Everything moves on the stud grid, never between studs.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

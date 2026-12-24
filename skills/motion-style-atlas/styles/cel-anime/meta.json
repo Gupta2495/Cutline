@@ -1,0 +1,27 @@
+{
+ "id": "cel-anime",
+ "name": "Cel anime",
+ "family": "Cartoon",
+ "engine": "canvas + GLSL",
+ "look": "Two-tone cel shading with a hard shadow edge, painted sky, huge clouds, wind in hair and cloth, and a lens of light.",
+ "motion": "Hold the character almost still and animate wind, blinks and light. Pan the painting slowly on threes.",
+ "use": "Longing, youth, journeys, opening titles",
+ "dur": 5,
+ "palette": [
+  "#fbf8f1",
+  "#adc6ef",
+  "#4c9068",
+  "#437cd9",
+  "#422a3a",
+  "#e9b791",
+  "#de493e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #201 Ring flash rodeo",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): 80s Cel Anime, Sci-Fi Sitcom Toon",
+  "Cutline style library: #111 Anime opening, #104 Mythic animated short",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Flat anime illustration",
+  "Library: HTML Anime (lead, MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"cel-anime\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Two-tone cel shading with a hard shadow edge, painted sky, huge clouds, wind in hair and cloth, and a lens of light.\nMotion: Hold the character almost still and animate wind, blinks and light. Pan the painting slowly on threes.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

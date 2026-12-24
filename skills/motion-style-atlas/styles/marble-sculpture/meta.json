@@ -1,0 +1,25 @@
+{
+ "id": "marble-sculpture",
+ "name": "Marble sculpture",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "White stone with grey veins, polished edges that glow slightly, a dark plinth, one narrow gallery light and quiet black.",
+ "motion": "Turn once, very slowly. Let light and shadow do the performance; add nothing that a museum would remove.",
+ "use": "Luxury, art, history, brand marks, quotes",
+ "dur": 5,
+ "palette": [
+  "#050506",
+  "#1b1718",
+  "#3b352e",
+  "#c9c6c2",
+  "#e5e3df",
+  "#5e5d61",
+  "#a39d97"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #42 Prismatic lantern glass",
+  "Cutline style library: #51 3D product spin",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Marble sculpture"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"marble-sculpture\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: White stone with grey veins, polished edges that glow slightly, a dark plinth, one narrow gallery light and quiet black.\nMotion: Turn once, very slowly. Let light and shadow do the performance; add nothing that a museum would remove.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

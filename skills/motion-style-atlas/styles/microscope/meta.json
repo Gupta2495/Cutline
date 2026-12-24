@@ -1,0 +1,25 @@
+{
+ "id": "microscope",
+ "name": "Under the microscope",
+ "family": "Science",
+ "engine": "GLSL",
+ "look": "A lit round field with soft vignette, translucent cells with dark edges and bright halos, slight colour fringes.",
+ "motion": "Things drift, pulse and divide on their own time. Rack focus to change subject; nudge the slide, never cut.",
+ "use": "Biology, health, food safety, hidden worlds",
+ "dur": 5,
+ "palette": [
+  "#030304",
+  "#93a18a",
+  "#b8c5b0",
+  "#d3e1c9",
+  "#718167",
+  "#505a4a",
+  "#383b31"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #6 Orbital backlight, #455 Hydraulic jump relief",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Under the Microscope",
+  "Cutline style library: #128 Flat science journey"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"microscope\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A lit round field with soft vignette, translucent cells with dark edges and bright halos, slight colour fringes.\nMotion: Things drift, pulse and divide on their own time. Rack focus to change subject; nudge the slide, never cut.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

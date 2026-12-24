@@ -10,7 +10,7 @@
 
 **Good for.** Assistants, weather, health, OS-style product films.
 
-**Palette.** `#2e2050` `#c67081` `#945981` `#633b6c` `#f7d5a4` `#fefefe` `#67caf6`
+**Palette.** `#2f2151` `#ba6880` `#794977` `#e5a09c` `#ffeca2` `#fffefe` `#67c7f3`
 
 ## Render it
 
@@ -20,7 +20,7 @@ node engine/render.mjs glass-ui --w 1080 --h 1920 --out glass-ui_reel.mp4  # ver
 node engine/render.mjs glass-ui --still 1,2,3 --out frames/glass-ui        # check frames first
 ```
 
-Change it without touching code: `--text.a "32°"`, `--text.b "Mandsaur"`, `--text.c "Clear evening"`, `--text.d "6:12"`.
+Change it without touching code: `--text.a "32°"`, `--text.b "Udaipur"`, `--text.c "Clear evening"`, `--text.d "6:12"`.
 
 For a new scene, copy `style.mjs` to a new folder and rewrite its drawing code. Keep the palette, the line or surface treatment and the motion rule; those are the style.
 

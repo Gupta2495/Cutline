@@ -1,5 +1,5 @@
 // Glass UI: frosted cards over a moving colour field.
-export default { id: 'glass-ui', name: 'Frosted glass interface', family: 'Screen', text: { a: '32°', b: 'Mandsaur', c: 'Clear evening', d: '6:12' },
+export default { id: 'glass-ui', name: 'Frosted glass interface', family: 'Screen', text: { a: '32°', b: 'Udaipur', c: 'Clear evening', d: '6:12' },
   look: 'Translucent frosted cards with bright rims floating over blurred colour, white type and very soft shadows.',
   motion: 'Cards float up on long springs and tilt a hair. The background moves, so the frost keeps changing.',
   use: 'Assistants, weather, health, OS-style product films', refs: { cpp: [538, 626, 537], cut: [58, 89, 131], lemo: ['glass-product'], cin: ['Frost', 'Footage + glass UI'] },

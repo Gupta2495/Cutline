@@ -1,0 +1,23 @@
+{
+ "id": "crystal",
+ "name": "Polarised crystals",
+ "family": "Science",
+ "engine": "GLSL",
+ "look": "Fans and feathers of crystal in impossible stained-glass colours on black, with sharp grain boundaries.",
+ "motion": "Grow outward from seeds at a steady rate until fronts meet. Turning the filter rotates every colour at once.",
+ "use": "Chemistry, sugar and salt, wonder, abstract loops",
+ "dur": 5,
+ "palette": [
+  "#2c382a",
+  "#24b6a5",
+  "#29a72f",
+  "#c62bbc",
+  "#7d3768",
+  "#ad8fa2",
+  "#91b83b"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #12 Glacial backlight, #63 Brilliant cut"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"crystal\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fans and feathers of crystal in impossible stained-glass colours on black, with sharp grain boundaries.\nMotion: Grow outward from seeds at a steady rate until fronts meet. Turning the filter rotates every colour at once.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

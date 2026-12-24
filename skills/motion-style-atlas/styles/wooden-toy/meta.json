@@ -1,0 +1,23 @@
+{
+ "id": "wooden-toy",
+ "name": "Wooden toys",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "Turned and sanded beech with visible grain, a few chalky paint colours, rounded edges and a soft nursery light.",
+ "motion": "Pull-along speed. Wheels turn exactly as far as the toy travels, and coaches follow with a small rattle.",
+ "use": "Preschool, slow living, craft shops, bedtime",
+ "dur": 4,
+ "palette": [
+  "#b5afa5",
+  "#d9d4c9",
+  "#d2b78a",
+  "#6d8993",
+  "#100b08",
+  "#a07653",
+  "#3e332e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #189 Contact print under suction, #281 Magnetic flip signs"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"wooden-toy\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Turned and sanded beech with visible grain, a few chalky paint colours, rounded edges and a soft nursery light.\nMotion: Pull-along speed. Wheels turn exactly as far as the toy travels, and coaches follow with a small rattle.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

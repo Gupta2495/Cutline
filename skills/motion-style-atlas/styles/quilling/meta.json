@@ -1,0 +1,23 @@
+{
+ "id": "quilling",
+ "name": "Paper quilling",
+ "family": "Paper",
+ "engine": "canvas + GLSL",
+ "look": "Thin strips of coloured paper rolled and pinched into coils, seen from above, casting fine curved shadows.",
+ "motion": "Coils unwind into place one after another, then pinch into petals. The light tilts so the shadows swing.",
+ "use": "Greetings, weddings, craft, gentle loops",
+ "dur": 5,
+ "palette": [
+  "#f3ede2",
+  "#c5b7a9",
+  "#e08c7e",
+  "#c5c7d0",
+  "#cc4660",
+  "#589062",
+  "#5b80ce"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #3 Standing quillwork"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"quilling\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Thin strips of coloured paper rolled and pinched into coils, seen from above, casting fine curved shadows.\nMotion: Coils unwind into place one after another, then pinch into petals. The light tilts so the shadows swing.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

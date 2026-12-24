@@ -1,0 +1,24 @@
+{
+ "id": "cubism",
+ "name": "Cubism",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "Angular planes in ochre, slate and rust, black contour, a face seen from front and side at once, scraped paint.",
+ "motion": "Rotate or slide planes independently until they agree for a second, then disagree again.",
+ "use": "Identity, portraits, music, inner conflict",
+ "dur": 5,
+ "palette": [
+  "#a57f51",
+  "#805134",
+  "#bca47d",
+  "#788482",
+  "#484443",
+  "#2a1e1a",
+  "#c2c1ae"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #402 Landscapes inside jaws",
+  "Cutline style library: #126 Art-history speedrun"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"cubism\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Angular planes in ochre, slate and rust, black contour, a face seen from front and side at once, scraped paint.\nMotion: Rotate or slide planes independently until they agree for a second, then disagree again.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

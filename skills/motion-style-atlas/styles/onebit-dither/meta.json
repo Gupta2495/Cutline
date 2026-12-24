@@ -1,0 +1,24 @@
+{
+ "id": "onebit-dither",
+ "name": "1-bit dither",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "Two colours only. Light and shade come from ordered dots at a visible, chunky resolution.",
+ "motion": "Animate the light, not the lines: let the dither pattern crawl as a value changes. Twelve frames a second is plenty.",
+ "use": "Old computers, mystery, indie games, posters",
+ "dur": 5,
+ "palette": [
+  "#1b1729",
+  "#88827d",
+  "#f6edd1",
+  "#514c53",
+  "#bfb7a7",
+  "#1b1729",
+  "#1b1729"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #351 International Style glass architecture",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): 1-bit Dither"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"onebit-dither\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Two colours only. Light and shade come from ordered dots at a visible, chunky resolution.\nMotion: Animate the light, not the lines: let the dither pattern crawl as a value changes. Twelve frames a second is plenty.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

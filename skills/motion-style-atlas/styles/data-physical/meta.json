@@ -1,0 +1,25 @@
+{
+ "id": "data-physical",
+ "name": "Physical data objects",
+ "family": "Data",
+ "engine": "raymarched GLSL",
+ "look": "A chart built from real things on a table: stacked glasses, coins or blocks, with small printed tent cards as labels.",
+ "motion": "Pieces are stacked by an unseen hand, one count at a time, and wobble a little. The tallest stack settles last.",
+ "use": "Reports, classrooms, budgets, food and money stories",
+ "dur": 5,
+ "palette": [
+  "#b65838",
+  "#ceac79",
+  "#c17247",
+  "#7c4324",
+  "#9a8e79",
+  "#f8efe4",
+  "#1e0f0a"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #312 Javanese batik",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): data-physicalization",
+  "Cutline style library: #99 Devotional diya, #101 Visual-metaphor essay"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"data-physical\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A chart built from real things on a table: stacked glasses, coins or blocks, with small printed tent cards as labels.\nMotion: Pieces are stacked by an unseen hand, one count at a time, and wobble a little. The tallest stack settles last.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

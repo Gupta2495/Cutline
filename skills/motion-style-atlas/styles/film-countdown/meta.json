@@ -1,0 +1,24 @@
+{
+ "id": "film-countdown",
+ "name": "Film leader countdown",
+ "family": "Editorial",
+ "engine": "canvas + GLSL",
+ "look": "Grey leader, crossed hairlines, two circles, a sweeping wedge, heavy numerals, dirt and punched-frame marks.",
+ "motion": "One turn of the wedge per count. Cut to the next number exactly on the turn, with gate weave and one flash frame.",
+ "use": "Openers, launches, countdowns, sync marks",
+ "dur": 4,
+ "palette": [
+  "#c3bcac",
+  "#858175",
+  "#aca697",
+  "#050505",
+  "#736f65",
+  "#eae2ce",
+  "#4a4741"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #104 Flameworked glass calligraphy",
+  "Cutline style library: #111 Anime opening"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"film-countdown\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Grey leader, crossed hairlines, two circles, a sweeping wedge, heavy numerals, dirt and punched-frame marks.\nMotion: One turn of the wedge per count. Cut to the next number exactly on the turn, with gate weave and one flash frame.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

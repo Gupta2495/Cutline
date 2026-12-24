@@ -1,0 +1,24 @@
+{
+ "id": "moire",
+ "name": "Moiré interference",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "Two sets of fine regular lines in one or two inks; the picture is the interference between them, not the lines.",
+ "motion": "Move one layer a hair and the pattern sweeps. Keep the shift tiny and constant; the illusion does the travelling.",
+ "use": "Music, science, tension, abstract loops, posters",
+ "dur": 5,
+ "palette": [
+  "#1e347c",
+  "#1e1029",
+  "#d23438",
+  "#ddd0cb",
+  "#782635",
+  "#c28b92",
+  "#656792"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #402 Landscapes inside jaws, #351 International Style glass architecture",
+  "Cinetic (MIT): Optical and op-art"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"moire\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Two sets of fine regular lines in one or two inks; the picture is the interference between them, not the lines.\nMotion: Move one layer a hair and the pattern sweeps. Keep the shift tiny and constant; the illusion does the travelling.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,23 @@
+{
+ "id": "cloud-tank",
+ "name": "Ink in water",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "Coloured ink billowing through clear water on white or black, cauliflower edges, thin veils and no straight lines.",
+ "motion": "Fast at the drop, then endlessly slower. Shoot at double speed and play back at half; reverse it to gather a title.",
+ "use": "Titles, creation myths, mood, mystery",
+ "dur": 5,
+ "palette": [
+  "#e6e7e9",
+  "#272b68",
+  "#e69489",
+  "#dd5f43",
+  "#cf1a27",
+  "#8c8daa",
+  "#362018"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #57 Piped gingerbread, #201 Ring flash rodeo"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"cloud-tank\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Coloured ink billowing through clear water on white or black, cauliflower edges, thin veils and no straight lines.\nMotion: Fast at the drop, then endlessly slower. Shoot at double speed and play back at half; reverse it to gather a title.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

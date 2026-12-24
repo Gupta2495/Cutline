@@ -1,0 +1,24 @@
+{
+ "id": "rubber-hose",
+ "name": "Rubber hose cartoon",
+ "family": "Cartoon",
+ "engine": "canvas + GLSL",
+ "look": "Black-and-white ink, limbs like noodles, white gloves, pie-cut eyes, painted wash background and a worn print.",
+ "motion": "Everything bounces on the beat, even the furniture. No joints: arms are curves that swing past their pose and back.",
+ "use": "Music, comedy, food, retro shorts",
+ "dur": 4.5,
+ "palette": [
+  "#bdb8ae",
+  "#dad5c9",
+  "#a29e95",
+  "#716e68",
+  "#f1ebde",
+  "#050505",
+  "#2d2c2a"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): 1930s Rubber Hose Cartoon, Mid-century Cartoon",
+  "Cutline style library: #32 Rubber-hose retro"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"rubber-hose\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Black-and-white ink, limbs like noodles, white gloves, pie-cut eyes, painted wash background and a worn print.\nMotion: Everything bounces on the beat, even the furniture. No joints: arms are curves that swing past their pose and back.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

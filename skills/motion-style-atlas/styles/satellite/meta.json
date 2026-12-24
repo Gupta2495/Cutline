@@ -1,0 +1,24 @@
+{
+ "id": "satellite",
+ "name": "Satellite briefing",
+ "family": "Data",
+ "engine": "canvas + GLSL",
+ "look": "Muted aerial imagery, thin white annotation, coordinates in mono type, one tinted overlay that carries the news.",
+ "motion": "One continuous zoom that decelerates into the target, then draw the overlay. Labels stay the same size as the map grows.",
+ "use": "News, disaster, land, logistics, history of places",
+ "dur": 5,
+ "palette": [
+  "#30433a",
+  "#325f85",
+  "#4f7da9",
+  "#6f674c",
+  "#ebf0ed",
+  "#a6eaf6",
+  "#d8dcd5"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Satellite Briefing, Visual Investigation",
+  "Cutline style library: #78 Geography map, #89 Weather report, #97 Documentary map"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"satellite\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Muted aerial imagery, thin white annotation, coordinates in mono type, one tinted overlay that carries the news.\nMotion: One continuous zoom that decelerates into the target, then draw the overlay. Labels stay the same size as the map grows.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

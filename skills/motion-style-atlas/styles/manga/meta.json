@@ -1,0 +1,24 @@
+{
+ "id": "manga",
+ "name": "Manga panels",
+ "family": "Cartoon",
+ "engine": "canvas",
+ "look": "Black ink and white paper only: screentone greys, speed lines, tapered strokes, slanted panels, huge hand-cut sound.",
+ "motion": "Pan across a still drawing while the speed lines flicker on twos. Cut on impact; hold on the eyes.",
+ "use": "Sport, exams, rivalry, comedy panic",
+ "dur": 4.5,
+ "palette": [
+  "#ffffff",
+  "#0f0f11",
+  "#e0e0e0",
+  "#4d4d4e",
+  "#a2a2a3",
+  "#c1c1c2",
+  "#7e7e7f"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Manga Panels",
+  "Cutline style library: #34 Comic panels, #111 Anime opening"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"manga\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Black ink and white paper only: screentone greys, speed lines, tapered strokes, slanted panels, huge hand-cut sound.\nMotion: Pan across a still drawing while the speed lines flicker on twos. Cut on impact; hold on the eyes.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

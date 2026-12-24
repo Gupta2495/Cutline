@@ -1,0 +1,25 @@
+{
+ "id": "urban-sketch",
+ "name": "Pen and wash",
+ "family": "Sketch",
+ "engine": "canvas + GLSL",
+ "look": "Quick broken pen lines that overshoot at corners, two or three transparent washes that ignore the lines, bare paper.",
+ "motion": "Pen first at real drawing speed, then colour floods in areas and dries. Leave some of it unfinished.",
+ "use": "Travel diaries, architecture, city stories",
+ "dur": 5,
+ "palette": [
+  "#f6f3eb",
+  "#95b7bb",
+  "#cbd4cc",
+  "#7a604e",
+  "#dda05d",
+  "#343034",
+  "#a28567"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #88 Ballpoint tangles",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Urban Sketch · Pen & Wash",
+  "Cutline style library: #122 Vintage sketch, #141 Leonardo codex"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"urban-sketch\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Quick broken pen lines that overshoot at corners, two or three transparent washes that ignore the lines, bare paper.\nMotion: Pen first at real drawing speed, then colour floods in areas and dries. Leave some of it unfinished.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

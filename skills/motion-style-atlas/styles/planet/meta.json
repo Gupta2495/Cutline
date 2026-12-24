@@ -1,0 +1,24 @@
+{
+ "id": "planet",
+ "name": "Space and planets",
+ "family": "Science",
+ "engine": "canvas + GLSL",
+ "look": "A huge banded planet cut by hard shadow, a thin bright atmosphere, ice rings, tiny moons and a restrained starfield.",
+ "motion": "Slow means big. Rotate a planet a few degrees a second, drift the camera past the ring plane, no sound of whoosh.",
+ "use": "Astronomy, myth, scale, science fiction",
+ "dur": 5,
+ "palette": [
+  "#010102",
+  "#b7aa98",
+  "#d1c7b9",
+  "#73695d",
+  "#968a7c",
+  "#463e37",
+  "#2b436b"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #6 Orbital backlight, #293 Korean jogakbo, #25 Solar flux filaments",
+  "Cutline style library: #60 Space & planets"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"planet\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A huge banded planet cut by hard shadow, a thin bright atmosphere, ice rings, tiny moons and a restrained starfield.\nMotion: Slow means big. Rotate a planet a few degrees a second, drift the camera past the ring plane, no sound of whoosh.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

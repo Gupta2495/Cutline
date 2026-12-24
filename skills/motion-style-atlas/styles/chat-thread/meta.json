@@ -1,0 +1,24 @@
+{
+ "id": "chat-thread",
+ "name": "Chat conversation",
+ "family": "Screen",
+ "engine": "canvas",
+ "look": "Rounded bubbles in two colours, clean sans type, real spacing, small time stamps. The phone fills the frame.",
+ "motion": "Typing dots, a beat of doubt, then the bubble springs from its corner and pushes the others up. Timing is the comedy.",
+ "use": "Relationship humour, support stories, product demos",
+ "dur": 6,
+ "palette": [
+  "#fefefe",
+  "#e8d6e2",
+  "#5b4bea",
+  "#dfa880",
+  "#c88e66",
+  "#b2aecf",
+  "#8a4a30"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Tabletop App Flythrough",
+  "Cutline style library: #65 Chat conversation, #64 Social post pop-out, #30 FAQ cards"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"chat-thread\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Rounded bubbles in two colours, clean sans type, real spacing, small time stamps. The phone fills the frame.\nMotion: Typing dots, a beat of doubt, then the bubble springs from its corner and pushes the others up. Timing is the comedy.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

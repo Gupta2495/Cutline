@@ -1,0 +1,25 @@
+{
+ "id": "toon-3d",
+ "name": "Toon-shaded 3D",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "Real 3D forms painted with two or three flat steps of light, a dark outline, a hard highlight and halftone shade.",
+ "motion": "Bounce on every beat of travel, stretch forward, smear the wheels, throw dust. Animate on twos over a moving camera.",
+ "use": "Games, vehicles, kids, comic ads",
+ "dur": 4,
+ "palette": [
+  "#efa85e",
+  "#6d7678",
+  "#281d29",
+  "#2b6c58",
+  "#f7eccb",
+  "#b59024",
+  "#af9c8d"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #281 Magnetic flip signs, #189 Contact print under suction",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): cel-3d",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Toon shading"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"toon-3d\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Real 3D forms painted with two or three flat steps of light, a dark outline, a hard highlight and halftone shade.\nMotion: Bounce on every beat of travel, stretch forward, smear the wheels, throw dust. Animate on twos over a moving camera.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,27 @@
+{
+ "id": "cutaway-room",
+ "name": "Isometric room diorama",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "A room cut open like a doll house, soft pastel surfaces, rounded furniture, warm lamp, cool window light, plain backdrop.",
+ "motion": "Furniture drops in piece by piece, the lamp clicks on, day slides to evening. The camera barely turns.",
+ "use": "Homes, interiors, habits, app stories, sleep and study themes",
+ "dur": 5,
+ "palette": [
+  "#443f73",
+  "#41303f",
+  "#150d12",
+  "#725c6d",
+  "#9f7755",
+  "#7884a9",
+  "#d1c193"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #42 Prismatic lantern glass, #189 Contact print under suction",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): isometric-room",
+  "Cutline style library: #50 Risograph",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Pastel diorama",
+  "Library: Hairline (idea: cutaway views)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"cutaway-room\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A room cut open like a doll house, soft pastel surfaces, rounded furniture, warm lamp, cool window light, plain backdrop.\nMotion: Furniture drops in piece by piece, the lamp clicks on, day slides to evening. The camera barely turns.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}
