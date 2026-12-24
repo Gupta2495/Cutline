@@ -10,7 +10,7 @@
 
 **Good for.** Road trips, food, humour, small business, India city stories.
 
-**Palette.** `#178388` `#93216a` `#96722f` `#bdb137` `#a4618e` `#211617` `#ada59f`
+**Palette.** `#e09d0b` `#ca1b5c` `#0a7658` `#0d5287` `#211514` `#d75e9e` `#cdd3b0`
 
 ## Render it
 

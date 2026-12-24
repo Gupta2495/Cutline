@@ -16,6 +16,8 @@
   "#bb9138",
   "#c6a394"
  ],
- "sources": [],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
  "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"pattachitra\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Flat stone colours on coated cloth, a deep red ground, confident black outline with a white echo, and rows of flower borders framing the scene.\nMotion: Borders bloom flower by flower, then figures sway in small mirrored moves. Nothing leaves the frame; the pattern does the travelling.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
 }
