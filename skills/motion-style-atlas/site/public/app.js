@@ -12,3 +12,12 @@ addEventListener('keydown',e=>{if(e.key=='/'&&document.activeElement!=q){e.preve
 const r=$('.reel'),L=JSON.parse($('#feat').textContent);let i=0;const v=$('video',r),b=$('b',r);const next=()=>{i=(i+1)%L.length;const x=L[i];v.src='/media/'+x.id+'.mp4';v.poster='/media/'+x.id+'.jpg';r.href='/styles/'+x.id+'/';b.textContent=x.name;v.play().catch(()=>{})};v.addEventListener('ended',next);if(!still)v.play().catch(()=>{})}
 // style page: prompt builder
 const out=$('#prompt');if(out){const base=out.textContent,go=()=>{const t=$('#topic').value.trim(),l=$('#len').value,s=$('#size').value;out.textContent=base.replace('[YOUR TOPIC]',t||'[YOUR TOPIC]').replace('20-second 9:16',l+'-second '+s)};$$('.opts input,.opts select').forEach(e=>e.addEventListener('input',go))}
+
+// The live search on the front page is a real MCP call to the public server.
+const tf = document.querySelector('#try');
+if (tf) tf.addEventListener('submit', async e => {
+  e.preventDefault(); const out = document.querySelector('#tout'), call = (method, params, id) => fetch(tf.dataset.u, { method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json, text/event-stream' }, body: JSON.stringify({ jsonrpc: '2.0', id, method, params }) }).then(r => r.status == 202 ? null : r.json());
+  out.hidden = false; out.textContent = 'Asking…';
+  try { const i = await call('initialize', { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'gallery', version: '1' } }, 1); await call('notifications/initialized'); const r = await call('tools/call', { name: 'list_styles', arguments: { query: document.querySelector('#tq').value, limit: 6 } }, 2); out.textContent = `${i.result.serverInfo.title} answered:\n\n${r.result.content[0].text}`; }
+  catch { out.textContent = 'The server did not answer. Try again in a minute.'; }
+});
