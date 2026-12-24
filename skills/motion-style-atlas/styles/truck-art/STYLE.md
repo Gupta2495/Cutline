@@ -39,6 +39,6 @@ Adapt the style's own code, show me one still per scene first, then render the f
 
 ## Where the idea comes from
 
-
+- Drawn for this atlas, from the living tradition itself.
 
 The code in this folder was written for this atlas. Nothing was copied from the sources above.
