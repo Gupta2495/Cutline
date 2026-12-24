@@ -2,7 +2,7 @@
 
 Video skills for coding agents. The agent writes the film as code, so every frame can be changed, repeated and explained.
 
-**[See every style moving →](https://motion-style-atlas.pages.dev)**
+**[See every style moving →](https://cutline-motion-styles.pages.dev)**
 
 ## Motion Style Atlas
 
@@ -10,9 +10,9 @@ Video skills for coding agents. The agent writes the film as code, so every fram
 
 | | | |
 | --- | --- | --- |
-| [![Stained glass](skills/motion-style-atlas/styles/stained-glass/poster.jpg)](https://motion-style-atlas.pages.dev/styles/stained-glass/)<br>Stained glass | [![Gond](skills/motion-style-atlas/styles/gond/poster.jpg)](https://motion-style-atlas.pages.dev/styles/gond/)<br>Gond | [![Silk embroidery](skills/motion-style-atlas/styles/embroidery/poster.jpg)](https://motion-style-atlas.pages.dev/styles/embroidery/)<br>Silk embroidery |
-| [![Shadow puppet theatre](skills/motion-style-atlas/styles/shadow-puppet/poster.jpg)](https://motion-style-atlas.pages.dev/styles/shadow-puppet/)<br>Shadow puppet theatre | [![Synthwave](skills/motion-style-atlas/styles/synthwave/poster.jpg)](https://motion-style-atlas.pages.dev/styles/synthwave/)<br>Synthwave | [![Isometric infographic](skills/motion-style-atlas/styles/isometric/poster.jpg)](https://motion-style-atlas.pages.dev/styles/isometric/)<br>Isometric infographic |
-| [![Linocut woodblock](skills/motion-style-atlas/styles/linocut/poster.jpg)](https://motion-style-atlas.pages.dev/styles/linocut/)<br>Linocut woodblock | [![Y2K liquid chrome](skills/motion-style-atlas/styles/y2k-chrome/poster.jpg)](https://motion-style-atlas.pages.dev/styles/y2k-chrome/)<br>Y2K liquid chrome | [![Animated map](skills/motion-style-atlas/styles/animated-map/poster.jpg)](https://motion-style-atlas.pages.dev/styles/animated-map/)<br>Animated map |
+| [![Stained glass](skills/motion-style-atlas/styles/stained-glass/poster.jpg)](https://cutline-motion-styles.pages.dev/styles/stained-glass/)<br>Stained glass | [![Gond](skills/motion-style-atlas/styles/gond/poster.jpg)](https://cutline-motion-styles.pages.dev/styles/gond/)<br>Gond | [![Silk embroidery](skills/motion-style-atlas/styles/embroidery/poster.jpg)](https://cutline-motion-styles.pages.dev/styles/embroidery/)<br>Silk embroidery |
+| [![Shadow puppet theatre](skills/motion-style-atlas/styles/shadow-puppet/poster.jpg)](https://cutline-motion-styles.pages.dev/styles/shadow-puppet/)<br>Shadow puppet theatre | [![Synthwave](skills/motion-style-atlas/styles/synthwave/poster.jpg)](https://cutline-motion-styles.pages.dev/styles/synthwave/)<br>Synthwave | [![Isometric infographic](skills/motion-style-atlas/styles/isometric/poster.jpg)](https://cutline-motion-styles.pages.dev/styles/isometric/)<br>Isometric infographic |
+| [![Linocut woodblock](skills/motion-style-atlas/styles/linocut/poster.jpg)](https://cutline-motion-styles.pages.dev/styles/linocut/)<br>Linocut woodblock | [![Y2K liquid chrome](skills/motion-style-atlas/styles/y2k-chrome/poster.jpg)](https://cutline-motion-styles.pages.dev/styles/y2k-chrome/)<br>Y2K liquid chrome | [![Animated map](skills/motion-style-atlas/styles/animated-map/poster.jpg)](https://cutline-motion-styles.pages.dev/styles/animated-map/)<br>Animated map |
 
 [All styles by family](skills/motion-style-atlas/references/styles.md) · [How the engine works](skills/motion-style-atlas/references/engine.md) · [Credits](skills/motion-style-atlas/CREDITS.md)
 
