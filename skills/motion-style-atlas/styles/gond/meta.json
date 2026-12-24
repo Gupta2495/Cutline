@@ -1,0 +1,23 @@
+{
+ "id": "gond",
+ "name": "Gond",
+ "family": "Culture",
+ "engine": "canvas + GLSL",
+ "look": "Bold animal shapes filled edge to edge with rows of tiny dots and dashes that flow along the body, with trees growing out of antlers or backs.",
+ "motion": "March the dots along their rows so the still animal seems to breathe. Grow branches outward from the body.",
+ "use": "Forest stories, wildlife, tribal legends of central India",
+ "dur": 4,
+ "palette": [
+  "#f2ead8",
+  "#232020",
+  "#2e5e6c",
+  "#929998",
+  "#d36732",
+  "#724b5c",
+  "#e5b263"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #606 Gond animal painting, #608 Tingatinga enamel painting"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"gond\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Bold animal shapes filled edge to edge with rows of tiny dots and dashes that flow along the body, with trees growing out of antlers or backs.\nMotion: March the dots along their rows so the still animal seems to breathe. Grow branches outward from the body.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

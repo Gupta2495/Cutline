@@ -1,0 +1,26 @@
+{
+ "id": "one-line",
+ "name": "One-line drawing",
+ "family": "Sketch",
+ "engine": "canvas + GLSL",
+ "look": "A single unbroken black line on cream, even in weight, that keeps turning into the next thing. One small touch of colour.",
+ "motion": "Constant pen speed, no cuts, no lifts. The camera follows the tip and the old drawing slides out behind it.",
+ "use": "Life stories, love, brands, quiet reflections",
+ "dur": 6,
+ "palette": [
+  "#f0ebdf",
+  "#dd554a",
+  "#1b1a1d",
+  "#aba79f",
+  "#555452",
+  "#e5978b",
+  "#8f3d37"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #102 Continuous vermilion contour, #44 Velvet weather, #544 Bent wire portraiture",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): One-line Drawing",
+  "Cutline style library: #101 Visual-metaphor essay",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): SVG line art, Single-line path reveal"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"one-line\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A single unbroken black line on cream, even in weight, that keeps turning into the next thing. One small touch of colour.\nMotion: Constant pen speed, no cuts, no lifts. The camera follows the tip and the old drawing slides out behind it.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

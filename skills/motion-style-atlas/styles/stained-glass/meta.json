@@ -1,0 +1,25 @@
+{
+ "id": "stained-glass",
+ "name": "Stained glass",
+ "family": "Craft",
+ "engine": "canvas + GLSL",
+ "look": "Jewel-coloured panes of uneven glass held in dark lead, with daylight glowing through and spilling a little over the metal.",
+ "motion": "Keep the picture still and move the light: sun crosses behind the window, panes flare one after another.",
+ "use": "Devotional, festive and legend sequences",
+ "dur": 4,
+ "palette": [
+  "#272f3b",
+  "#2870af",
+  "#63aed6",
+  "#be7723",
+  "#2db387",
+  "#e9c25e",
+  "#864995"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #9 Cathedral flash glass, #63 Brilliant cut, #337 Gothic, #46 Sunlit cells",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Stained Glass",
+  "Cutline style library: #137 Stained glass"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"stained-glass\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Jewel-coloured panes of uneven glass held in dark lead, with daylight glowing through and spilling a little over the metal.\nMotion: Keep the picture still and move the light: sun crosses behind the window, panes flare one after another.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

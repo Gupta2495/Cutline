@@ -1,0 +1,24 @@
+{
+ "id": "colored-pencil",
+ "name": "Coloured pencil",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "Waxy pencil strokes layered in two directions, a darker pencil line at the edges, and white paper tooth sparkling through.",
+ "motion": "Hatch each area in along the stroke direction, light colours first, darker layer second.",
+ "use": "Nature facts, school science, gentle explainers",
+ "dur": 4,
+ "palette": [
+  "#f6f6f3",
+  "#447ea6",
+  "#6b7451",
+  "#9ab9c9",
+  "#494532",
+  "#9ba180",
+  "#c56248"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #193 Three chalks on grey",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Colored-Pencil Science Illustration, Crayon World 3D"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"colored-pencil\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Waxy pencil strokes layered in two directions, a darker pencil line at the edges, and white paper tooth sparkling through.\nMotion: Hatch each area in along the stroke direction, light colours first, darker layer second.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

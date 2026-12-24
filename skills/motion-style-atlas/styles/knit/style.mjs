@@ -1,0 +1,10 @@
+// Knitted jumper: V-stitches, two-colour yarn, slightly fuzzy.
+export default { id: 'knit', name: 'Knitted wool', family: 'Textile', subject: 'bird', 
+  look: 'Fair Isle knitting: rows of V stitches in fuzzy yarn, pattern bands above and below, the picture snapped to the stitch grid.',
+  motion: 'Knit upward row by row from the bottom edge. Then let the cloth stretch and relax once.',
+  use: 'Winter, home, gifts, cosy seasonal posts', refs: { cpp: [10, 24, 293] },
+  pal: { sky: '#1f3a4f', main: '#e8573a', main2: '#c23a3a', accent: '#f0b83a', accent2: '#f3e6cc', dark: '#142430', light: '#f3e6cc', sun: '#f0b83a', far: '#3a5a6f', mid: '#4a7a6a', near: '#2a5a4a', skin: '#c08050', water: '#3a7a9a', water2: '#a9d0e0' },
+  draw(c, t, E) { E.bg(c, '#1f3a4f'); const cream = '#f3e6cc', red = '#c23a3a'; const band = (y, f) => { for (let x = -E.hw - 2; x < E.hw + 14; x += 14) f(x, y); }; for (const s of [-1, 1]) { const y = s * (E.hh - 12); E.fill(c, E.rect(-E.hw, y - 7.4, E.hw * 2, 14.8), red); band(y, (x, y) => { E.fill(c, E.poly(4, 6, x, y), cream); E.fill(c, E.poly(4, 2.8, x, y), red); E.fill(c, E.poly(4, 2.2, x + 7, y), cream); }); E.fill(c, E.rect(-E.hw, y - s * 10 - .8, E.hw * 2, 1.7), cream); } for (let i = 0; i < 60; i++) { const x = -E.hw + (i % 12) * E.hw / 5.6 + (Math.floor(i / 12) % 2) * 8, y = -26 + Math.floor(i / 12) * 13; E.fill(c, E.ell(x, y, .9), '#8fb0bf'); } E.paint(c, E.place(E.subjects[E.subject](.25), 0, 24, 1.1), E.pal); },
+  glsl: `vec3 shade(vec2 uv,vec2 p){float st=1.+.015*sin(T*2.);p*=st;vec2 g=vec2(1.62,1.32);float col=floor(p.x/g.x);float x=fract(p.x/g.x)-.5;float sd=x<0.?-1.:1.;float yy=p.y/g.y+abs(x)*-1.35;float row=floor(yy);float y=fract(yy)-.5;
+ vec3 c=tx(vec2((col+.5)*g.x,(row+.35)*g.y)).rgb;vec2 q=vec2(abs(x)-.25,y);float d=length(q*vec2(3.6,1.95));d+=(vn(p*6.)-.5)*.22;float h=sqrt(max(0.,1.-d*d));float tw=.5+.5*sin((q.y*4.+sd*q.x*9.)*4.5);float fz=vn(p*11.)*.4+vn(p*5.)*.6;
+ float on=smoothstep(0.,.05,(p.y+50.*st)/100.-1.+T*.62);vec3 o=c*(.17+.85*h)*(.78+.3*tw)*(.76+.42*fz);o*=.9+.2*fbm(p*.3);vec3 back=vec3(.12,.1,.09)*(.7+.5*vn(p*3.));return mix(back,o*1.22,on)*(vig(uv)*.4+.62);}` };

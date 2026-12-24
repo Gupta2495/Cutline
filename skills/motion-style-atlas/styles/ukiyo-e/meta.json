@@ -1,0 +1,25 @@
+{
+ "id": "ukiyo-e",
+ "name": "Ukiyo-e woodblock",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "Flat woodblock colour with a graded bokashi sky, indigo outlines, clawed wave foam and visible wood grain.",
+ "motion": "Move whole blocks, not details: waves roll as cut-outs, foam fingers open and close on twos. The far shore never moves.",
+ "use": "Sea, weather, travel, legends",
+ "dur": 5,
+ "palette": [
+  "#e0cca7",
+  "#456583",
+  "#6b8da2",
+  "#a4b4b4",
+  "#eae0ca",
+  "#c74f3a",
+  "#bb8e57"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #305 Ukiyo-e woodblock printing, #516 Japanese gyotaku fish printing",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Ukiyo-e",
+  "Cutline style library: #135 Ukiyo-e woodblock"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"ukiyo-e\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Flat woodblock colour with a graded bokashi sky, indigo outlines, clawed wave foam and visible wood grain.\nMotion: Move whole blocks, not details: waves roll as cut-outs, foam fingers open and close on twos. The far shore never moves.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

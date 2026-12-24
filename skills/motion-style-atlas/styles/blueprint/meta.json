@@ -1,0 +1,26 @@
+{
+ "id": "blueprint",
+ "name": "Blueprint",
+ "family": "Data",
+ "engine": "canvas + GLSL",
+ "look": "Thin white construction lines on saturated blue, with grid, centre lines, dimension arrows and a title block.",
+ "motion": "Construct it: axes, then outline, then detail, then dimensions that count up. Pull parts out along their axis to explain.",
+ "use": "Engineering, inventions, buildings, plans",
+ "dur": 4,
+ "palette": [
+  "#1749a3",
+  "#1a4eaf",
+  "#2f63bf",
+  "#b8cceb",
+  "#6088cb",
+  "#e4effb",
+  "#80a0d7"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #526 Engineering blueprint, #525 Hidden-line instruction drawing, #245 Inside-out pipe drawing",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Blueprint, Engineering Briefing Board",
+  "Cutline style library: #24 Blueprint, #141 Leonardo codex",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Blueprint cutaway, Orthographic drafting"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"blueprint\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Thin white construction lines on saturated blue, with grid, centre lines, dimension arrows and a title block.\nMotion: Construct it: axes, then outline, then detail, then dimensions that count up. Pull parts out along their axis to explain.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

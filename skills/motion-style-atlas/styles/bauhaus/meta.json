@@ -1,0 +1,25 @@
+{
+ "id": "bauhaus",
+ "name": "Bauhaus shapes",
+ "family": "Graphic",
+ "engine": "canvas + GLSL",
+ "look": "Circles, quarter arcs, bars and squares in red, blue, yellow and black on cream, tiled so shapes read across tile edges.",
+ "motion": "Each tile turns 90° at a time in a wave, so the pattern keeps re-forming new figures. Snap, hold, snap.",
+ "use": "Brand idents, loops, title cards, music",
+ "dur": 4,
+ "palette": [
+  "#ede2cf",
+  "#1d4ea0",
+  "#dd422b",
+  "#edb21f",
+  "#141414",
+  "#bc8970",
+  "#7a5850"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #113 Bauhaus, #372 Racquet string graphics",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Bauhaus Shapes",
+  "Cutline style library: #4 Bauhaus geometric"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"bauhaus\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Circles, quarter arcs, bars and squares in red, blue, yellow and black on cream, tiled so shapes read across tile edges.\nMotion: Each tile turns 90° at a time in a wave, so the pattern keeps re-forming new figures. Snap, hold, snap.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

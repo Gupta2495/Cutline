@@ -1,0 +1,24 @@
+{
+ "id": "silhouette-rhythm",
+ "name": "Silhouette rhythm",
+ "family": "Graphic",
+ "engine": "canvas",
+ "look": "Solid black figures against a single flat colour, with one white detail. The ground colour changes on every beat.",
+ "motion": "Pose to pose on the beat with a small overshoot, and swap figure and ground on the accents.",
+ "use": "Dance, sport, music, garba, iPod-era promos",
+ "dur": 4,
+ "palette": [
+  "#ffb400",
+  "#0d0d10",
+  "#de9d02",
+  "#553f0b",
+  "#ffffff",
+  "#ad7b05",
+  "#ffc438"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #509 Two-tone graphic silhouettes, #616 Negative-space logo reveal, #567 Epic moonlit silhouette",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Silhouette Rhythm"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"silhouette-rhythm\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Solid black figures against a single flat colour, with one white detail. The ground colour changes on every beat.\nMotion: Pose to pose on the beat with a small overshoot, and swap figure and ground on the accents.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

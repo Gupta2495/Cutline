@@ -1,0 +1,25 @@
+{
+ "id": "gold-foil",
+ "name": "Gold foil stamp",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "Hot-stamped gold on deep matte card, slightly debossed. The metal mirrors a dark room, so it goes from near-black to blazing.",
+ "motion": "Nothing moves but the light. One slow raking highlight sweeps the foil, then the card tilts a degree and settles.",
+ "use": "Weddings, premium invites, title cards, awards",
+ "dur": 4,
+ "palette": [
+  "#0b1918",
+  "#132a27",
+  "#544e2e",
+  "#8f6d2e",
+  "#6f6f50",
+  "#a88d4a",
+  "#c0b07a"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #623 Gold foil stationery, #1 Chased brass marquetry, #30 Broken gilt",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Gilded Illumination",
+  "Cutline style library: #84 Event invite"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"gold-foil\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Hot-stamped gold on deep matte card, slightly debossed. The metal mirrors a dark room, so it goes from near-black to blazing.\nMotion: Nothing moves but the light. One slow raking highlight sweeps the foil, then the card tilts a degree and settles.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

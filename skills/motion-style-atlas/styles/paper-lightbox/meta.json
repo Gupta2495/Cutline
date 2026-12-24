@@ -1,0 +1,24 @@
+{
+ "id": "paper-lightbox",
+ "name": "Paper lightbox",
+ "family": "Paper",
+ "engine": "canvas + GLSL",
+ "look": "Nested sheets of cut paper in a deep frame with a warm lamp behind. Far layers glow, near layers fall to silhouette.",
+ "motion": "Turn the lamp up slowly from black, then drift the camera so the nested frames slide past each other.",
+ "use": "Bedtime stories, forests, quiet reveals",
+ "dur": 4,
+ "palette": [
+  "#18223b",
+  "#484a54",
+  "#797670",
+  "#b0a58c",
+  "#fffff9",
+  "#e5d3a7",
+  "#fcf1c3"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #300 Chinese paper lantern making, #90 Porcelain lithophane grotto, #461 False-depth peepshow, #124 Steam graffiti",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Paper-cut Lightbox"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"paper-lightbox\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Nested sheets of cut paper in a deep frame with a warm lamp behind. Far layers glow, near layers fall to silhouette.\nMotion: Turn the lamp up slowly from black, then drift the camera so the nested frames slide past each other.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

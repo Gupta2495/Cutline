@@ -1,0 +1,11 @@
+// Coloured pencil: layered directional strokes, white tooth showing through.
+export default { id: 'colored-pencil', name: 'Coloured pencil', family: 'Paint', subject: 'bird', step: 8, sdf: true,
+  look: 'Waxy pencil strokes layered in two directions, a darker pencil line at the edges, and white paper tooth sparkling through.',
+  motion: 'Hatch each area in along the stroke direction, light colours first, darker layer second.',
+  use: 'Nature facts, school science, gentle explainers', refs: { cpp: [193], lemo: ['colored-pencil', 'crayon-world'] },
+  pal: { sky: '#ffffff', main: '#2f8fc4', main2: '#1f5f9a', accent: '#f0a02a', accent2: '#e2603a', dark: '#23232e', light: '#ffffff', sun: '#f5b82e', far: '#a8c8e0', mid: '#8fc08a', near: '#5f9a5a', skin: '#c08050', water: '#5aa0c8', water2: '#cfe6ee' },
+  draw(c, t, E) { E.bg(c, '#fff'); const T = E.tall; E.stroke(c, E.wob(E.P(T ? 'M-52 34 C-20 26 10 40 52 26' : 'M-90 30 C-40 20 20 38 90 18')[0], .5, 2), '#7a5236', 3.6); for (let i = 0; i < 13; i++) { const x = (-80 + i * 13) * (T ? .58 : 1), y = 26 + Math.sin(i * 1.7) * 5 - (i % 2 ? 6 : -6), a = i * 1.3 + Math.sin(t * 2 + i) * .06; E.fill(c, E.xf(E.P('M0 0 Q-5 -7 0 -16 Q5 -7 0 0 Z')[0], x, y, .9, a), i % 3 ? '#5fa04a' : '#a8c03a'); } E.paint(c, E.place(E.subjects[E.subject](.4 + .12 * Math.sin(t * 2)), 2, 26, T ? 1.35 : 1.6), E.pal); },
+  glsl: `vec3 shade(vec2 uv,vec2 p){float f=floor(T*8.);vec2 j=(vec2(vn(p*1.1+f),vn(p*1.1+f+8.))-.5)*.35;vec3 c=tx(p+j).rgb;float is=1.-step(.985,lum(c));float e=edge(p+j);float tooth=vn(p*6.5)*.55+vn(p*11.)*.45;
+ float s1=vn((rot(.8)*p)*vec2(.35,5.5)+3.),s2=vn((rot(.35)*p)*vec2(.35,5.)+21.);float cu=smoothstep(0.,1.3,T*.62-(rot(.8)*p).x*.007-.3*(1.-uv.y)),cu2=smoothstep(1.2,2.4,T);
+ float round_=1.-smoothstep(0.,6.,e);float a=smoothstep(tooth-.12,tooth+.25,.42+s1*.55)*cu;float b=smoothstep(tooth-.1,tooth+.25,.1+s2*.5+round_*.42)*cu2;vec3 pa=vec3(.985,.98,.965)*(.97+.04*tooth);
+ vec3 o=pa*mix(vec3(1),c,a*is*.92);vec3 dk=c*c*.8;o*=mix(vec3(1),mix(dk,vec3(1),.25),b*is*.75);float ln=smoothstep(.42,.12,e)*smoothstep(tooth-.4,tooth+.1,.55)*is*cu;o=mix(o,c*.32,ln*.7);float hz=fbm(p*.05)*.5*smoothstep(.2,.9,s1)*cu;o=mix(o,o*vec3(.8,.92,1.),(1.-is)*hz*.7*step(tooth,.55));return o;}` };

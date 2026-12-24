@@ -1,0 +1,23 @@
+{
+ "id": "knit",
+ "name": "Knitted wool",
+ "family": "Textile",
+ "engine": "canvas + GLSL",
+ "look": "Fair Isle knitting: rows of V stitches in fuzzy yarn, pattern bands above and below, the picture snapped to the stitch grid.",
+ "motion": "Knit upward row by row from the bottom edge. Then let the cloth stretch and relax once.",
+ "use": "Winter, home, gifts, cosy seasonal posts",
+ "dur": 4,
+ "palette": [
+  "#182937",
+  "#672423",
+  "#af3e37",
+  "#97887c",
+  "#6c5d55",
+  "#b9af9e",
+  "#ded3be"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #10 Cable-knit relief, #24 Fore-edge surfing, #293 Korean jogakbo"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"knit\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fair Isle knitting: rows of V stitches in fuzzy yarn, pattern bands above and below, the picture snapped to the stitch grid.\nMotion: Knit upward row by row from the bottom edge. Then let the cloth stretch and relax once.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

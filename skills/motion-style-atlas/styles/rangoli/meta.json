@@ -1,0 +1,24 @@
+{
+ "id": "rangoli",
+ "name": "Rangoli",
+ "family": "Culture",
+ "engine": "canvas + GLSL",
+ "look": "Loose coloured powder on a dark floor, seen from directly above, with soft grain edges, white dotted outlines and lit diyas around the rim.",
+ "motion": "Grow in rings from the centre with everything mirrored. Powder falls and settles; diyas light one by one at the end.",
+ "use": "Diwali, Pongal, weddings, greetings, countdowns",
+ "dur": 5,
+ "palette": [
+  "#211615",
+  "#c5943a",
+  "#2aa397",
+  "#c0b59c",
+  "#4b251c",
+  "#b77394",
+  "#98287f"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #335 Islamic geometric pattern",
+  "Cutline style library: #91 Rangoli mandala, #99 Devotional diya"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"rangoli\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Loose coloured powder on a dark floor, seen from directly above, with soft grain edges, white dotted outlines and lit diyas around the rim.\nMotion: Grow in rings from the centre with everything mirrored. Powder falls and settles; diyas light one by one at the end.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

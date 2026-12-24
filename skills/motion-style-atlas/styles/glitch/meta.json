@@ -1,0 +1,24 @@
+{
+ "id": "glitch",
+ "name": "Digital glitch",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "A clean picture torn by horizontal slices, split into red and cyan, with chunks of the wrong image and hard digital noise.",
+ "motion": "Mostly still. Break it in bursts of three to six frames, then snap back clean. Never glitch for more than half a second.",
+ "use": "Tension, tech failure, reveals, transitions",
+ "dur": 4,
+ "palette": [
+  "#040407",
+  "#0d1490",
+  "#08a76a",
+  "#b9bbdd",
+  "#5a5e5e",
+  "#e10c56",
+  "#caae60"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #553 Digital glitch",
+  "Cutline style library: #5 Glitch text"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"glitch\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A clean picture torn by horizontal slices, split into red and cyan, with chunks of the wrong image and hard digital noise.\nMotion: Mostly still. Break it in bursts of three to six frames, then snap back clean. Never glitch for more than half a second.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

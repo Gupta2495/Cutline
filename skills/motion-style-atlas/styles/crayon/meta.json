@@ -1,0 +1,24 @@
+{
+ "id": "crayon",
+ "name": "Wax crayon",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "Thick waxy scribbles that miss the edges, bright childlike colours, and paper showing between strokes.",
+ "motion": "Boil every line at 8 fps. Colour scribbles in after the outline, slightly outside the lines.",
+ "use": "Children’s stories, preschool rhymes, first-person kid narration",
+ "dur": 4,
+ "palette": [
+  "#c9e1e8",
+  "#75b563",
+  "#bbb7be",
+  "#d35756",
+  "#6a5441",
+  "#7086a7",
+  "#f4ca5d"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Crayon Picture Book, Crayon World 3D",
+  "Cutline style library: #74 Phonics ABC, #80 Kids counting"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"crayon\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Thick waxy scribbles that miss the edges, bright childlike colours, and paper showing between strokes.\nMotion: Boil every line at 8 fps. Colour scribbles in after the outline, slightly outside the lines.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

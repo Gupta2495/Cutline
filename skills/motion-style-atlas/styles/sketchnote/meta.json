@@ -1,0 +1,25 @@
+{
+ "id": "sketchnote",
+ "name": "Sketchnote",
+ "family": "Sketch",
+ "engine": "canvas + GLSL",
+ "look": "Ruled notebook, ink doodles, banners and boxes, one highlighter colour, handwriting that leans into the margins.",
+ "motion": "Fill the page in reading order with a slow line boil. Circle, underline and highlight on the stressed word.",
+ "use": "Study notes, talks, journals, book summaries",
+ "dur": 5,
+ "palette": [
+  "#f1f0e9",
+  "#212741",
+  "#a29fa6",
+  "#f3d670",
+  "#575b6c",
+  "#c9902d",
+  "#d65d74"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #88 Ballpoint tangles",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Sketchnote, Comic History Cartoon",
+  "Cutline style library: #22 Doodle notes, #26 Sticky-note board"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"sketchnote\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Ruled notebook, ink doodles, banners and boxes, one highlighter colour, handwriting that leans into the margins.\nMotion: Fill the page in reading order with a slow line boil. Circle, underline and highlight on the stressed word.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

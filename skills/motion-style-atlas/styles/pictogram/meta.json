@@ -1,0 +1,26 @@
+{
+ "id": "pictogram",
+ "name": "Pictogram statistics",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "Rows of identical signage figures on a flat ground; quantity is shown by repeating the sign, never by stretching it.",
+ "motion": "Stamp the row, then change only the ones that matter, one tick each. Let the counter follow the figures.",
+ "use": "Statistics, public information, social issues",
+ "dur": 4,
+ "palette": [
+  "#f3e9d2",
+  "#d9412b",
+  "#b8ad94",
+  "#202b44",
+  "#7b7d82",
+  "#2f7de0",
+  "#e5937c"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #92 Sunshade pictograms, #624 Isotype pictorial statistics, #629 Wayfinding pictograms",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Pictogram Motion",
+  "Cutline style library: #19 Pictogram isotype, #35 Stick figures",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Animated pictograms"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"pictogram\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Rows of identical signage figures on a flat ground; quantity is shown by repeating the sign, never by stretching it.\nMotion: Stamp the row, then change only the ones that matter, one tick each. Let the counter follow the figures.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

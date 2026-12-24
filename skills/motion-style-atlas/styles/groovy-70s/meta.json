@@ -1,0 +1,24 @@
+{
+ "id": "groovy-70s",
+ "name": "Groovy seventies",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "Fat rainbow bands in orange, mustard, brown and cream that swoop through the frame, with swollen soft lettering.",
+ "motion": "Everything flows in one direction like syrup. Bands ripple outward; letters wobble as if printed on warm wax.",
+ "use": "Music, food, nostalgia, summer",
+ "dur": 4,
+ "palette": [
+  "#f7e7c5",
+  "#e88231",
+  "#f4c64b",
+  "#643423",
+  "#a94324",
+  "#bfa286",
+  "#8e654a"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #239 Psychedelic poster",
+  "Cutline style library: #44 Groovy 70s"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"groovy-70s\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fat rainbow bands in orange, mustard, brown and cream that swoop through the frame, with swollen soft lettering.\nMotion: Everything flows in one direction like syrup. Bands ripple outward; letters wobble as if printed on warm wax.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

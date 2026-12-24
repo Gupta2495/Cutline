@@ -1,0 +1,7 @@
+// Grainy gradient mesh.
+export default { id: 'grain-gradient', name: 'Grainy gradient', family: 'Light', text: { title: 'slow down' },
+  look: 'Huge soft colour fields melting into each other under heavy fine grain, with one small line of type.',
+  motion: 'So slow it is felt more than seen. Light source drifts, grain flickers, the type fades by letter.',
+  use: 'Backgrounds, meditation, music, premium openers', refs: { cpp: [539, 515, 543], cut: [114], cin: ['Soft air'] },
+  layers: [(c, t, E) => { const s = E.txt.title, z = E.tall ? 11 : 10; let x = -E.measure(c, s, z, 'Space Grotesk', 500) / 2; [...s].forEach((ch, i) => { const w = E.measure(c, ch, z, 'Space Grotesk', 500); c.globalAlpha = E.ease.io(E.seg(t, .8 + i * .1, 1.7 + i * .1)); E.text(c, ch, x, 0, z, 'Space Grotesk', '#fff', { weight: 500, align: 'left' }); x += w; }); c.globalAlpha = 1; }],
+  glsl: `vec3 shade(vec2 uv,vec2 p){vec2 q=p*.0065;vec2 w=vec2(fbm(q*1.6+T*.12),fbm(q*1.6+5.-T*.1));w+=.7*vec2(fbm(q*2.+w*2.),fbm(q*2.+w*2.+3.));vec3 c=vec3(.08,.06,.2);c=mix(c,vec3(.95,.28,.2),smoothstep(.45,1.15,w.x+.25*sin(T*.5)));c=mix(c,vec3(1.,.72,.35),smoothstep(.95,1.5,w.x+w.y*.3));c=mix(c,vec3(.2,.32,.95),smoothstep(.6,1.2,w.y)*.85);c=mix(c,vec3(.96,.75,.85),smoothstep(1.05,1.6,w.y+w.x*.4)*.8);float g=h21(floor(uv*RES)+floor(T*24.)*vec2(13.,7.))-.5;c+=g*.2*(.35+lum(c));vec4 t=texture(U0,uv);c+=textureLod(U0,uv,4.).a*.12;return mix(c,vec3(1.,.97,.93),t.a*.96);}` };

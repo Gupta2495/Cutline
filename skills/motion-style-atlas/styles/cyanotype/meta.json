@@ -1,0 +1,24 @@
+{
+ "id": "cyanotype",
+ "name": "Cyanotype sun print",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "White and pale-blue silhouettes in deep Prussian blue, with a brushed emulsion edge and faint fibres where the sun leaked under the leaf.",
+ "motion": "Expose the print: the sheet begins pale green, washes to blue, and the subject lifts away leaving its white shadow.",
+ "use": "Botanical, memory and slow craft pieces",
+ "dur": 4,
+ "palette": [
+  "#052655",
+  "#072e5f",
+  "#e9ebe4",
+  "#b3bec3",
+  "#506987",
+  "#2c4a71",
+  "#8092a4"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #541 Botanical cyanotype, #131 Laundry negative",
+  "Cutline style library: #139 Cyanotype"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"cyanotype\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: White and pale-blue silhouettes in deep Prussian blue, with a brushed emulsion edge and faint fibres where the sun leaked under the leaf.\nMotion: Expose the print: the sheet begins pale green, washes to blue, and the subject lifts away leaving its white shadow.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

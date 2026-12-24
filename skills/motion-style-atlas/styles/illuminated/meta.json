@@ -1,0 +1,25 @@
+{
+ "id": "illuminated",
+ "name": "Illuminated manuscript",
+ "family": "Culture",
+ "engine": "canvas + GLSL",
+ "look": "A giant decorated initial in burnished gold and lapis, vines curling through the margin, and dark blackletter on vellum.",
+ "motion": "Gild first, paint second, write last. Gold only moves when the page tilts to the candle.",
+ "use": "Origin myths, chapter openings, book trailers",
+ "dur": 5,
+ "palette": [
+  "#e0d2b2",
+  "#c8b693",
+  "#1e3a79",
+  "#a99169",
+  "#344b36",
+  "#836535",
+  "#a6271f"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #579 Historiated initial, #610 Byzantine icon painting",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Gilded Illumination",
+  "Cutline style library: #79 History scroll, #141 Leonardo codex"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"illuminated\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A giant decorated initial in burnished gold and lapis, vines curling through the margin, and dark blackletter on vellum.\nMotion: Gild first, paint second, write last. Gold only moves when the page tilts to the candle.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

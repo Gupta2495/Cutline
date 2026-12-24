@@ -1,0 +1,9 @@
+// Plasticine relief: fingerprints, soft edges, stop-motion boil.
+export default { id: 'plasticine', name: 'Plasticine relief', family: 'Craft', scene: 'ghat', step: 12, sdf: true,
+  look: 'Flat scenes pressed out of coloured modelling clay, with fingerprints, soft rounded edges and small shadows.',
+  motion: 'Twelve frames a second with a new thumbprint every other frame. Shapes swell into place instead of fading.',
+  use: 'Kids’ rhymes, playful explainers, food', refs: { cpp: [4, 363, 595, 146], cut: [36], vsr: ['Stepped clay animation'] },
+  pal: { sky: '#7cc4e8', sun: '#ffc93a', far: '#b9a4e0', mid: '#8fcf7a', near: '#c98a4a', water: '#3a86d0', water2: '#9fd8f5', main: '#f5803e', main2: '#e0563a', accent: '#ffd84a', accent2: '#e84a7a', dark: '#5a3454', light: '#fff4dc', skin: '#c08050' },
+  draw(c, t, E) { E.paint(c, E.art(t), E.pal); },
+  glsl: `float H(vec2 p,float f){vec2 j=(vec2(vn(p*.5+f*2.),vn(p*.5+f*2.+5.))-.5)*.5;float e=edge(p+j);float h=1.35*sqrt(1.-pow(1.-clamp(e/1.7,0.,1.),2.));vec2 g=p/7.;vec2 id=floor(g);for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++){vec2 i=id+vec2(x,y);vec2 r=h22(i+floor(f*.5));vec2 q=rot(r.x*6.)*(p-(i+.2+r*.6)*7.);float m=smoothstep(3.2,1.2,length(q*vec2(1.,.75)));float ri=sin(length(q-vec2(.6,2.))*6.5+sin(atan(q.y,q.x)*2.)*1.5);h+=m*step(.35,r.y)*(ri*.035-.13);}h+=fbm(p*1.1+f*.07)*.25;return h;}
+vec3 shade(vec2 uv,vec2 p){float f=floor(T*12./2.);float d=.17;float h=H(p,f);vec3 n=normalize(vec3(H(p-vec2(d,0),f)-H(p+vec2(d,0),f),H(p-vec2(0,d),f)-H(p+vec2(0,d),f),.55));vec2 j=(vec2(vn(p*.5+f*2.),vn(p*.5+f*2.+5.))-.5)*.5;vec3 c=tx(p+j).rgb;vec3 l=normalize(vec3(-.5,-.62,.62));float di=max(dot(n,l),0.);float sp=pow(max(dot(reflect(-l,n),vec3(0,0,1)),0.),16.)*.2;float sh=smoothstep(-.1,1.,H(p,f)-H(p+vec2(-.7,-.9),f)+.75);return c*(.34+.92*di)*(.72+.28*sh)+sp+c*vec3(.03,.04,.07);}` };

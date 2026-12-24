@@ -1,0 +1,25 @@
+{
+ "id": "linocut",
+ "name": "Linocut woodblock",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "Bold black block print with carved gouge lines that follow each form, chattered edges, and one spot colour pressed behind.",
+ "motion": "Hold drawings for two or three frames (8 fps). Press the spot block first, then the key block, with a small jolt as each lands.",
+ "use": "Folk tales, history, protest and harvest themes, book covers",
+ "dur": 4,
+ "palette": [
+  "#efe6d3",
+  "#242020",
+  "#888279",
+  "#55504c",
+  "#beb5a6",
+  "#d3452c",
+  "#a33421"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #326 Brazilian cordel woodcut, #576 Reduction linocut, #281 Magnetic flip signs",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Woodcut Print",
+  "Cutline style library: #142 Linocut print"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"linocut\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Bold black block print with carved gouge lines that follow each form, chattered edges, and one spot colour pressed behind.\nMotion: Hold drawings for two or three frames (8 fps). Press the spot block first, then the key block, with a small jolt as each lands.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

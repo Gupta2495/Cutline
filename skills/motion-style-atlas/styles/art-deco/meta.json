@@ -1,0 +1,25 @@
+{
+ "id": "art-deco",
+ "name": "Art Deco",
+ "family": "Graphic",
+ "engine": "canvas + GLSL",
+ "look": "Symmetric gold fans, stepped frames and thin parallel lines on midnight blue, with high-waisted display type.",
+ "motion": "Unfold everything from the centre line, mirrored, like lift doors. Lines draw; fans open; the title settles last.",
+ "use": "Cinema, hotels, awards, jewellery, vintage city stories",
+ "dur": 4,
+ "palette": [
+  "#0b162b",
+  "#a87635",
+  "#847152",
+  "#ecbd6c",
+  "#624e38",
+  "#c79953",
+  "#ffea8b"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #176 Art Deco, #344 Streamline Moderne, #232 Vienna Secession, #211 Fluted slab serifs",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Art Deco",
+  "Cutline style library: #46 Art Deco"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"art-deco\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Symmetric gold fans, stepped frames and thin parallel lines on midnight blue, with high-waisted display type.\nMotion: Unfold everything from the centre line, mirrored, like lift doors. Lines draw; fans open; the title settles last.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

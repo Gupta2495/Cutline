@@ -1,0 +1,26 @@
+{
+ "id": "node-graph",
+ "name": "Node graph",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "Dots and thin links on deep ink, sized by importance, with one lit path running through the crowd.",
+ "motion": "Let forces settle the layout on screen. Then send light along one path and dim everything that is not on it.",
+ "use": "Ideas, decisions, social ties, AI and knowledge",
+ "dur": 4,
+ "palette": [
+  "#11141d",
+  "#fbd365",
+  "#5a453c",
+  "#534b75",
+  "#376768",
+  "#e4e5e6",
+  "#608ca1"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #563 Force-directed network, #58 Transonic telephoto, #399 Braided sorting machine",
+  "Cinetic (MIT): Abstract AI: ink on white",
+  "Cutline style library: #17 Flowchart, #76 Mind map",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Branching infographic, Decision-tree animation"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"node-graph\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Dots and thin links on deep ink, sized by importance, with one lit path running through the crowd.\nMotion: Let forces settle the layout on screen. Then send light along one path and dim everything that is not on it.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

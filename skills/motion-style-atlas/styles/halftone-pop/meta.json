@@ -1,0 +1,26 @@
+{
+ "id": "halftone-pop",
+ "name": "Halftone pop art",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "Ben-Day dots, flat primaries and a heavy black keyline, printed on slightly yellow comic stock.",
+ "motion": "Punch in with a hard scale overshoot, hold, then snap the background to the next colour on the beat. Dots grow and shrink; outlines never move alone.",
+ "use": "Punchlines, reactions, product drops, comic panels",
+ "dur": 4,
+ "palette": [
+  "#fcecaa",
+  "#dca44f",
+  "#111116",
+  "#c41b1e",
+  "#5f433a",
+  "#2168a1",
+  "#9ec4db"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #456 Pop Art, #496 Comic book animation, #449 Editorial halftone, #594 Newspaper comic strip",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Pop Art",
+  "Cutline style library: #34 Comic panels",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Halftone comic panel"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"halftone-pop\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Ben-Day dots, flat primaries and a heavy black keyline, printed on slightly yellow comic stock.\nMotion: Punch in with a hard scale overshoot, hold, then snap the background to the next colour on the beat. Dots grow and shrink; outlines never move alone.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

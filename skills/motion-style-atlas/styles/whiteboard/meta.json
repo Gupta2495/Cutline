@@ -1,0 +1,26 @@
+{
+ "id": "whiteboard",
+ "name": "Whiteboard explainer",
+ "family": "Sketch",
+ "engine": "canvas",
+ "look": "Black marker with one or two accent colours on glossy white, slightly uneven strokes, half-erased ghosts, simple icons.",
+ "motion": "The pen never stops while the voice talks. Draw an icon in the time it takes to say its name, then an arrow to the next.",
+ "use": "Explainers, training, pitches",
+ "dur": 5,
+ "palette": [
+  "#f9fafa",
+  "#272a2f",
+  "#da473c",
+  "#cbcdd7",
+  "#a2acb8",
+  "#5f6265",
+  "#4d8cd9"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #95 White correction pen, #617 Industrial design marker sketch",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Whiteboard Explainer, Marker on Paper, Tablet Sketch Explainer",
+  "Cinetic (MIT): Marker on grid",
+  "Cutline style library: #21 Whiteboard sketch"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"whiteboard\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Black marker with one or two accent colours on glossy white, slightly uneven strokes, half-erased ghosts, simple icons.\nMotion: The pen never stops while the voice talks. Draw an icon in the time it takes to say its name, then an arrow to the next.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

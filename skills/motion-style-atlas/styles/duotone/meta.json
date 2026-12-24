@@ -1,0 +1,26 @@
+{
+ "id": "duotone",
+ "name": "Duotone editorial",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "Every picture squeezed into two inks with a visible line screen, cropped hard, with calm editorial type on top.",
+ "motion": "Swap the ink pair on the cut. Slow push on the image while the caption block slides on a grid.",
+ "use": "Magazines, podcasts, essays, playlists",
+ "dur": 4,
+ "palette": [
+  "#e8d267",
+  "#b8b05a",
+  "#435c3b",
+  "#81884c",
+  "#11392d",
+  "#fdf5e1",
+  "#e4dbaf"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #557 Editorial duotone, #509 Two-tone graphic silhouettes, #517 Sachplakat object poster, #522 Didone fashion masthead",
+  "Cinetic (MIT): Folio",
+  "Cutline style library: #49 Newspaper print, #68 Quote card",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Duotone screen print"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"duotone\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Every picture squeezed into two inks with a visible line screen, cropped hard, with calm editorial type on top.\nMotion: Swap the ink pair on the cut. Slow push on the image while the caption block slides on a grid.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "papercut-red",
+ "name": "Single-sheet papercut (sanjhi)",
+ "family": "Paper",
+ "engine": "canvas + GLSL",
+ "look": "One coloured sheet cut into lace: figure, border and filigree all connected, lit from behind the page by plain white.",
+ "motion": "Unfold: cut one wedge, then open it around the centre in mirrored halves. After that, only a gentle flutter.",
+ "use": "Festivals, sanjhi craft, new-year and wedding motifs",
+ "dur": 4,
+ "palette": [
+  "#f2eadd",
+  "#eae2d6",
+  "#b5202b",
+  "#c84c53",
+  "#dfc5bc",
+  "#dba39f",
+  "#cf7173"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #286 Mexican papel picado, #291 Bridged stencil print, #514 Pierced modernist sculpture",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Red Paper-cut"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"papercut-red\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: One coloured sheet cut into lace: figure, border and filigree all connected, lit from behind the page by plain white.\nMotion: Unfold: cut one wedge, then open it around the centre in mirrored halves. After that, only a gentle flutter.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

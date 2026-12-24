@@ -1,0 +1,24 @@
+{
+ "id": "folk-night",
+ "name": "Folk night (Pandora Box A)",
+ "family": "Culture",
+ "engine": "canvas",
+ "look": "Deep indigo night in flat vector shapes, a haloed moon, temples edged in gold light, floating diyas, and a Mandana zigzag band at the foot.",
+ "motion": "Slow 2.5D parallax with a 4.5% push. Lamps bob on the water; stars twinkle; figures breathe about five pixels.",
+ "use": "Festivals, temples, night rituals told by Dadi",
+ "dur": 5,
+ "palette": [
+  "#141c3f",
+  "#3d3c57",
+  "#a36138",
+  "#e89f49",
+  "#fcd268",
+  "#fef7d7",
+  "#bc8d6e"
+ ],
+ "sources": [
+  "Cutline style library: #99 Devotional diya, #100 Festival fireworks",
+  "Own channel work: Pandora Box look A, episode 6"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"folk-night\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Deep indigo night in flat vector shapes, a haloed moon, temples edged in gold light, floating diyas, and a Mandana zigzag band at the foot.\nMotion: Slow 2.5D parallax with a 4.5% push. Lamps bob on the water; stars twinkle; figures breathe about five pixels.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,23 @@
+{
+ "id": "felt",
+ "name": "Wool felt",
+ "family": "Textile",
+ "engine": "canvas + GLSL",
+ "look": "Soft wool shapes with fuzzy edges and tangled fibres, stacked on a felt sheet and tacked down with running stitches.",
+ "motion": "Animate at 12 fps. Pieces drop in with a small squash, then the fuzz trembles between frames.",
+ "use": "Preschool, lullabies, cosy product stories",
+ "dur": 4,
+ "palette": [
+  "#95b3b8",
+  "#799396",
+  "#647f52",
+  "#bad2d1",
+  "#485738",
+  "#ac4c39",
+  "#cea343"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #419 Needle-felt stop motion, #37 Sheared mohair marionettes, #135 The comb of winter"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"felt\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Soft wool shapes with fuzzy edges and tangled fibres, stacked on a felt sheet and tacked down with running stitches.\nMotion: Animate at 12 fps. Pieces drop in with a small squash, then the fuzz trembles between frames.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

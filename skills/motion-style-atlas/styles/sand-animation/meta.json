@@ -1,0 +1,24 @@
+{
+ "id": "sand-animation",
+ "name": "Sand animation",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "Brown sand on a glowing table. Thin sand is amber, thick sand is black, and every line is a finger wiped clean.",
+ "motion": "Never cut. Wipe one picture away with a hand-wide stroke and pour the next into the space.",
+ "use": "Life stories, tributes, legends told in one take",
+ "dur": 4,
+ "palette": [
+  "#200500",
+  "#c39e61",
+  "#ae8245",
+  "#ddb97a",
+  "#f5d392",
+  "#97622a",
+  "#5a2407"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #440 Sand animation, #205 Black sand handwriting, #479 Flour silhouettes",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Scratchboard Long Take"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"sand-animation\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Brown sand on a glowing table. Thin sand is amber, thick sand is black, and every line is a finger wiped clean.\nMotion: Never cut. Wipe one picture away with a hand-wide stroke and pour the next into the space.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

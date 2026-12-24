@@ -1,0 +1,25 @@
+{
+ "id": "watercolor",
+ "name": "Watercolour wash",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "Transparent washes on cold-press paper. Pigment pools at the edges, blooms where it was wet, and leaves slivers of white paper between shapes.",
+ "motion": "Washes spread outward from the middle of each shape and dry lighter. Work back to front, sky first; keep the camera still.",
+ "use": "Storybooks, travel, monsoon, gentle narration",
+ "dur": 4,
+ "palette": [
+  "#e6d2b1",
+  "#75a0a7",
+  "#f4f0e8",
+  "#d47a45",
+  "#a95530",
+  "#d19f7a",
+  "#4c3d3e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #115 Watercolour storybook animation, #165 Watercolour backruns, #438 Expanding penumbra wash, #515 Colour Field soak-stain",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Watercolor Brush, Urban Sketch · Pen & Wash",
+  "Cutline style library: #39 Storybook, #136 Watercolour wash"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"watercolor\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Transparent washes on cold-press paper. Pigment pools at the edges, blooms where it was wet, and leaves slivers of white paper between shapes.\nMotion: Washes spread outward from the middle of each shape and dry lighter. Work back to front, sky first; keep the camera still.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

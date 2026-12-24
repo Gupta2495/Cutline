@@ -1,0 +1,24 @@
+{
+ "id": "spreadsheet",
+ "name": "Spreadsheet film",
+ "family": "Screen",
+ "engine": "canvas",
+ "look": "A plain worksheet, grey gridlines, a formula bar, and a picture painted entirely by cell colours.",
+ "motion": "Only do what a spreadsheet can: select, fill, sort, resize, type. The joke lands when the zoom reveals the image.",
+ "use": "Work humour, finance, data confessions",
+ "dur": 5,
+ "palette": [
+  "#fad7a2",
+  "#fafaf8",
+  "#cf6c3c",
+  "#4c91a8",
+  "#b18ea3",
+  "#147944",
+  "#4f2e3d"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Spreadsheet Film",
+  "Cutline style library: #53 Terminal typing"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"spreadsheet\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A plain worksheet, grey gridlines, a formula bar, and a picture painted entirely by cell colours.\nMotion: Only do what a spreadsheet can: select, fill, sort, resize, type. The joke lands when the zoom reveals the image.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

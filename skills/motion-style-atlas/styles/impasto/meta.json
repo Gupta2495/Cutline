@@ -1,0 +1,25 @@
+{
+ "id": "impasto",
+ "name": "Impasto oil",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "Thick oil strokes laid side by side, following the form, with bristle ridges catching light from the upper left.",
+ "motion": "Repaint on threes (8 fps) so strokes shimmer in place. Let the sky swirl slowly while solid forms hold.",
+ "use": "Emotional history, poetry, sunrise and storm scenes",
+ "dur": 4,
+ "palette": [
+  "#f0cd6b",
+  "#c6a752",
+  "#82883c",
+  "#bb4334",
+  "#658ba4",
+  "#46393c",
+  "#daddd0"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #8 Sunlit impasto, #116 Palette knife swipes, #249 Impressionism, #263 Post-Impressionism, #577 Sculptural encaustic painting",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Impasto Oil Painting",
+  "Cutline style library: #133 Living painting"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"impasto\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Thick oil strokes laid side by side, following the form, with bristle ridges catching light from the upper left.\nMotion: Repaint on threes (8 fps) so strokes shimmer in place. Let the sky swirl slowly while solid forms hold.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

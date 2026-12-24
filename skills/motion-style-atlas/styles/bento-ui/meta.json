@@ -1,0 +1,26 @@
+{
+ "id": "bento-ui",
+ "name": "Bento grid dashboard",
+ "family": "Screen",
+ "engine": "canvas",
+ "look": "Rounded tiles of unequal size on a quiet ground, each with a single number, chart or picture and generous padding.",
+ "motion": "Tiles scale in from the centre with short delays, then each performs once. Finish by letting one tile grow to fill the frame.",
+ "use": "Product features, results, weekly summaries",
+ "dur": 4,
+ "palette": [
+  "#f6efee",
+  "#23262a",
+  "#c9e265",
+  "#ff6445",
+  "#7a6cff",
+  "#fab29d",
+  "#73766e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #540 Responsive modular layout, #556 Knolling, #288 Vacuum fluorescent dashboard",
+  "Cinetic (MIT): Tray",
+  "Cutline style library: #20 KPI dashboard, #14 Stat counter, #83 Pricing table, #90 Annual report, #131 Keynote UI",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Bento-grid motion, Spring dashboard, Editorial dashboard"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"bento-ui\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Rounded tiles of unequal size on a quiet ground, each with a single number, chart or picture and generous padding.\nMotion: Tiles scale in from the centre with short delays, then each performs once. Finish by letting one tile grow to fill the frame.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

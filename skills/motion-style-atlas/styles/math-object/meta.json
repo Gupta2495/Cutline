@@ -1,0 +1,24 @@
+{
+ "id": "math-object",
+ "name": "One-object maths",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "A single luminous object on near-black, thin precise lines, and an equation that changes only when the picture does.",
+ "motion": "Transform the object step by step so the proof is visible. Never replace it. Pause a full second after each change.",
+ "use": "Maths, physics, algorithms",
+ "dur": 6,
+ "palette": [
+  "#0e1014",
+  "#439ba7",
+  "#3776ae",
+  "#294754",
+  "#ffffff",
+  "#68684d",
+  "#819396"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Oscilloscope Math",
+  "Cutline style library: #71 Equation solver, #77 Formula reveal, #107 Maths diagram, #129 One-object maths"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"math-object\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A single luminous object on near-black, thin precise lines, and an equation that changes only when the picture does.\nMotion: Transform the object step by step so the proof is visible. Never replace it. Pause a full second after each change.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

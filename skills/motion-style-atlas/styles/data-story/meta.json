@@ -1,0 +1,26 @@
+{
+ "id": "data-story",
+ "name": "Data storytelling",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "One chart at a time, direct labels, a single highlight colour, and a sentence that says what the shape means.",
+ "motion": "Morph, never cut: dots become bars become a line. Move the axis with the data and ring the point you are talking about.",
+ "use": "Reports, climate, money, journalism",
+ "dur": 5,
+ "palette": [
+  "#f5f5f0",
+  "#6e7478",
+  "#1e2834",
+  "#d84631",
+  "#c3c9cd",
+  "#5f9ed5",
+  "#a7958e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #406 Gravity histogram, #303 The icicle beneath the ice, #203 Travel-time terrain",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Data Storytelling, Data Physicalization",
+  "Cutline style library: #11 Bar chart race, #12 Growth line chart, #13 Donut reveal, #105 3D data chart, #132 Finance chart",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Recipe data bars, Animated tensile chart, Instrument dial motion"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"data-story\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: One chart at a time, direct labels, a single highlight colour, and a sentence that says what the shape means.\nMotion: Morph, never cut: dots become bars become a line. Move the axis with the data and ring the point you are talking about.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

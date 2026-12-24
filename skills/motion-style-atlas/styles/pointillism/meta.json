@@ -1,0 +1,24 @@
+{
+ "id": "pointillism",
+ "name": "Pointillism",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "Small round dabs of nearly pure colour. Neighbouring dots disagree on purpose, so the mix happens in the eye.",
+ "motion": "Dots settle from scattered to placed, then breathe slightly. Light changes by swapping dot colours, not by fading.",
+ "use": "Sunlight on water, gardens, slow mornings",
+ "dur": 4,
+ "palette": [
+  "#f3d378",
+  "#5a9696",
+  "#bfc4a4",
+  "#e29550",
+  "#4f94da",
+  "#b1657d",
+  "#493e5e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #256 Pointillism",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Firefly Pointillism"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"pointillism\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Small round dabs of nearly pure colour. Neighbouring dots disagree on purpose, so the mix happens in the eye.\nMotion: Dots settle from scattered to placed, then breathe slightly. Light changes by swapping dot colours, not by fading.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

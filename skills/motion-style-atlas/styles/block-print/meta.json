@@ -1,0 +1,25 @@
+{
+ "id": "block-print",
+ "name": "Hand block print (Bagh)",
+ "family": "Culture",
+ "engine": "canvas + GLSL",
+ "look": "Madder red and iron black stamped on cotton in a tight repeat. Each stamp lands slightly differently, with starved edges.",
+ "motion": "Stamp the repeat unit by unit with a tiny drop and thud, outline block first, colour block second.",
+ "use": "Textile heritage, Malwa and Rajasthan stories, brand patterns",
+ "dur": 4,
+ "palette": [
+  "#e4d8c1",
+  "#8e271e",
+  "#312625",
+  "#bdab96",
+  "#9d4338",
+  "#9b7769",
+  "#594f48"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #312 Javanese batik, #335 Islamic geometric pattern, #575 Super 8 daylight reversal, #607 İznik underglaze ceramics",
+  "Cinetic (MIT): Blockprint",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Pattern animation"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"block-print\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Madder red and iron black stamped on cotton in a tight repeat. Each stamp lands slightly differently, with starved edges.\nMotion: Stamp the repeat unit by unit with a tiny drop and thud, outline block first, colour block second.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

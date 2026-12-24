@@ -1,0 +1,15 @@
+{
+  "name": "motion-style-atlas",
+  "version": "1.0.0",
+  "description": "Video styles drawn in code: each with its own renderer, reference sheet, sample clip and prompt.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "render": "node engine/render.mjs",
+    "build": "node tools/build.mjs",
+    "site": "node tools/site.mjs"
+  },
+  "dependencies": { "@napi-rs/canvas": "^1.2.1" }
+}

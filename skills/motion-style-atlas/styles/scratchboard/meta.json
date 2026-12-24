@@ -1,0 +1,24 @@
+{
+ "id": "scratchboard",
+ "name": "Scratchboard",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "Fine white scratches cut into black ink. Light is something you carve out, so form appears only where the blade has been.",
+ "motion": "Reveal with a moving light: scratches appear where it passes. Long takes, no cuts.",
+ "use": "Night stories, mystery, wildlife, suspense",
+ "dur": 4,
+ "palette": [
+  "#070709",
+  "#212020",
+  "#5c5a56",
+  "#3e3d3b",
+  "#7f7d77",
+  "#aaa69e",
+  "#d9d4c9"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #36 Moonlit mezzotint, #88 Ballpoint tangles",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Scratchboard Long Take, Scratch Film"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"scratchboard\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fine white scratches cut into black ink. Light is something you carve out, so form appears only where the blade has been.\nMotion: Reveal with a moving light: scratches appear where it passes. Long takes, no cuts.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "stipple",
+ "name": "Ink stipple",
+ "family": "Print",
+ "engine": "canvas",
+ "look": "Tone built only from black dots on white paper. Dense where dark, scattered where light, with no outlines at all.",
+ "motion": "Dots arrive as if tapped in one by one, shadows first. When a form moves, the dots stay glued to it.",
+ "use": "Scientific illustration, tattoo-like portraits, quiet nature pieces",
+ "dur": 4,
+ "palette": [
+  "#fbfaf6",
+  "#171717",
+  "#c0bfbc",
+  "#323231",
+  "#90908e",
+  "#696867",
+  "#4e4e4d"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #511 Black ink stippling, #48 Ember stipple",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Stipple animation"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"stipple\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Tone built only from black dots on white paper. Dense where dark, scattered where light, with no outlines at all.\nMotion: Dots arrive as if tapped in one by one, shadows first. When a form moves, the dots stay glued to it.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

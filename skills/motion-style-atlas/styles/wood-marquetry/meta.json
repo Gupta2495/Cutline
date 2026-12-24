@@ -1,0 +1,23 @@
+{
+ "id": "wood-marquetry",
+ "name": "Wood marquetry",
+ "family": "Craft",
+ "engine": "canvas + GLSL",
+ "look": "Each shape is a different veneer with its own grain direction, fitted flush under satin varnish.",
+ "motion": "Pieces slide in from the side they were cut and drop flush with a click. Then a soft window reflection crosses the varnish.",
+ "use": "Craft, furniture, heritage, calm brand stories",
+ "dur": 4,
+ "palette": [
+  "#e9b473",
+  "#623b22",
+  "#c6965e",
+  "#a6794d",
+  "#885332",
+  "#fcd996",
+  "#291910"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #1 Chased brass marquetry, #202 Kerf-cut plywood concertina, #627 Turned wooden toys, #225 Arts and Crafts, #174 Rod theatre in carved blackwood"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"wood-marquetry\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Each shape is a different veneer with its own grain direction, fitted flush under satin varnish.\nMotion: Pieces slide in from the side they were cut and drop flush with a click. Then a soft window reflection crosses the varnish.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

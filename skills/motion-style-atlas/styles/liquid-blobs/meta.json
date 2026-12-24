@@ -1,0 +1,25 @@
+{
+ "id": "liquid-blobs",
+ "name": "Liquid motion",
+ "family": "Graphic",
+ "engine": "canvas + GLSL",
+ "look": "Glossy flat blobs that stretch, pinch off and flood the frame in clean candy colours.",
+ "motion": "Surface tension runs everything: necks thin before they break, droplets snap back round, floods end with a slosh.",
+ "use": "Beauty, drinks, transitions, playful brands",
+ "dur": 4,
+ "palette": [
+  "#5c38db",
+  "#fff7e6",
+  "#ff5c6e",
+  "#4429a2",
+  "#7e5de7",
+  "#bba8dd",
+  "#b34ca1"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #630 Liquid motion graphics, #309 Lipstick relief, #625 Inflatable typography",
+  "Cutline style library: #6 Liquid blobs",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Viscous fluid morph, Elastic squash and stretch"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"liquid-blobs\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Glossy flat blobs that stretch, pinch off and flood the frame in clean candy colours.\nMotion: Surface tension runs everything: necks thin before they break, droplets snap back round, floods end with a slosh.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

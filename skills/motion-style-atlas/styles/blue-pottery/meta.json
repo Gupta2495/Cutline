@@ -1,0 +1,23 @@
+{
+ "id": "blue-pottery",
+ "name": "Blue pottery tile",
+ "family": "Culture",
+ "engine": "canvas + GLSL",
+ "look": "Cobalt and turquoise brushed on white tile, under a thick glassy glaze with fine crackle and soft window reflections.",
+ "motion": "Paint in cobalt outline, then flood the colour, then fire it: the glaze gloss arrives last with a sweep of light.",
+ "use": "Craft, homeware, Rajasthan stories, elegant patterns",
+ "dur": 4,
+ "palette": [
+  "#f2f5f3",
+  "#9bc9e4",
+  "#37afb7",
+  "#295fab",
+  "#a19c92",
+  "#5b84c4",
+  "#e6b33c"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #607 İznik underglaze ceramics, #342 Korean inlaid celadon, #398 Chulucanas pottery, #39 Gilded flower porcelain, #22 Silk on china"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"blue-pottery\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Cobalt and turquoise brushed on white tile, under a thick glassy glaze with fine crackle and soft window reflections.\nMotion: Paint in cobalt outline, then flood the colour, then fire it: the glaze gloss arrives last with a sweep of light.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

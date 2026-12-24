@@ -1,0 +1,26 @@
+{
+ "id": "ink-wash",
+ "name": "Ink wash",
+ "family": "Paint",
+ "engine": "canvas + GLSL",
+ "look": "Black ink in water on rice paper: soft misty mountains, dry-brush bark, wide empty space, and one small red seal.",
+ "motion": "One long breath. Ink bleeds outward from the stroke, mist drifts sideways, the boat moves almost imperceptibly, and the seal lands last.",
+ "use": "Poetry, meditation, legends, rivers and mist",
+ "dur": 5,
+ "palette": [
+  "#ede8dd",
+  "#d7d2c8",
+  "#c0bcb4",
+  "#0d0e0f",
+  "#8a8882",
+  "#af372d",
+  "#4b4a48"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #473 Chinese ink wash painting, #81 Split brush ink, #38 Airbrushed railway poster",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Chinese Ink Wash",
+  "Cinetic (MIT): Ink on white",
+  "Cutline style library: #93 Ink wash, #134 Stroke-by-stroke ink wash"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"ink-wash\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Black ink in water on rice paper: soft misty mountains, dry-brush bark, wide empty space, and one small red seal.\nMotion: One long breath. Ink bleeds outward from the stroke, mist drifts sideways, the boat moves almost imperceptibly, and the seal lands last.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "circuit-board",
+ "name": "Circuit board",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "Green-black solder mask, copper traces at 45°, silver pads, one big chip, and pulses of light running the tracks.",
+ "motion": "Signals travel at one constant speed and everything reacts on arrival. Light a path to tell a sequence.",
+ "use": "AI, chips, networks, reaction-time stories",
+ "dur": 4,
+ "palette": [
+  "#062e21",
+  "#155c40",
+  "#2f8965",
+  "#64a37b",
+  "#a6c2b8",
+  "#444646",
+  "#e9eee4"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #555 Circuit board macro, #500 Electrical contact drawing",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Circuit Board"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"circuit-board\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Green-black solder mask, copper traces at 45°, silver pads, one big chip, and pulses of light running the tracks.\nMotion: Signals travel at one constant speed and everything reacts on arrival. Light a path to tell a sequence.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "embroidery",
+ "name": "Silk embroidery",
+ "family": "Textile",
+ "engine": "canvas + GLSL",
+ "look": "Silk satin stitch on dark cloth. Threads run across each shape in one direction and flash light as the angle changes; gold cord outlines the edges.",
+ "motion": "Sew shapes in one at a time along the thread direction, then roll a highlight across the silk.",
+ "use": "Weddings, textile heritage, fashion, invitations",
+ "dur": 4,
+ "palette": [
+  "#4c0d23",
+  "#b6ad7e",
+  "#9b8e5c",
+  "#43986e",
+  "#5e79ad",
+  "#2fa0a5",
+  "#56508c"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #22 Silk on china, #27 Moonlit brocade, #118 Two-faced spangle cloth, #437 Sympathetic embroidery",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Gilded Illumination"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"embroidery\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Silk satin stitch on dark cloth. Threads run across each shape in one direction and flash light as the angle changes; gold cord outlines the edges.\nMotion: Sew shapes in one at a time along the thread direction, then roll a highlight across the silk.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

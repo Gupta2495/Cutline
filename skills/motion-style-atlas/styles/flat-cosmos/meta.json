@@ -1,0 +1,24 @@
+{
+ "id": "flat-cosmos",
+ "name": "Flat science journey",
+ "family": "Graphic",
+ "engine": "canvas + GLSL",
+ "look": "Rounded shapes in deep violet, teal and hot orange, with soft inner gradients, rim glows and no outlines.",
+ "motion": "One continuous zoom through scales. Each world is hidden inside the last one; ease in, linger, dive.",
+ "use": "Big science, scale, philosophy, curiosity",
+ "dur": 5,
+ "palette": [
+  "#f5718f",
+  "#39c7c9",
+  "#9bf98a",
+  "#fdc0b8",
+  "#aa79fc",
+  "#ffc553",
+  "#814be7"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Scale Zoom Explainer",
+  "Cutline style library: #128 Flat science journey, #60 Space & planets, #119 Continuous action explainer"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"flat-cosmos\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Rounded shapes in deep violet, teal and hot orange, with soft inner gradients, rim glows and no outlines.\nMotion: One continuous zoom through scales. Each world is hidden inside the last one; ease in, linger, dive.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

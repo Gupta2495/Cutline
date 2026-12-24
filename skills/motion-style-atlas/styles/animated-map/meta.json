@@ -1,0 +1,26 @@
+{
+ "id": "animated-map",
+ "name": "Animated map",
+ "family": "Data",
+ "engine": "canvas + GLSL",
+ "look": "Aged relief map with soft hill shading, inked rivers and hand-set names; the route is the only bright thing on it.",
+ "motion": "Lead with the line. The camera follows its tip, names appear just ahead of it, and terrain drifts in parallax.",
+ "use": "Travel, rivers, wars, trade routes, migrations",
+ "dur": 5,
+ "palette": [
+  "#c6b082",
+  "#ead39f",
+  "#a38b63",
+  "#d23521",
+  "#b5d4cc",
+  "#473023",
+  "#81533a"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #203 Travel-time terrain, #53 Chitin interference, #564 Global flow map",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): 3D Map Explainer",
+  "Cutline style library: #15 Map route, #78 Geography map, #97 Documentary map",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Animated cartography"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"animated-map\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Aged relief map with soft hill shading, inked rivers and hand-set names; the route is the only bright thing on it.\nMotion: Lead with the line. The camera follows its tip, names appear just ahead of it, and terrain drifts in parallax.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

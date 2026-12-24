@@ -1,0 +1,26 @@
+{
+ "id": "engraving",
+ "name": "Copperplate engraving",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "Fine black lines that swell and thin to make tone, cross-hatched in the shadows, on cream plate paper like an old natural-history book.",
+ "motion": "Let the lines grow from the darkest areas outward, then hold still. Movement comes from a slow push-in, never from wobble.",
+ "use": "History, science, currency and heritage branding",
+ "dur": 4,
+ "palette": [
+  "#eae1d0",
+  "#857e74",
+  "#2a2421",
+  "#5c564f",
+  "#a49d90",
+  "#beb6a8",
+  "#3e3833"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #221 Swell cut engraving, #242 Roulette engraving, #228 Drypoint burr",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Copperplate Engraving",
+  "Cutline style library: #122 Vintage sketch",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Botanical ink engraving"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"engraving\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fine black lines that swell and thin to make tone, cross-hatched in the shadows, on cream plate paper like an old natural-history book.\nMotion: Let the lines grow from the darkest areas outward, then hold still. Movement comes from a slow push-in, never from wobble.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

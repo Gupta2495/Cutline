@@ -1,0 +1,26 @@
+{
+ "id": "dark-keynote",
+ "name": "Dark tech keynote",
+ "family": "Screen",
+ "engine": "raymarched GLSL",
+ "look": "Near-black stage, a single object drawn by rim light, a faint floor reflection and one calm white sentence.",
+ "motion": "Light arrives before the object. Rotate a few degrees over the whole shot; the sentence fades up word by word.",
+ "use": "Product launches, premium tech, chapter breaks",
+ "dur": 4,
+ "palette": [
+  "#020409",
+  "#090d1f",
+  "#141c3b",
+  "#303853",
+  "#6b7182",
+  "#f5f5f5",
+  "#b6b6b9"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #507 Black-on-black rim lighting, #414 Flush black glass, #6 Orbital backlight, #611 Automotive strip lighting",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Dark Tech Keynote",
+  "Cinetic (MIT): Ember, Dark stage, shaped light and glass",
+  "Cutline style library: #81 Product launch, #106 3D object explainer"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"dark-keynote\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Near-black stage, a single object drawn by rim light, a faint floor reflection and one calm white sentence.\nMotion: Light arrives before the object. Rotate a few degrees over the whole shot; the sentence fades up word by word.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

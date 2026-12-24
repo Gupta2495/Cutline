@@ -1,0 +1,26 @@
+{
+ "id": "swiss-grid",
+ "name": "Swiss grid",
+ "family": "Graphic",
+ "engine": "canvas",
+ "look": "Tight grotesk type locked to a visible grid, lots of white, one red shape doing all the work.",
+ "motion": "Everything moves along grid lines and stops dead on the beat. One element at a time; no fades, no bounce.",
+ "use": "Brand films, announcements, talks, tech and design",
+ "dur": 4,
+ "palette": [
+  "#f3f1ed",
+  "#111111",
+  "#e3261b",
+  "#484847",
+  "#696867",
+  "#c5c4c0",
+  "#ec8f88"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #134 Swiss International Typographic Style, #351 International Style glass architecture",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Swiss Motion Graphics",
+  "Cinetic (MIT): Drafting, Swiss poster type",
+  "Cutline style library: #3 Swiss minimal"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"swiss-grid\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Tight grotesk type locked to a visible grid, lots of white, one red shape doing all the work.\nMotion: Everything moves along grid lines and stops dead on the beat. One element at a time; no fades, no bounce.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

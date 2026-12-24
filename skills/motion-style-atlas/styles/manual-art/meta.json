@@ -1,0 +1,25 @@
+{
+ "id": "manual-art",
+ "name": "Instruction manual",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "Even black outlines on white, no shading, numbered steps, a cheerful featureless person, big arrows and crossed-out mistakes.",
+ "motion": "One action per step. The arrow moves first, the part follows, a tick confirms. Mistakes get a shake and a cross.",
+ "use": "How-to, DIY, safety, jokes about furniture",
+ "dur": 4,
+ "palette": [
+  "#ffffff",
+  "#131313",
+  "#373737",
+  "#d2d2d2",
+  "#818181",
+  "#5d5d5d",
+  "#adadad"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #525 Hidden-line instruction drawing",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Instruction Manual Art, Line-Art Cutaway",
+  "Cutline style library: #29 Step-by-step"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"manual-art\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Even black outlines on white, no shading, numbered steps, a cheerful featureless person, big arrows and crossed-out mistakes.\nMotion: One action per step. The arrow moves first, the part follows, a tick confirms. Mistakes get a shake and a cross.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

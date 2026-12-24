@@ -1,0 +1,23 @@
+{
+ "id": "sandstone-relief",
+ "name": "Sandstone relief",
+ "family": "Craft",
+ "engine": "canvas + GLSL",
+ "look": "Figures carved out of warm sandstone, rounded and worn, with chisel marks and grit. Raking light does all the drawing.",
+ "motion": "Fix the carving and move the sun. Shadows lengthen across it from dawn to noon; dust drifts through the beam.",
+ "use": "Temples, forts, archaeology, epics",
+ "dur": 4,
+ "palette": [
+  "#b09978",
+  "#9a8566",
+  "#c4ac88",
+  "#806c52",
+  "#d7c19c",
+  "#34261f",
+  "#523d2e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #319 Egyptian sunken relief, #87 Basalt shadow relief, #17 Attic red figure, #47 Wicker and embers, #514 Pierced modernist sculpture, #55 Wind-cut salt relief"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"sandstone-relief\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Figures carved out of warm sandstone, rounded and worn, with chisel marks and grit. Raking light does all the drawing.\nMotion: Fix the carving and move the sun. Shadows lengthen across it from dawn to noon; dust drifts through the beam.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

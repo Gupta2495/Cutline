@@ -1,0 +1,11 @@
+// Brass repousse: hammered metal, bright ridges, dark patina in the recesses.
+export default { id: 'brass-repousse', name: 'Hammered brass', family: 'Craft', subject: 'peacock', sdf: true,
+  look: 'Sheet brass pushed out from behind: soft bright ridges, planished hammer dimples and black patina in the recesses.',
+  motion: 'Turn the light around the plate slowly. Let highlights run along ridges like liquid.',
+  use: 'Royal history, awards, festival metalware, titles', refs: { cpp: [1, 18, 20, 153, 229] },
+  pal: { sky: '#000', main: '#c0c0c0', main2: '#6a6a6a', accent: '#ffffff', accent2: '#b0b0b0', dark: '#303030', light: '#ffffff', sun: '#aaa', far: '#444', mid: '#666', near: '#888', skin: '#bbb', water: '#555', water2: '#999' },
+  layers: [(c, t, E) => { E.bg(c, '#000'); const R = Math.min(E.hw, 49); E.stroke(c, E.ell(0, 0, R - 3), '#fff', 3); E.stroke(c, E.ell(0, 0, R - 10), '#fff', 1.2); for (let i = 0; i < 40; i++) { const a = i / 40 * E.TAU; E.fill(c, E.ell(Math.cos(a) * (R - 6.6), Math.sin(a) * (R - 6.6), 1.5), '#ddd'); } E.paint(c, E.place(E.subjects[E.subject](2), 0, 26, .68), E.pal); if (!E.tall) for (const s of [-1, 1]) for (let i = 0; i < 5; i++) E.paint(c, E.place(E.subjects.lotus(2), s * 70, -32 + i * 17, .2), E.pal); }],
+  glsl: `float H(vec2 p){float v=textureLod(U0,toUV(p),1.5).r;float e=edge(p);float in_=smoothstep(.02,.15,v);float h=in_*(sqrt(1.-pow(1.-clamp(e/2.6,0.,1.),2.))*1.5+v*.5);vec2 g=p/1.7;vec2 id=floor(g);float m=9.;for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++){vec2 i=id+vec2(x,y);m=min(m,length(g-i-.5-(h22(i)-.5)*.7));}h+=(1.-in_*.8)*m*m*.42;return h;}
+vec3 shade(vec2 uv,vec2 p){float d=.14;float h=H(p);vec3 n=normalize(vec3(H(p-vec2(d,0))-H(p+vec2(d,0)),H(p-vec2(0,d))-H(p+vec2(0,d)),.5));float a=T*.7-2.4;vec3 l=normalize(vec3(cos(a)*.9,sin(a)*.9,.62));vec3 v=vec3(0,0,1);vec3 r=reflect(-v,n);
+ float env=.16+.55*pow(.5+.5*r.y*-1.,2.)+.3*smoothstep(.2,.9,sin(r.x*4.+a)*.5+.5)*.6;float sp=pow(max(dot(r,l),0.),26.)*2.2+pow(max(dot(r,normalize(vec3(.6,-.5,.4))),0.),60.)*1.1;float di=max(dot(n,l),0.);
+ vec3 br=vec3(.98,.68,.29);vec3 c=br*(env*1.05+di*.42)+vec3(1.,.86,.58)*sp;float pat=smoothstep(.8,.0,h)*.75*smoothstep(.0,1.8,edge(p)*-1.+1.9)+.25*smoothstep(.5,.8,fbm(p*.4));c=mix(c,vec3(.07,.05,.035)+c*.18,clamp(pat,0.,.9));return aces(c*.95)*vig(uv);}` };

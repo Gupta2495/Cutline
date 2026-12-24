@@ -1,0 +1,8 @@
+// Layered cut paper with real drop shadows and parallax.
+export default { id: 'papercut-layers', name: 'Layered paper cut-out', family: 'Paper', scene: 'jungle', step: 12,
+  look: 'Coloured card cut by hand and stacked with spacers, so each layer throws a soft shadow on the one behind.',
+  motion: 'Slide layers on from the edges like stage flats, overshoot a little, then drift the camera sideways for parallax.',
+  use: 'Folk stories, explainers, kids, brand films', refs: { cpp: [35, 90, 426, 152, 461], cut: [23, 98], cin: ['Paper collage'], vsr: ['Paper cut-out', 'Cut-paper collage'] },
+  pal: { sky: '#fbe2b4', sun: '#f26b4a', far: '#f0b48a', mid: '#e08a6a', near: '#3f6a5a', main: '#6a7fae', main2: '#4f8a6a', accent: '#f5b83a', accent2: '#c23b5a', dark: '#33404a', light: '#fffaf0', skin: '#b0703f', water: '#3f86a0', water2: '#a9d4dc' },
+  draw(c, t, E) { const sh = E.cam(E.art(t), Math.sin(t * .7) * -7), zs = [...new Set(sh.map(o => o.z ?? .5))]; zs.forEach((z, i) => { const k = E.spring(t - i * .14, 1.7, .55), L = E.temp(d => { E.paint(d, sh.filter(o => (o.z ?? .5) == z), E.pal); }); c.save(); c.translate((i % 2 ? 1 : -1) * (1 - k) * (i ? 90 : 0), i ? (1 - k) * 20 : 0); if (i) { c.shadowColor = 'rgba(40,20,20,.42)'; c.shadowBlur = (1 + z * 2.6) * E.u; c.shadowOffsetX = (.5 + z * 1.1) * E.u; c.shadowOffsetY = (.8 + z * 1.6) * E.u; } E.put(c, L); c.restore(); }); },
+  glsl: `vec3 shade(vec2 uv,vec2 p){vec3 c=tx(p).rgb;float id=floor(lum(c)*17.);float f=vn((rot(id)*p)*vec2(1.2,5.))*.5+vn(p*8.)*.5;float d=.12;vec3 a=tx(p-vec2(d,d)).rgb,b=tx(p+vec2(d,d)).rgb;float ed=clamp(lum(b)-lum(a),-.4,.4);c*=.93+.12*f;c+=ed*-.12;return c*(.82+.22*vig(uv));}` };

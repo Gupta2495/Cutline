@@ -1,0 +1,25 @@
+{
+ "id": "plasticine",
+ "name": "Plasticine relief",
+ "family": "Craft",
+ "engine": "canvas + GLSL",
+ "look": "Flat scenes pressed out of coloured modelling clay, with fingerprints, soft rounded edges and small shadows.",
+ "motion": "Twelve frames a second with a new thumbprint every other frame. Shapes swell into place instead of fading.",
+ "use": "Kids’ rhymes, playful explainers, food",
+ "dur": 4,
+ "palette": [
+  "#6fb1da",
+  "#3679be",
+  "#4a312b",
+  "#a55332",
+  "#eba141",
+  "#86a981",
+  "#bab2d8"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #4 Thumbprint clay, #363 Play-Doh stop motion, #595 Preschool playdough animation, #146 Clay cane portraiture",
+  "Cutline style library: #36 Clay look",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Stepped clay animation"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"plasticine\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Flat scenes pressed out of coloured modelling clay, with fingerprints, soft rounded edges and small shadows.\nMotion: Twelve frames a second with a new thumbprint every other frame. Shapes swell into place instead of fading.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

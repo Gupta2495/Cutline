@@ -1,0 +1,27 @@
+{
+ "id": "exploded-view",
+ "name": "Exploded view",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "Clean shaded parts floating apart along one axis on a pale ground, each with a thin leader and a small number.",
+ "motion": "Ease the parts out in order, hold long enough to read, then snap it back together with a click.",
+ "use": "Products, repairs, anatomy, recipes",
+ "dur": 5,
+ "palette": [
+  "#e1e5e9",
+  "#9facbe",
+  "#2a65d0",
+  "#d75d27",
+  "#1b489f",
+  "#35343c",
+  "#ff9869"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #231 Exploded axial drawing, #224 Following cutaway, #454 Two-way louvre carving",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Exploded Teardown, Color-Coded Mechanism",
+  "Cutline style library: #72 Science diagram, #106 3D object explainer",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Exploded technical view, Faceted 3D product view",
+  "Library: Teardown (lead)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"exploded-view\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Clean shaded parts floating apart along one axis on a pale ground, each with a thin leader and a small number.\nMotion: Ease the parts out in order, hold long enough to read, then snap it back together with a click.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

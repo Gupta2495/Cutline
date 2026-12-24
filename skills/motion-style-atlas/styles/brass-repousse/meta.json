@@ -1,0 +1,23 @@
+{
+ "id": "brass-repousse",
+ "name": "Hammered brass",
+ "family": "Craft",
+ "engine": "canvas + GLSL",
+ "look": "Sheet brass pushed out from behind: soft bright ridges, planished hammer dimples and black patina in the recesses.",
+ "motion": "Turn the light around the plate slowly. Let highlights run along ridges like liquid.",
+ "use": "Royal history, awards, festival metalware, titles",
+ "dur": 4,
+ "palette": [
+  "#7f662f",
+  "#644d20",
+  "#93793a",
+  "#a58b49",
+  "#b6a269",
+  "#c6b584",
+  "#e2dac2"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #1 Chased brass marquetry, #18 Chased silver, #20 Gilded civic relief, #153 Lost-wax bronze and refractory plaster, #229 Rolling copper"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"brass-repousse\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Sheet brass pushed out from behind: soft bright ridges, planished hammer dimples and black patina in the recesses.\nMotion: Turn the light around the plate slowly. Let highlights run along ridges like liquid.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

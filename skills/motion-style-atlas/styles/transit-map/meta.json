@@ -1,0 +1,25 @@
+{
+ "id": "transit-map",
+ "name": "Transit map",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "Fat coloured lines that turn only at 45°, white station dots, plenty of air and one confident typeface.",
+ "motion": "Grow each line from its first stop; stations pop as the line passes. Then follow one train and let the map scroll under it.",
+ "use": "Journeys, histories, careers, any story with stops",
+ "dur": 5,
+ "palette": [
+  "#f7f7f2",
+  "#e0322c",
+  "#339964",
+  "#8e72bf",
+  "#f2b705",
+  "#282d38",
+  "#df8883"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #619 Schematic transit map",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Transit Map",
+  "Cutline style library: #16 Timeline"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"transit-map\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fat coloured lines that turn only at 45°, white station dots, plenty of air and one confident typeface.\nMotion: Grow each line from its first stop; stations pop as the line passes. Then follow one train and let the map scroll under it.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

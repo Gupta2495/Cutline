@@ -1,0 +1,55 @@
+---
+name: motion-style-atlas
+description: Make a short video in a named visual style by drawing it in code. Holds a library of distinct motion styles (print, paint, Indian folk art, craft, textile, paper, graphic, data, screen, retro, cartoon, light, 3D, science, editorial), each with working render code, a reference sheet, a sample clip and a prompt. Use when someone asks for a video, reel, animation or motion graphic "in the style of" a material, art form, era or medium, wants to compare looks before choosing one, or names a style from the atlas. Not for editing existing footage.
+license: MIT
+---
+
+# Motion Style Atlas
+
+Every style is a small program. You change the program; you do not ask a video model.
+
+```
+styles/<id>/style.mjs    the drawing code
+styles/<id>/STYLE.md     look, motion rule, palette, knobs, prompt, sources
+styles/<id>/sheet.jpg    wide and vertical frames, five moments, palette
+styles/<id>/clip.mp4     the sample
+references/styles.md     one line per style, by family
+references/engine.md     drawing helpers, shader helpers, how to add a style
+```
+
+## Workflow
+
+1. **Pick the style.** If the person named one, find it in `references/styles.md`. If not, offer three that differ in material and mood, and show their `sheet.jpg`. Match the style to the story: folk art for legends, blueprint for how-it-works, data-story for numbers.
+2. **Read `STYLE.md`, look at `sheet.jpg`, then read `style.mjs`.** The motion line is a rule, not a suggestion. A linocut that glides is no longer a linocut.
+3. **Write the beats.** One idea per scene, three to five scenes, a hook in the first two seconds. Write the on-screen words now; keep them under seven per scene.
+4. **Make a new folder** `styles/<your-film>/style.mjs` starting from a copy. Replace the drawing, keep the palette, line quality, surface treatment and timing. For several scenes, switch on `t` inside `draw`.
+5. **Check stills before you render.** One frame per scene, plus the first frame:
+   `node engine/render.mjs <your-film> --w 1080 --h 1920 --still 0,2,6,11 --out frames/check`
+   Look at every still. Fix clipped words, empty halves, overlaps and unreadable contrast.
+6. **Render.** `node engine/render.mjs <your-film> --w 1080 --h 1920 --dur 20 --fps 30 --audio voice.mp3 --out film.mp4`
+7. **Watch the result** by pulling six evenly spaced frames from the MP4 and looking at them. Say plainly what you did not check.
+
+## Quick use without writing code
+
+```sh
+npm install
+python3 -m pip install moderngl            # only for styles with a shader pass
+node engine/render.mjs stained-glass --out film.mp4
+node engine/render.mjs split-flap --w 1080 --h 1920 --text.rows "PUNE  07:10  ON TIME"
+node engine/render.mjs linocut --subject peacock --pal.main "#0b5d4e"
+```
+
+Subjects: temple, elephant, peacock, diya, lotus, fish, boat, tree, hut, woman, kite, chai, rocket, auto, bird. Scenes: ghat, village, jungle, sky.
+
+## Rules that keep it good
+
+- Draw at the real aspect ratio. Check `E.tall` and recompose for vertical; do not crop a wide frame.
+- Time comes from `t` only. No `Math.random`, no `Date`. The same second must always give the same frame.
+- One surface treatment per film. Do not stack grain, glow and paper because they are available.
+- Hold still. Most styles want at least a third of the time without movement.
+- Text needs the right script. Devanagari works in the bundled Hind, Rozha One, Baloo 2, Tiro, Yatra One, Modak and Kalam; pass the Latin family name and the engine picks the glyphs.
+- Do not draw known characters, logos or a living artist's signature work. A style here is a material or a tradition, not a person's hand.
+
+## Requirements
+
+Node 20 or later, ffmpeg, and for shader styles Python 3 with `moderngl` and an OpenGL 3.3 driver (Mesa software rendering is enough: `apt install libegl1 libgl1-mesa-dri libgbm1`). No browser, no GPU, no account, no network after install.

@@ -1,0 +1,23 @@
+{
+ "id": "mandana",
+ "name": "Mandana wall art",
+ "family": "Culture",
+ "engine": "canvas + GLSL",
+ "look": "White lime lines drawn by finger on a red-ochre mud wall: squares inside squares, stepped triangles, lattices and paired peacocks.",
+ "motion": "Draw it the way a hand would: centre diamond first, then outward ring by ring, corners last. The line has a pulse, thick then thin.",
+ "use": "Malwa and Rajasthan stories, Diwali, episode frames",
+ "dur": 4,
+ "palette": [
+  "#933c21",
+  "#dfd2c3",
+  "#b6816b",
+  "#c49e8a",
+  "#d5c0b0",
+  "#ece2d2",
+  "#a55c44"
+ ],
+ "sources": [
+  "Own channel work: Pandora Box Mandana test, Pandora Box frame band"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"mandana\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: White lime lines drawn by finger on a red-ochre mud wall: squares inside squares, stepped triangles, lattices and paired peacocks.\nMotion: Draw it the way a hand would: centre diamond first, then outward ring by ring, corners last. The line has a pulse, thick then thin.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

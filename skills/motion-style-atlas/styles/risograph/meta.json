@@ -1,0 +1,25 @@
+{
+ "id": "risograph",
+ "name": "Risograph",
+ "family": "Print",
+ "engine": "canvas + GLSL",
+ "look": "Fluorescent pink, blue and yellow inks overprint on warm uncoated paper. Each ink sits a hair off register and breaks into speckle instead of smooth tone.",
+ "motion": "Animate on twos (12 fps). Bring the inks in one drum pass at a time, then let the grain boil and the register drift by a fraction of a millimetre.",
+ "use": "Event posters, indie music, zines, playful explainers",
+ "dur": 4,
+ "palette": [
+  "#f0e1b9",
+  "#f1d772",
+  "#153558",
+  "#ef6035",
+  "#375e8f",
+  "#7b8da9",
+  "#ed7a66"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #470 Risograph, #123 Clocked colour proofs, #235 Open bite etching",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Risograph Print",
+  "Cutline style library: #50 Risograph"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"risograph\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fluorescent pink, blue and yellow inks overprint on warm uncoated paper. Each ink sits a hair off register and breaks into speckle instead of smooth tone.\nMotion: Animate on twos (12 fps). Bring the inks in one drum pass at a time, then let the grain boil and the register drift by a fraction of a millimetre.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

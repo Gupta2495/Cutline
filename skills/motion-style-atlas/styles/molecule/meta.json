@@ -1,0 +1,25 @@
+{
+ "id": "molecule",
+ "name": "Molecular motion",
+ "family": "Science",
+ "engine": "canvas",
+ "look": "Glossy balls and sticks in clear colours on a pale lab ground, with soft shadows, labels in plain type and gentle vibration.",
+ "motion": "Everything jitters a little, always. Bonds stretch before they break; new bonds snap with a flash and settle.",
+ "use": "Chemistry, medicine, food, materials",
+ "dur": 4,
+ "palette": [
+  "#d7e2eb",
+  "#e7eef4",
+  "#c1ccd6",
+  "#b92b23",
+  "#e74b3d",
+  "#f37c6b",
+  "#283b4f"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #259 Granular force chains, #455 Hydraulic jump relief",
+  "Cutline style library: #110 Glow atom, #72 Science diagram",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Molecular motion graphic"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"molecule\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Glossy balls and sticks in clear colours on a pale lab ground, with soft shadows, labels in plain type and gentle vibration.\nMotion: Everything jitters a little, always. Bonds stretch before they break; new bonds snap with a flash and settle.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

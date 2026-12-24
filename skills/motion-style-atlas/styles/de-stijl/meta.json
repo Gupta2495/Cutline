@@ -1,0 +1,24 @@
+{
+ "id": "de-stijl",
+ "name": "De Stijl grid",
+ "family": "Graphic",
+ "engine": "canvas + GLSL",
+ "look": "Thick black bars divide a white field into unequal rectangles; only a few carry red, blue or yellow.",
+ "motion": "Slide the bars. Rectangles grow, starve and swap colour as the divisions move, never as separate objects.",
+ "use": "Architecture, planning, loops, editorial openers",
+ "dur": 4,
+ "palette": [
+  "#e9e6dc",
+  "#f1c516",
+  "#1b3d90",
+  "#131215",
+  "#d4221e",
+  "#504411",
+  "#5d6063"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #120 De Stijl, #466 Precisionism",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Bauhaus Shapes"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"de-stijl\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Thick black bars divide a white field into unequal rectangles; only a few carry red, blue or yellow.\nMotion: Slide the bars. Rectangles grow, starve and swap colour as the divisions move, never as separate objects.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "mosaic",
+ "name": "Stone mosaic",
+ "family": "Craft",
+ "engine": "canvas + GLSL",
+ "look": "Small stone and glass tiles set in pale grout. Rows run parallel to each outline, and no two tiles share quite the same colour or tilt.",
+ "motion": "Lay the tiles outward from the outline in quick clicks. Afterwards let a low light rake across so tiles glint in turn.",
+ "use": "Ancient history, religion, water themes",
+ "dur": 4,
+ "palette": [
+  "#2a5766",
+  "#637270",
+  "#978f7e",
+  "#5d8992",
+  "#723a29",
+  "#c1753f",
+  "#d4c1ad"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #15 Gilt smalti, #26 Marble tesserae, #390 Blister mosaic",
+  "Cutline style library: #138 Roman mosaic"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"mosaic\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Small stone and glass tiles set in pale grout. Rows run parallel to each outline, and no two tiles share quite the same colour or tilt.\nMotion: Lay the tiles outward from the outline in quick clicks. Afterwards let a low light rake across so tiles glint in turn.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

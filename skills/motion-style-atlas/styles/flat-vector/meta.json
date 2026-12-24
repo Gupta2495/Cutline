@@ -1,0 +1,26 @@
+{
+ "id": "flat-vector",
+ "name": "Flat vector explainer",
+ "family": "Graphic",
+ "engine": "canvas",
+ "look": "Clean shapes without outlines, a limited friendly palette, long 45° shadows and simplified app screens.",
+ "motion": "Snappy eases with a little overshoot. One idea per scene, camera barely moves, objects morph into the next object.",
+ "use": "Apps, fintech, services, how-it-works",
+ "dur": 4,
+ "palette": [
+  "#5f6ffa",
+  "#f7f8ff",
+  "#252950",
+  "#ffd562",
+  "#26c585",
+  "#b8bef3",
+  "#a3664a"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #628 Long-shadow graphics, #33 Echo contours",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Scale Zoom Explainer",
+  "Cutline style library: #28 Flat explainer, #29 Step-by-step, #54 App walkthrough, #117 Flat vector promo",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Monoline icon morph"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"flat-vector\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Clean shapes without outlines, a limited friendly palette, long 45° shadows and simplified app screens.\nMotion: Snappy eases with a little overshoot. One idea per scene, camera barely moves, objects morph into the next object.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

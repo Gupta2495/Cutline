@@ -1,0 +1,23 @@
+{
+ "id": "madhubani",
+ "name": "Madhubani",
+ "family": "Culture",
+ "engine": "canvas + GLSL",
+ "look": "Double black outlines with the gap ticked by fine lines, flat plant colours, and flowers or leaves filling every empty patch.",
+ "motion": "Outline first, then hatch, then colour, then fill the background with flowers. Living parts swim or sway inside a fixed border.",
+ "use": "Folk legends, nature, women’s art, festivals",
+ "dur": 4,
+ "palette": [
+  "#eddcba",
+  "#ab9c84",
+  "#3f6c44",
+  "#b53625",
+  "#3e2c24",
+  "#e0981c",
+  "#28528a"
+ ],
+ "sources": [
+  "Cutline style library: #92 Madhubani folk"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"madhubani\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Double black outlines with the gap ticked by fine lines, flat plant colours, and flowers or leaves filling every empty patch.\nMotion: Outline first, then hatch, then colour, then fill the background with flowers. Living parts swim or sway inside a fixed border.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,25 @@
+{
+ "id": "grain-gradient",
+ "name": "Grainy gradient",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "Huge soft colour fields melting into each other under heavy fine grain, with one small line of type.",
+ "motion": "So slow it is felt more than seen. Light source drifts, grain flickers, the type fades by letter.",
+ "use": "Backgrounds, meditation, music, premium openers",
+ "dur": 4,
+ "palette": [
+  "#ca3f39",
+  "#93374c",
+  "#e25247",
+  "#9b4870",
+  "#aa7bb7",
+  "#b86384",
+  "#f9eae4"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #539 Mesh gradient abstraction, #515 Colour Field soak-stain, #543 American Tonalism",
+  "Cinetic (MIT): Soft air",
+  "Cutline style library: #114 Grainy gradient opener"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"grain-gradient\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Huge soft colour fields melting into each other under heavy fine grain, with one small line of type.\nMotion: So slow it is felt more than seen. Light source drifts, grain flickers, the type fades by letter.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

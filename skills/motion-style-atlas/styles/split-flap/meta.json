@@ -1,0 +1,25 @@
+{
+ "id": "split-flap",
+ "name": "Split-flap board",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "Rows of black flaps with cream condensed letters, a hinge line through the middle, and the odd worn edge.",
+ "motion": "Flip through wrong letters before landing. Stagger left to right; the clatter is half the effect.",
+ "use": "Travel, countdowns, lists, reveals",
+ "dur": 4,
+ "palette": [
+  "#1d1d1d",
+  "#3d3c3b",
+  "#b0a38e",
+  "#fdf9e4",
+  "#bfe0a0",
+  "#a75f39",
+  "#d5a839"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #281 Magnetic flip signs, #295 Electrophoretic luggage tags",
+  "Cutline style library: #9 Countdown reveal",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Split-flap typography"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"split-flap\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Rows of black flaps with cream condensed letters, a hinge line through the middle, and the odd worn edge.\nMotion: Flip through wrong letters before landing. Stagger left to right; the clatter is half the effect.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

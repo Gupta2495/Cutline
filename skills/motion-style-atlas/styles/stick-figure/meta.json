@@ -1,0 +1,24 @@
+{
+ "id": "stick-figure",
+ "name": "Stick figures",
+ "family": "Sketch",
+ "engine": "canvas",
+ "look": "Round heads and wire limbs on white, wobbly even lines, speech in plain handwriting. All the acting is in the pose.",
+ "motion": "Pose, hold, react. Boil the line at 8 to 10 fps and leave a beat of nothing before the punchline.",
+ "use": "Jokes, explaining people problems, quick stories",
+ "dur": 5,
+ "palette": [
+  "#ffffff",
+  "#1c1c1f",
+  "#c2c2c3",
+  "#959596",
+  "#6d6d6f",
+  "#4d4d50",
+  "#e4e4e5"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Stick-figure Explainer, Blob Simulation",
+  "Cutline style library: #35 Stick figures, #130 Storytime reaction"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"stick-figure\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Round heads and wire limbs on white, wobbly even lines, speech in plain handwriting. All the acting is in the pose.\nMotion: Pose, hold, react. Boil the line at 8 to 10 fps and leave a beat of nothing before the punchline.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "y2k-chrome",
+ "name": "Y2K liquid chrome",
+ "family": "Retro",
+ "engine": "canvas + GLSL",
+ "look": "Swollen mirror-chrome letters and blobs reflecting a pink and cyan studio, floating on an icy gradient with star flares.",
+ "motion": "Keep the shape slow and the reflection fast. Blobs merge and pinch off like mercury; flares wink on highlights.",
+ "use": "Fashion, music, beauty, tech throwbacks",
+ "dur": 4,
+ "palette": [
+  "#ded6fa",
+  "#85a8ec",
+  "#8a8aa3",
+  "#0b0e1e",
+  "#bca9ce",
+  "#354258",
+  "#5a719f"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #523 Y2K liquid chrome lettering, #605 Glossy eco-futurism, #310 Liquid armour on sea kale, #474 Wet-plate collodion portraiture",
+  "Cutline style library: #45 Y2K chrome"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"y2k-chrome\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Swollen mirror-chrome letters and blobs reflecting a pink and cyan studio, floating on an icy gradient with star flares.\nMotion: Keep the shape slow and the reflection fast. Blobs merge and pinch off like mercury; flares wink on highlights.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

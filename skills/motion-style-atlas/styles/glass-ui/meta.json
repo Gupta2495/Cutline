@@ -1,0 +1,26 @@
+{
+ "id": "glass-ui",
+ "name": "Frosted glass interface",
+ "family": "Screen",
+ "engine": "canvas + GLSL",
+ "look": "Translucent frosted cards with bright rims floating over blurred colour, white type and very soft shadows.",
+ "motion": "Cards float up on long springs and tilt a hair. The background moves, so the frost keeps changing.",
+ "use": "Assistants, weather, health, OS-style product films",
+ "dur": 4,
+ "palette": [
+  "#2e2050",
+  "#c67081",
+  "#945981",
+  "#633b6c",
+  "#f7d5a4",
+  "#fefefe",
+  "#67caf6"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #538 Frosted glass interface, #626 Neumorphic controls, #537 Soft 3D app icon",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Glass Product Render",
+  "Cinetic (MIT): Frost, Footage + glass UI",
+  "Cutline style library: #58 Glassmorphism, #89 Weather report, #131 Keynote UI"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"glass-ui\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Translucent frosted cards with bright rims floating over blurred colour, white type and very soft shadows.\nMotion: Cards float up on long springs and tilt a hair. The background moves, so the frost keeps changing.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

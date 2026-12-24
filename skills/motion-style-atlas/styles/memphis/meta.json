@@ -1,0 +1,24 @@
+{
+ "id": "memphis",
+ "name": "Memphis",
+ "family": "Graphic",
+ "engine": "canvas",
+ "look": "Pastel fields with black squiggles, confetti, stripes and chunky solids with hard offset shadows. Loud on purpose.",
+ "motion": "Pop, wiggle, spin. Every piece has its own silly loop; new pieces arrive with a rubbery overshoot.",
+ "use": "Youth, sales, parties, retail, 80s and 90s jokes",
+ "dur": 4,
+ "palette": [
+  "#fedbe3",
+  "#ffe45e",
+  "#81decf",
+  "#1f1c27",
+  "#de6264",
+  "#5b5af5",
+  "#17b9a9"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #246 Memphis design, #598 Memphis Milano",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Memphis Diorama"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"memphis\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Pastel fields with black squiggles, confetti, stripes and chunky solids with hard offset shadows. Loud on purpose.\nMotion: Pop, wiggle, spin. Every piece has its own silly loop; new pieces arrive with a rubbery overshoot.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

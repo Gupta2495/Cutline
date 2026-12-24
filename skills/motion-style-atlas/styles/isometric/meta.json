@@ -1,0 +1,27 @@
+{
+ "id": "isometric",
+ "name": "Isometric infographic",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "Little buildings, trucks and people at one fixed 30° angle, three-tone shading, no perspective, labels on short poles.",
+ "motion": "Buildings grow out of the plate one by one with a bounce; then traffic starts and never stops. The camera only slides.",
+ "use": "Supply chains, cities, how a service works",
+ "dur": 4,
+ "palette": [
+  "#eee4d3",
+  "#8fc17b",
+  "#42444f",
+  "#de6647",
+  "#5d905c",
+  "#80a1c9",
+  "#dfaf8c"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #527 Isometric architectural cutaway, #535 Isometric pixel art",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Isometric Infographic, Isometric People Scene, Assembly-Line Diagram",
+  "Cutline style library: #27 Isometric world",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Isometric logistics, Conveyor perspective",
+  "Library: Anatomy (lead)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"isometric\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Little buildings, trucks and people at one fixed 30° angle, three-tone shading, no perspective, labels on short poles.\nMotion: Buildings grow out of the plate one by one with a bounce; then traffic starts and never stops. The camera only slides.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

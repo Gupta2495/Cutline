@@ -1,0 +1,5 @@
+#!/usr/bin/env node
+// Writes references/styles.md from styles/*/meta.json.
+import fs from 'node:fs'; const r = new URL('..', import.meta.url).pathname; const S = fs.readdirSync(r + 'styles').filter(i => fs.existsSync(`${r}styles/${i}/meta.json`)).map(i => JSON.parse(fs.readFileSync(`${r}styles/${i}/meta.json`)));
+const order = ['Print', 'Paint', 'Sketch', 'Culture', 'Craft', 'Textile', 'Paper', 'Graphic', 'Data', 'Screen', 'Retro', 'Cartoon', 'Light', '3D', 'Science', 'Editorial']; const F = order.filter(f => S.some(s => s.family == f));
+fs.writeFileSync(r + 'references/styles.md', `# ${S.length} styles\n\n${F.map(f => `## ${f}\n\n| id | Name | Good for | Drawn with |\n| --- | --- | --- | --- |\n${S.filter(s => s.family == f).sort((a, b) => a.name.localeCompare(b.name)).map(s => `| [\`${s.id}\`](../styles/${s.id}/STYLE.md) | ${s.name} | ${s.use} | ${s.engine} |`).join('\n')}`).join('\n\n')}\n`); console.log(S.length, 'styles listed; families missing from order:', [...new Set(S.map(s => s.family))].filter(f => !order.includes(f)));

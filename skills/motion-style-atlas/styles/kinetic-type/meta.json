@@ -1,0 +1,27 @@
+{
+ "id": "kinetic-type",
+ "name": "Kinetic typography",
+ "family": "Graphic",
+ "engine": "canvas",
+ "look": "Words fill the frame edge to edge and change size, weight and colour with the voice. No illustration at all.",
+ "motion": "One word per beat. Each enters with a different verb: slam, stretch, slide, split. The important word gets a hold and a flood of colour.",
+ "use": "Hooks, quotes, speeches, promos",
+ "dur": 4,
+ "palette": [
+  "#111111",
+  "#ff4b1f",
+  "#2c1712",
+  "#cd3e1b",
+  "#6e2716",
+  "#211511",
+  "#552114"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #521 Variable-width kinetic typography, #162 Confectionery in register",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Text Flash Cuts",
+  "Cinetic (MIT): Shout, Lettering and motion",
+  "Cutline style library: #1 Kinetic typography, #8 Split-screen type, #61 Reel hook, #115 Poster colour-block type",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Kinetic typography, Kinetic Typography (Pandora Paradox)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"kinetic-type\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Words fill the frame edge to edge and change size, weight and colour with the voice. No illustration at all.\nMotion: One word per beat. Each enters with a different verb: slam, stretch, slide, split. The important word gets a hold and a flood of colour.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

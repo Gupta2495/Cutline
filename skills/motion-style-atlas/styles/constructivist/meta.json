@@ -1,0 +1,24 @@
+{
+ "id": "constructivist",
+ "name": "Constructivist poster",
+ "family": "Graphic",
+ "engine": "canvas + GLSL",
+ "look": "Red, black and paper. Everything sits on a hard diagonal, with a wedge, halftone cut-out and stacked block letters.",
+ "motion": "Slam planes in along the diagonal like machine parts, one per beat, then drive the whole frame forward with a jolt.",
+ "use": "Manifestos, labour, sport, industry, bold hooks",
+ "dur": 4,
+ "palette": [
+  "#e5dac2",
+  "#191613",
+  "#cd2b20",
+  "#595349",
+  "#a78d7c",
+  "#d7a793",
+  "#7c1e16"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #127 Constructivism, #459 Suprematism",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Constructivist Montage"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"constructivist\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Red, black and paper. Everything sits on a hard diagonal, with a wedge, halftone cut-out and stacked block letters.\nMotion: Slam planes in along the diagonal like machine parts, one per beat, then drive the whole frame forward with a jolt.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

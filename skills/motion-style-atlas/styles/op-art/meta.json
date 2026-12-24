@@ -1,0 +1,24 @@
+{
+ "id": "op-art",
+ "name": "Op art",
+ "family": "Graphic",
+ "engine": "GLSL",
+ "look": "Only black and white lines. Spacing changes make spheres and folds swell out of a flat surface.",
+ "motion": "Slide the phase and let the eye do the rest. Two slow currents in opposite directions are enough.",
+ "use": "Trance, hypnosis, perception, music, transitions",
+ "dur": 4,
+ "palette": [
+  "#070707",
+  "#fdfbf8",
+  "#292928",
+  "#d4d3d0",
+  "#adaca9",
+  "#595857",
+  "#81807e"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #463 Op Art, #260 Split chevron camouflage",
+  "Visual style experiments (Industrial Rubber, Where the Rain Goes, Pandora Paradox): Op-art motion"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"op-art\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Only black and white lines. Spacing changes make spheres and folds swell out of a flat surface.\nMotion: Slide the phase and let the eye do the rest. Two slow currents in opposite directions are enough.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

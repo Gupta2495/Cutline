@@ -1,0 +1,24 @@
+{
+ "id": "cross-stitch",
+ "name": "Cross-stitch",
+ "family": "Textile",
+ "engine": "canvas + GLSL",
+ "look": "The whole picture made of small X stitches in cotton floss on open-weave cloth, with visible thread twist and a stitched border.",
+ "motion": "Stitch in rows, each X in two strokes. Only move things in whole-stitch steps.",
+ "use": "Kids, home, festival greetings, craft brands",
+ "dur": 4,
+ "palette": [
+  "#d5ccb9",
+  "#b1aa9c",
+  "#64768b",
+  "#a07267",
+  "#893b41",
+  "#475c63",
+  "#c49a78"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #437 Sympathetic embroidery, #125 Stuffed trapunto theatre",
+  "Cutline style library: #140 Cross-stitch"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"cross-stitch\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: The whole picture made of small X stitches in cotton floss on open-weave cloth, with visible thread twist and a stitched border.\nMotion: Stitch in rows, each X in two strokes. Only move things in whole-stitch steps.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

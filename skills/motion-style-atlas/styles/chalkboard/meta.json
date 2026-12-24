@@ -1,0 +1,24 @@
+{
+ "id": "chalkboard",
+ "name": "Chalkboard",
+ "family": "Sketch",
+ "engine": "canvas + GLSL",
+ "look": "White and coloured chalk on a dusty green-black board, broken lines, half-wiped older notes behind.",
+ "motion": "Draw everything on in the order you explain it. A diagram line arrives with the word that names it. Never slide or fade things in.",
+ "use": "Lessons, maths, science explainers, school channels",
+ "dur": 4,
+ "palette": [
+  "#202e28",
+  "#3c473b",
+  "#d1cdc9",
+  "#d2ae44",
+  "#9e7947",
+  "#6d8c98",
+  "#adada9"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): Chalkboard",
+  "Cutline style library: #25 Chalkboard, #71 Equation solver"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"chalkboard\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: White and coloured chalk on a dusty green-black board, broken lines, half-wiped older notes behind.\nMotion: Draw everything on in the order you explain it. A diagram line arrives with the word that names it. Never slide or fade things in.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}
