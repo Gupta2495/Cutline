@@ -16,6 +16,7 @@ export async function openStyle(id, o = {}) {
   const layers = (st.layers || (st.draw ? [st.draw] : [])), cvs = layers.map(() => createCanvas(W, H));
   let gl = null, buf = [], need = W * H * 4, wait = null, have = 0, dead = null;
   const sdw = W >> 1, sdh = H >> 1;
+  const three = st.stage ? await (await import('./three.mjs')).openThree(st, E, W, H, pathToFileURL(`${root}/styles/${st.id}/`)) : null;
   if (st.glsl) {
     const tex = layers.map((_, i) => ['U' + i, W, H, 4, 1]); if (st.sdf) tex.push(['SD', sdw, sdh, 1, 0]);
     gl = spawn(process.env.PYTHON || 'python3', [root + '/engine/gl.py'], { stdio: ['pipe', 'pipe', 'inherit'] });
@@ -25,6 +26,7 @@ export async function openStyle(id, o = {}) {
   }
   const frame = async t => {
     if (st.step) t = Math.floor(t * st.step + 1e-6) / st.step;
+    if (three) { const raw = three(t); if (!layers.length) return { raw }; const cv = cvs[0], c = cv.getContext('2d'), im = c.createImageData(W, H); im.data.set(raw); c.setTransform(1, 0, 0, 1, 0, 0); c.putImageData(im, 0, 0); for (const f of layers) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.translate(W / 2, H / 2); c.scale(E.u, E.u); f(c, t, E); c.restore(); } return { canvas: cv }; }
     const data = [];
     layers.forEach((f, i) => { const c = cvs[i].getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; c.filter = 'none'; c.clearRect(0, 0, W, H); c.save(); if (!st.px) { c.translate(W / 2, H / 2); c.scale(E.u, E.u); } f(c, t, E); c.restore(); });
     if (!gl) return { canvas: cvs[0] };

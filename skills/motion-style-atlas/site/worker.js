@@ -1,6 +1,6 @@
 // Cloudflare Pages worker for the gallery. Serves files of this public repository at the commit named in KV key SHA, cached at the edge.
 const REPO = 'https://raw.githubusercontent.com/Gupta2495/Cutline/';
-const TYPE = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', json: 'application/json', jpg: 'image/jpeg', mp4: 'video/mp4', woff2: 'font/woff2' };
+const TYPE = { html: 'text/html; charset=utf-8', css: 'text/css; charset=utf-8', js: 'text/javascript; charset=utf-8', json: 'application/json', jpg: 'image/jpeg', mp4: 'video/mp4', mp3: 'audio/mpeg', woff2: 'font/woff2' };
 let manifest, sha, at = 0;
 async function pull(p) { for (let i = 0; i < 4; i++) { const r = await fetch(`${REPO}${sha}/skills/motion-style-atlas/${p}`, { cf: { cacheEverything: true, cacheTtl: 31536000 } }); if (r.ok) return r.arrayBuffer(); if (r.status == 404) return null; await new Promise(f => setTimeout(f, 250 << i)); } throw new Error('origin'); }
 async function get(p, hash, keep, env, ctx) {

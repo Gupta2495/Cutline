@@ -1,0 +1,26 @@
+{
+ "id": "arc-globe",
+ "name": "Data globe with arcs",
+ "family": "Data",
+ "engine": "three.js",
+ "look": "A dark globe made of small dots for land, a thin rim of light, coloured arcs with bright heads and small pulsing ports.",
+ "motion": "Slow turn. Arcs launch one after another, race over the curve and land with a ring. Numbers count while they fly.",
+ "use": "Logistics, networks, travel, launches, global numbers",
+ "dur": 6,
+ "palette": [
+  "#080d1d",
+  "#152751",
+  "#264e8f",
+  "#3273c2",
+  "#fdfefe",
+  "#90aadd",
+  "#fd275c"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #558 Split-screen match cut",
+  "Cinetic (MIT): Globe with arcs",
+  "Cutline style library: #100 Festival fireworks",
+  "Library: three.js r162 (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"arc-globe\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A dark globe made of small dots for land, a thin rim of light, coloured arcs with bright heads and small pulsing ports.\nMotion: Slow turn. Arcs launch one after another, race over the curve and land with a ring. Numbers count while they fly.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

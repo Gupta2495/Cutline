@@ -47,3 +47,22 @@ Coordinates `p` match the canvas units. `T` is time, `RES` the pixel size. `tx(p
 2. `node engine/render.mjs <id> --still 0.5,2,3.5 --out frames/<id>` and look. Repeat with `--w 1080 --h 1920`.
 3. `node tools/build.mjs <id>` writes the clip, poster, sheet and `STYLE.md`.
 4. `node tools/site.mjs` rebuilds the gallery in `dist/`.
+
+## three.js styles
+
+Export `engine: 'three.js'` and `stage({ THREE, E, tex, glb, studio, renderer })` instead of `draw`. Return `{ scene, camera, update(t) }`. The runner renders at twice the size and scales down, so edges are smooth.
+
+- `studio(top, side, low, strength)` adds soft studio light to every standard and physical material. Headless WebGL has no float textures, so `scene.environment` stays empty; call `studio` instead.
+- `tex(w, h, (c, a, b) => {...})` draws a texture with the normal 2D helpers in a 100-wide space.
+- `glb('model.glb')` loads a model from the style's own folder.
+- Everything must be a function of `t`. Do not add up time between frames.
+- `layers: [...]` is still allowed and is drawn on top, for labels and captions.
+- three.js stays at r162, the last release that runs on WebGL 1.
+
+## anime.js styles
+
+Build one `createTimeline({ autoplay: false })` inside `E.once`, animate plain objects, and call `tl.seek(t * 1000)` in `draw`. Its springs and staggers then follow the renderer's clock. See `stagger-grid`.
+
+## particles.js styles
+
+`openParticles(E, params, seed)` from `engine/particles.mjs` runs the library with a seeded random and 60 steps per second. `seek(t, mouse)` returns its canvas; `mouse(t)` moves a virtual pointer. See `particle-net`.

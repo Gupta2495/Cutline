@@ -6,7 +6,7 @@ Video skills for coding agents. The agent writes the film as code, so every fram
 
 ## Motion Style Atlas
 
-166 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
+181 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
 
 | | | |
 | --- | --- | --- |
@@ -35,12 +35,41 @@ Copy `skills/motion-style-atlas` into your agent's skills folder. For Claude Cod
 
 > Use the Motion Style Atlas skill, style "gond". Make a 20-second 9:16 video about how our village lake came back.
 
+## Voices and sound
+
+[`skills/cutline-voices`](skills/cutline-voices) picks and runs a narration voice, writes the time of every word, and lists sound sources that are free to use.
+
+| Voice | Where it runs | Hindi | Key | Tried here |
+| --- | --- | --- | --- | --- |
+| Supertonic 3 | your computer | yes | none | yes, clearest in our Hindi test |
+| Laghu | your computer | yes | none | yes, tiny and fast, slurs some words |
+| Piper | your computer | yes | none | yes, some voices are not for paid work |
+| edge-tts | Microsoft, unofficial | yes | none | no, blocked by the test network |
+| Azure, Sarvam, ElevenLabs, Google | online | yes | your own | no key to test with |
+| Gradium | online | not confirmed | your own | no |
+
+Licences, prices, speed and the full test: [voices.md](skills/cutline-voices/references/voices.md).
+
+## 3D objects with Forma
+
+[`skills/forma-3d`](skills/forma-3d) explains [Forma](https://github.com/wrong-nebula/forma), a script-based 3D modeller written in Rust, with four tested examples and the path from model to moving picture in three.js. Forma is GPL-3.0 and is installed separately; none of its code is here.
+
+## MCP server
+
+An open, read-only server gives any MCP app the styles, prompts, skills and code in this repository. No sign-in and no key.
+
+```
+https://cutline-skills-mcp.gupta-nikhilesh24.workers.dev/mcp
+```
+
+Claude Code: `claude mcp add --transport http cutline https://cutline-skills-mcp.gupta-nikhilesh24.workers.dev/mcp`. Other apps and the source are in [`mcp/`](mcp).
+
 
 ## Status
 
-Done: engine, gallery, and the styles listed above.
+Done: the engine, the gallery, the styles listed above, the voices and Forma skills, and the read-only MCP server.
 
-Still being added: styles made with three.js, particles and anime.js, a Forma 3D skill, voice options, and a read-only MCP server.
+Still being added: a few more art styles, and a map from every source idea to the style that covers it.
 
 ## Licence
 

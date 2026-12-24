@@ -1,0 +1,25 @@
+{
+ "id": "particle-net",
+ "name": "Linked particle field",
+ "family": "Graphic",
+ "engine": "particles.js",
+ "look": "Small dots drifting on a deep flat colour, thin lines appearing between neighbours, one quiet headline in the clear middle.",
+ "motion": "Dots wander at constant speed. A pointer passes through and pulls lines towards it; the field never stops or loops visibly.",
+ "use": "Tech, networks, community, hero backgrounds",
+ "dur": 6,
+ "palette": [
+  "#18103b",
+  "#2f2c5c",
+  "#54507a",
+  "#f3fbff",
+  "#767aa1",
+  "#c4c8d8",
+  "#a9a6b8"
+ ],
+ "sources": [
+  "Cinetic (MIT): Particle network",
+  "Cutline style library: #23 Paper cut-out",
+  "Library: particles.js 2.0.0 by Vincent Garreau (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"particle-net\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Small dots drifting on a deep flat colour, thin lines appearing between neighbours, one quiet headline in the clear middle.\nMotion: Dots wander at constant speed. A pointer passes through and pulls lines towards it; the field never stops or loops visibly.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

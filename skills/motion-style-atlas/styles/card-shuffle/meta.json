@@ -1,0 +1,25 @@
+{
+ "id": "card-shuffle",
+ "name": "Card deck shuffle",
+ "family": "Graphic",
+ "engine": "anime.js",
+ "look": "Rounded cards with one symbol and one word each, thick paper edge, soft stacked shadows, saturated flat backs.",
+ "motion": "Deck lands, fans in an arc, flips card by card, deals into a row, gathers again. Every step overlaps the one before.",
+ "use": "Lists, features, tips, choices, event line-ups",
+ "dur": 6,
+ "palette": [
+  "#f3f0e8",
+  "#2f2535",
+  "#7d4de3",
+  "#2d97c0",
+  "#f0597d",
+  "#ffb703",
+  "#706972"
+ ],
+ "sources": [
+  "Cinetic (MIT): Card stack",
+  "Cutline style library: #54 App walkthrough",
+  "Library: anime.js 4.2.2 by Julian Garnier (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"card-shuffle\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Rounded cards with one symbol and one word each, thick paper edge, soft stacked shadows, saturated flat backs.\nMotion: Deck lands, fans in an arc, flips card by card, deals into a row, gathers again. Every step overlaps the one before.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

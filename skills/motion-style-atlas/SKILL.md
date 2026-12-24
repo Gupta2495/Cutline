@@ -15,19 +15,21 @@ styles/<id>/sheet.jpg    wide and vertical frames, five moments, palette
 styles/<id>/clip.mp4     the sample
 references/styles.md     one line per style, by family
 references/engine.md     drawing helpers, shader helpers, how to add a style
+references/film.md       beats, rhythm, joining shots, launch films, sound
+tools/check.mjs          measures a finished film: shots, stillness, loudness
 ```
 
 ## Workflow
 
 1. **Pick the style.** If the person named one, find it in `references/styles.md`. If not, offer three that differ in material and mood, and show their `sheet.jpg`. Match the style to the story: folk art for legends, blueprint for how-it-works, data-story for numbers.
 2. **Read `STYLE.md`, look at `sheet.jpg`, then read `style.mjs`.** The motion line is a rule, not a suggestion. A linocut that glides is no longer a linocut.
-3. **Write the beats.** One idea per scene, three to five scenes, a hook in the first two seconds. Write the on-screen words now; keep them under seven per scene.
+3. **Write the beats** with `references/film.md` open. One idea per scene, three to five scenes, a hook in the first two seconds. Write the on-screen words now; keep them under seven per scene.
 4. **Make a new folder** `styles/<your-film>/style.mjs` starting from a copy. Replace the drawing, keep the palette, line quality, surface treatment and timing. For several scenes, switch on `t` inside `draw`.
 5. **Check stills before you render.** One frame per scene, plus the first frame:
    `node engine/render.mjs <your-film> --w 1080 --h 1920 --still 0,2,6,11 --out frames/check`
    Look at every still. Fix clipped words, empty halves, overlaps and unreadable contrast.
 6. **Render.** `node engine/render.mjs <your-film> --w 1080 --h 1920 --dur 20 --fps 30 --audio voice.mp3 --out film.mp4`
-7. **Watch the result** by pulling six evenly spaced frames from the MP4 and looking at them. Say plainly what you did not check.
+7. **Watch the result.** Run `node tools/check.mjs film.mp4`, then pull six evenly spaced frames and look at them. Say plainly what you did not check.
 
 ## Quick use without writing code
 
@@ -53,3 +55,5 @@ Subjects: temple, elephant, peacock, diya, lotus, fish, boat, tree, hut, woman, 
 ## Requirements
 
 Node 20 or later, ffmpeg, and for shader styles Python 3 with `moderngl` and an OpenGL 3.3 driver (Mesa software rendering is enough: `apt install libegl1 libgl1-mesa-dri libgbm1`). No browser, no GPU, no account, no network after install.
+
+Styles marked three.js also need the optional `gl` package (installed by `npm install`) and, on Linux, `apt install xvfb`. Styles marked anime.js and particles.js need nothing extra. The Forma styles ship with their finished models; install Forma only to change a model (see the `forma-3d` skill beside this one). For narration and word timing, see `cutline-voices`.

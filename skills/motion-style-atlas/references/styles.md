@@ -1,4 +1,4 @@
-# 166 styles
+# 181 styles
 
 ## Print
 
@@ -91,6 +91,7 @@
 | [`quilling`](../styles/quilling/STYLE.md) | Paper quilling | Greetings, weddings, craft, gentle loops | canvas + GLSL |
 | [`popup-book`](../styles/popup-book/STYLE.md) | Pop-up book | Fairy tales, festivals, places, children | canvas + GLSL |
 | [`papercut-red`](../styles/papercut-red/STYLE.md) | Single-sheet papercut (sanjhi) | Festivals, sanjhi craft, new-year and wedding motifs | canvas + GLSL |
+| [`page-turn`](../styles/page-turn/STYLE.md) | Turning pages | Stories, history, menus, portfolios, recipes | three.js |
 
 ## Graphic
 
@@ -98,17 +99,22 @@
 | --- | --- | --- | --- |
 | [`art-deco`](../styles/art-deco/STYLE.md) | Art Deco | Cinema, hotels, awards, jewellery, vintage city stories | canvas + GLSL |
 | [`bauhaus`](../styles/bauhaus/STYLE.md) | Bauhaus shapes | Brand idents, loops, title cards, music | canvas + GLSL |
+| [`card-shuffle`](../styles/card-shuffle/STYLE.md) | Card deck shuffle | Lists, features, tips, choices, event line-ups | anime.js |
 | [`constructivist`](../styles/constructivist/STYLE.md) | Constructivist poster | Manifestos, labour, sport, industry, bold hooks | canvas + GLSL |
 | [`de-stijl`](../styles/de-stijl/STYLE.md) | De Stijl grid | Architecture, planning, loops, editorial openers | canvas + GLSL |
 | [`flat-cosmos`](../styles/flat-cosmos/STYLE.md) | Flat science journey | Big science, scale, philosophy, curiosity | canvas + GLSL |
 | [`flat-vector`](../styles/flat-vector/STYLE.md) | Flat vector explainer | Apps, fintech, services, how-it-works | canvas |
+| [`icon-morph`](../styles/icon-morph/STYLE.md) | Icon morph loop | Feature lists, values, app tours, icons for services | anime.js |
 | [`kinetic-type`](../styles/kinetic-type/STYLE.md) | Kinetic typography | Hooks, quotes, speeches, promos | canvas |
+| [`particle-net`](../styles/particle-net/STYLE.md) | Linked particle field | Tech, networks, community, hero backgrounds | particles.js |
 | [`liquid-blobs`](../styles/liquid-blobs/STYLE.md) | Liquid motion | Beauty, drinks, transitions, playful brands | canvas + GLSL |
 | [`memphis`](../styles/memphis/STYLE.md) | Memphis | Youth, sales, parties, retail, 80s and 90s jokes | canvas |
 | [`midcentury-titles`](../styles/midcentury-titles/STYLE.md) | Mid-century title sequence | Openers, crime and comedy, jazz, credits | canvas + GLSL |
 | [`one-dot`](../styles/one-dot/STYLE.md) | One dot, one take | Product stories, brand films, explainers, short essays | canvas |
 | [`op-art`](../styles/op-art/STYLE.md) | Op art | Trance, hypnosis, perception, music, transitions | GLSL |
 | [`silhouette-rhythm`](../styles/silhouette-rhythm/STYLE.md) | Silhouette rhythm | Dance, sport, music, garba, upbeat promos | canvas |
+| [`letter-spring`](../styles/letter-spring/STYLE.md) | Spring lettering | Kids, snacks, stickers, playful openers, idents | anime.js |
+| [`stagger-grid`](../styles/stagger-grid/STYLE.md) | Staggered shape grid | Loops, brand patterns, loaders, stage screens, music | anime.js |
 | [`swiss-grid`](../styles/swiss-grid/STYLE.md) | Swiss grid | Brand films, announcements, talks, tech and design | canvas |
 
 ## Data
@@ -118,6 +124,7 @@
 | [`animated-map`](../styles/animated-map/STYLE.md) | Animated map | Travel, rivers, wars, trade routes, migrations | canvas + GLSL |
 | [`blueprint`](../styles/blueprint/STYLE.md) | Blueprint | Engineering, inventions, buildings, plans | canvas + GLSL |
 | [`topo-contour`](../styles/topo-contour/STYLE.md) | Contour lines | Trekking, terrain, sound, calm backgrounds | canvas + GLSL |
+| [`arc-globe`](../styles/arc-globe/STYLE.md) | Data globe with arcs | Logistics, networks, travel, launches, global numbers | three.js |
 | [`data-story`](../styles/data-story/STYLE.md) | Data storytelling | Reports, climate, money, journalism | canvas |
 | [`exploded-view`](../styles/exploded-view/STYLE.md) | Exploded view | Products, repairs, anatomy, recipes | canvas |
 | [`manual-art`](../styles/manual-art/STYLE.md) | Instruction manual | How-to, DIY, safety, jokes about furniture | canvas |
@@ -187,6 +194,7 @@
 | [`caustics`](../styles/caustics/STYLE.md) | Light through water | Summer, spas, sea life, calm titles | canvas + GLSL |
 | [`moire`](../styles/moire/STYLE.md) | Moiré interference | Music, science, tension, abstract loops, posters | canvas + GLSL |
 | [`neon-tubes`](../styles/neon-tubes/STYLE.md) | Neon tubes | Night food, music, street stories, hooks | canvas + GLSL |
+| [`ember-drift`](../styles/ember-drift/STYLE.md) | Rising embers | Festivals, remembrance, craft and fire, music beds, end cards | particles.js + GLSL |
 | [`sand-animation`](../styles/sand-animation/STYLE.md) | Sand animation | Life stories, tributes, legends told in one take | canvas + GLSL |
 | [`slit-scan`](../styles/slit-scan/STYLE.md) | Slit-scan corridor | Time travel, altered states, title openers, drops | GLSL |
 | [`neon-street`](../styles/neon-street/STYLE.md) | Wet neon street | City nights, crime, music, longing | canvas + GLSL |
@@ -195,23 +203,30 @@
 
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
+| [`print-layers`](../styles/print-layers/STYLE.md) | 3D-print time-lapse | Makers, prototypes, progress, growth stories | Forma + three.js |
 | [`vinyl-mascot`](../styles/vinyl-mascot/STYLE.md) | Chibi vinyl mascot | Brand mascots, stickers, apps, kids, festivals | raymarched GLSL |
 | [`claymation`](../styles/claymation/STYLE.md) | Claymation | Children, comedy, food, gentle public messages | raymarched GLSL |
 | [`clockwork`](../styles/clockwork/STYLE.md) | Clockwork mechanism | Time, history, systems, cause and effect | raymarched GLSL |
+| [`domino-run`](../styles/domino-run/STYLE.md) | Domino chain reaction | Cause and effect, processes, launches, habits, supply chains | three.js |
+| [`gallery-walk`](../styles/gallery-walk/STYLE.md) | Gallery walk-through | Portfolios, year reviews, school events, photo stories | three.js |
 | [`glass-product`](../styles/glass-product/STYLE.md) | Glass product render | Perfume, drinks, skincare, premium launches | raymarched GLSL |
 | [`inflatable-type`](../styles/inflatable-type/STYLE.md) | Inflatable lettering | Sales, birthdays, festivals, youth brands | canvas + GLSL |
 | [`cutaway-room`](../styles/cutaway-room/STYLE.md) | Isometric room diorama | Homes, interiors, habits, app stories, sleep and study themes | raymarched GLSL |
 | [`lowpoly-island`](../styles/lowpoly-island/STYLE.md) | Low-poly island | Travel, games, sustainability, onboarding | canvas |
 | [`marble-sculpture`](../styles/marble-sculpture/STYLE.md) | Marble sculpture | Luxury, art, history, brand marks, quotes | raymarched GLSL |
+| [`pin-screen`](../styles/pin-screen/STYLE.md) | Pin-art screen | Reveals, tactile tech, data as relief, idents | three.js |
+| [`point-morph`](../styles/point-morph/STYLE.md) | Point-cloud morph | AI and data stories, idents, music, transitions between ideas | three.js |
 | [`ocean`](../styles/ocean/STYLE.md) | Procedural ocean | Epics, monsoon, trade, calm openers | GLSL |
 | [`product-packshot`](../styles/product-packshot/STYLE.md) | Product packshot | Shops, launches, ads, menus | raymarched GLSL |
 | [`white-model`](../styles/white-model/STYLE.md) | Projection-mapped model | Architecture, urban plans, data on a place, launches | raymarched GLSL |
 | [`soap-film`](../styles/soap-film/STYLE.md) | Soap bubbles | Childhood, fragility, physics, beauty, dream scenes | GLSL |
+| [`exploded-machine`](../styles/exploded-machine/STYLE.md) | Take-apart 3D model | How it works, product launches, repair guides, teaching | Forma + three.js |
 | [`tilt-shift`](../styles/tilt-shift/STYLE.md) | Tilt-shift miniature | City stories, traffic, logistics, tourism | canvas + GLSL |
 | [`toon-3d`](../styles/toon-3d/STYLE.md) | Toon-shaded 3D | Games, vehicles, kids, comic ads | raymarched GLSL |
 | [`brick-toy`](../styles/brick-toy/STYLE.md) | Toy brick build | Kids, engineering, step-by-step builds, nostalgia | raymarched GLSL |
 | [`voxel-world`](../styles/voxel-world/STYLE.md) | Voxel world | Games, maps, kids, city data | raymarched GLSL |
 | [`wooden-toy`](../styles/wooden-toy/STYLE.md) | Wooden toys | Preschool, slow living, craft shops, bedtime | raymarched GLSL |
+| [`gear-train`](../styles/gear-train/STYLE.md) | Working gear model | Engineering, processes, precision, teamwork metaphors | Forma + three.js |
 
 ## Science
 

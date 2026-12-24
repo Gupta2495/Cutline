@@ -21,4 +21,6 @@ The font files in `engine/fonts/` are open fonts packaged by Fontsource, under t
 
 ## Libraries
 
-[@napi-rs/canvas](https://github.com/Brooooooklyn/canvas) (MIT), [moderngl](https://github.com/moderngl/moderngl) (MIT) and [FFmpeg](https://ffmpeg.org) are installed separately and are not included here.
+[@napi-rs/canvas](https://github.com/Brooooooklyn/canvas) (MIT), [moderngl](https://github.com/moderngl/moderngl) (MIT) and [FFmpeg](https://ffmpeg.org) are installed separately and are not included here. So are [three.js](https://github.com/mrdoob/three.js) r162 (MIT), [headless-gl](https://github.com/stackgl/headless-gl) (BSD-2-Clause), [anime.js](https://github.com/juliangarnier/anime) 4 by Julian Garnier (MIT) and [particles.js](https://github.com/VincentGarreau/particles.js) by Vincent Garreau (MIT).
+
+The models in `exploded-machine`, `gear-train` and `print-layers` were written for this atlas and built with [Forma](https://github.com/wrong-nebula/forma) (GPL-3.0-or-later). Forma itself is not included.

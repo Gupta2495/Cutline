@@ -1,0 +1,25 @@
+{
+ "id": "domino-run",
+ "name": "Domino chain reaction",
+ "family": "3D",
+ "engine": "three.js",
+ "look": "Hundreds of small painted blocks standing on a matte table, colour changing along the line, soft window shadow, toy scale.",
+ "motion": "One push starts it. The wave travels at a steady speed while the camera rides just behind the front, then lifts to show the whole.",
+ "use": "Cause and effect, processes, launches, habits, supply chains",
+ "dur": 6,
+ "palette": [
+  "#e4dac6",
+  "#b4a59b",
+  "#e8c070",
+  "#6c8999",
+  "#ca9a51",
+  "#a04146",
+  "#425e72"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #42 Prismatic lantern glass, #160 Elastic mould over plaster",
+  "Cutline style library: #33 Kawaii chibi",
+  "Library: three.js r162 (MIT), onetake (idea: one thing carries the whole take)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"domino-run\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Hundreds of small painted blocks standing on a matte table, colour changing along the line, soft window shadow, toy scale.\nMotion: One push starts it. The wave travels at a steady speed while the camera rides just behind the front, then lifts to show the whole.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

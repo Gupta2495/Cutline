@@ -1,0 +1,26 @@
+{
+ "id": "ember-drift",
+ "name": "Rising embers",
+ "family": "Light",
+ "engine": "particles.js + GLSL",
+ "look": "Warm sparks of mixed size climbing through dark air above a silhouette, some sharp, some large and soft, light haze below.",
+ "motion": "Rise at uneven speeds with a sideways sway, flicker in and out. A slow gust swells the sparks it passes.",
+ "use": "Festivals, remembrance, craft and fire, music beds, end cards",
+ "dur": 6,
+ "palette": [
+  "#080307",
+  "#351110",
+  "#5f2011",
+  "#764529",
+  "#896d4e",
+  "#9e8f7a",
+  "#c7a260"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #160 Elastic mould over plaster",
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): diwali",
+  "Cutline style library: #22 Doodle notes",
+  "Library: particles.js 2.0.0 by Vincent Garreau (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"ember-drift\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Warm sparks of mixed size climbing through dark air above a silhouette, some sharp, some large and soft, light haze below.\nMotion: Rise at uneven speeds with a sideways sway, flicker in and out. A slow gust swells the sparks it passes.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,0 +1,25 @@
+{
+ "id": "letter-spring",
+ "name": "Spring lettering",
+ "family": "Graphic",
+ "engine": "anime.js",
+ "look": "Fat rounded letters in bright flat colours, one word at a time, filling the frame, with a soft ground shadow.",
+ "motion": "Letters drop, squash, overshoot and settle on real spring curves, each a few frames after the last; the word then leaps out together.",
+ "use": "Kids, snacks, stickers, playful openers, idents",
+ "dur": 6,
+ "palette": [
+  "#ffd23f",
+  "#540d6e",
+  "#ee4366",
+  "#dca43c",
+  "#0a7a5e",
+  "#9bae4b",
+  "#88495f"
+ ],
+ "sources": [
+  "Cinetic (MIT): Kinetic type",
+  "Cutline style library: #1 Kinetic typography, #16 Timeline",
+  "Library: anime.js 4.2.2 by Julian Garnier (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"letter-spring\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fat rounded letters in bright flat colours, one word at a time, filling the frame, with a soft ground shadow.\nMotion: Letters drop, squash, overshoot and settle on real spring curves, each a few frames after the last; the word then leaps out together.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

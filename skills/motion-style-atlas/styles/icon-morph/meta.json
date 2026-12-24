@@ -1,0 +1,26 @@
+{
+ "id": "icon-morph",
+ "name": "Icon morph loop",
+ "family": "Graphic",
+ "engine": "anime.js",
+ "look": "One bold filled icon in the middle, one word under it, a ground colour per idea, small sparks at the change.",
+ "motion": "The outline itself bends into the next icon with a squash before and a spring after. Word and colour change on the same frame.",
+ "use": "Feature lists, values, app tours, icons for services",
+ "dur": 7,
+ "palette": [
+  "#ff5277",
+  "#ffffff",
+  "#e04869",
+  "#e88da1",
+  "#ff8aa4",
+  "#ffeef2",
+  "#ffc3d0"
+ ],
+ "sources": [
+  "Lemo-Opuscar (code MIT, guides CC BY-NC 4.0): shape-morph",
+  "Cinetic (MIT): Morph chain",
+  "Cutline style library: #33 Kawaii chibi",
+  "Library: anime.js 4.2.2 by Julian Garnier (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"icon-morph\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: One bold filled icon in the middle, one word under it, a ground colour per idea, small sparks at the change.\nMotion: The outline itself bends into the next icon with a squash before and a spring after. Word and colour change on the same frame.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

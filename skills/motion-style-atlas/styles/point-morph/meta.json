@@ -1,0 +1,25 @@
+{
+ "id": "point-morph",
+ "name": "Point-cloud morph",
+ "family": "3D",
+ "engine": "three.js",
+ "look": "Fine glowing points on near black forming solid shapes, two colours shifting by depth, no lines, no surfaces.",
+ "motion": "Hold a shape, scatter it with a swirl of noise, gather into the next. Points never travel in straight lines or arrive together.",
+ "use": "AI and data stories, idents, music, transitions between ideas",
+ "dur": 7,
+ "palette": [
+  "#08070f",
+  "#2d213e",
+  "#673555",
+  "#3f5596",
+  "#9b4f74",
+  "#a07ba6",
+  "#eeb4de"
+ ],
+ "sources": [
+  "cpp-3d-styles (MIT): #160 Elastic mould over plaster, #402 Landscapes inside jaws",
+  "Cinetic (MIT): Particle morph",
+  "Library: three.js r162 (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"point-morph\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fine glowing points on near black forming solid shapes, two colours shifting by depth, no lines, no surfaces.\nMotion: Hold a shape, scatter it with a swirl of noise, gather into the next. Points never travel in straight lines or arrive together.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

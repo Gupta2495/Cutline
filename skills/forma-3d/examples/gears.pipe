@@ -1,0 +1,6 @@
+units("mm")
+def ringp(n, r, z=0) = [(r * cos(2 * pi * i / n), r * sin(2 * pi * i / n), z) for i in range(n)]
+sun = gear(16, module=2, h=10, bore=5, z0=0) | mat("brass", color=(0.88, 0.68, 0.28), metallic=1.0, roughness=0.24)
+planet = gear(14, module=2, h=10, bore=4, z0=0) | cut(cyl(2.2, 30), at=ringp(5, 8, 5)) | mat("steel", color=(0.72, 0.76, 0.82), metallic=1.0, roughness=0.26)
+ring = cyl(54, 10, segs=96, z0=0) | cut(gear(44, module=2, h=30)) | cut(cyl(2.4, 40), at=ringp(8, 50.5, 5)) | mat("blued", color=(0.12, 0.20, 0.42), metallic=0.9, roughness=0.32)
+carrier = cyl(38, 4, segs=64, z0=-6) | cut(cyl(9, 30)) | cut(cyl(8, 30), at=[(30*cos(pi/3), 30*sin(pi/3), 0), (-30, 0, 0), (30*cos(pi/3), -30*sin(pi/3), 0)]) | add(cyl(3.8, 18), at=[(30,0,2), (30*cos(2*pi/3), 30*sin(2*pi/3), 2), (30*cos(4*pi/3), 30*sin(4*pi/3), 2)]) | mat("red", color=(0.78, 0.16, 0.12), metallic=0.3, roughness=0.35)
