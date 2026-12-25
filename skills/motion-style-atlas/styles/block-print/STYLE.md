@@ -10,6 +10,8 @@
 
 **Good for.** Textile heritage, Malwa and Rajasthan stories, brand patterns.
 
+**From.** Bagh, Madhya Pradesh.
+
 **Palette.** `#e4d8c1` `#8e271e` `#312625` `#bdab96` `#9d4338` `#9b7769` `#594f48`
 
 ## Render it

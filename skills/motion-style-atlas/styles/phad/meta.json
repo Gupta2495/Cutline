@@ -1,0 +1,24 @@
+{
+ "id": "phad",
+ "name": "Phad scroll",
+ "family": "Culture",
+ "place": "Bhilwara and Shahpura, Rajasthan",
+ "engine": "canvas + GLSL",
+ "look": "A long hand-spun cloth crowded with flat figures of many sizes in orange, yellow, red and green with a thin black line. The hero is always the largest, on a black mare, and every face is in profile.",
+ "motion": "The cloth slides sideways like a scroll being walked past, and an oil lamp lights one scene after another while the rest stays in dusk. Horses canter in place.",
+ "use": "Rajasthan heroes, epics, long journeys, night storytelling",
+ "dur": 6,
+ "palette": [
+  "#7e6c5c",
+  "#a79178",
+  "#7a190e",
+  "#d1c1a3",
+  "#352213",
+  "#a45718",
+  "#d2a92e"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"phad\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A long hand-spun cloth crowded with flat figures of many sizes in orange, yellow, red and green with a thin black line. The hero is always the largest, on a black mare, and every face is in profile.\nMotion: The cloth slides sideways like a scroll being walked past, and an oil lamp lights one scene after another while the rest stays in dusk. Horses canter in place.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

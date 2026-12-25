@@ -1,5 +1,5 @@
 // Gond: animals filled with rows of dots and dashes.
-export default { id: 'gond', name: 'Gond', family: 'Culture', step: 12, subject: 'elephant',
+export default { id: 'gond', name: 'Gond', family: 'Culture', place: 'Gond communities of Mandla and Dindori, Madhya Pradesh', step: 12, subject: 'elephant',
   look: 'Bold animal shapes filled edge to edge with rows of tiny dots and dashes that flow along the body, with trees growing out of antlers or backs.',
   motion: 'March the dots along their rows so the still animal seems to breathe. Grow branches outward from the body.',
   use: 'Forest stories, wildlife, tribal legends of central India', refs: { cpp: [606, 608] }, orig: true, sdf: true,

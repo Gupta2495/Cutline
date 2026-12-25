@@ -1,0 +1,24 @@
+{
+ "id": "kalamkari",
+ "name": "Kalamkari",
+ "family": "Culture",
+ "place": "Srikalahasti and Machilipatnam, Andhra Pradesh",
+ "engine": "canvas + GLSL",
+ "look": "Bamboo-pen drawing on cream cotton: a curling tree of life with birds and flowers, soft vegetable red, indigo, olive and mustard, black lines of changing width, and a fine printed border.",
+ "motion": "The pen runs ahead and the dye follows, soaking outward in the weave. Colours arrive in the dyer's order: black, red, yellow, then blue.",
+ "use": "Andhra and Telangana stories, textiles, nature, epics, slow craft films",
+ "dur": 6,
+ "palette": [
+  "#cfbf9f",
+  "#54572c",
+  "#b4a68a",
+  "#857964",
+  "#33261c",
+  "#823328",
+  "#2a3c53"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"kalamkari\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Bamboo-pen drawing on cream cotton: a curling tree of life with birds and flowers, soft vegetable red, indigo, olive and mustard, black lines of changing width, and a fine printed border.\nMotion: The pen runs ahead and the dye follows, soaking outward in the weave. Colours arrive in the dyer's order: black, red, yellow, then blue.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -2,6 +2,7 @@
  "id": "pahari-miniature",
  "name": "Pahari miniature",
  "family": "Culture",
+ "place": "Kangra and the Himachal hills",
  "engine": "canvas + GLSL",
  "look": "Flat jewel colours and hair-fine outlines on burnished paper. A pavilion, a patterned carpet, layered trees and a gold-flecked border.",
  "motion": "Almost still. Drift the clouds, let one lamp flicker, bring in one bird. Reveal by unrolling the border inward.",

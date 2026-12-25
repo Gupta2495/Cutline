@@ -1,0 +1,24 @@
+{
+ "id": "kantha",
+ "name": "Kantha running stitch",
+ "family": "Culture",
+ "place": "Bengal",
+ "engine": "canvas + GLSL",
+ "look": "Soft worn white cotton covered in tiny running stitches that echo outward in rings, so the cloth puckers into waves. Simple birds, fish and a lotus are filled with coloured thread from old sari borders.",
+ "motion": "A needle dips and rises along each line, dash by dash. Outlines come first, then echo rings spread through the empty cloth like water.",
+ "use": "Bengal, mothers and memory, recycling, lullabies, gentle family stories",
+ "dur": 6,
+ "palette": [
+  "#c4b59d",
+  "#eddbbe",
+  "#9d9381",
+  "#5b6d6b",
+  "#b52b30",
+  "#98644a",
+  "#cb8d28"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"kantha\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Soft worn white cotton covered in tiny running stitches that echo outward in rings, so the cloth puckers into waves. Simple birds, fish and a lotus are filled with coloured thread from old sari borders.\nMotion: A needle dips and rises along each line, dash by dash. Outlines come first, then echo rings spread through the empty cloth like water.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

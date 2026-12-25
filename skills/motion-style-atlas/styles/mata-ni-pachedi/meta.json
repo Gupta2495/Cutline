@@ -1,0 +1,24 @@
+{
+ "id": "mata-ni-pachedi",
+ "name": "Mata ni Pachedi",
+ "family": "Culture",
+ "place": "Ahmedabad, Gujarat",
+ "engine": "canvas + GLSL",
+ "look": "Only black, deep red and unbleached cotton. A pillared shrine stands in the middle, with processions, riders, musicians and flowers packed in rows around it and block-printed borders.",
+ "motion": "Black comes first, then the cloth is dipped and red blooms wherever the alum was painted. River water ripples through the cloth at the end.",
+ "use": "Gujarat, Navratri, goddess stories, processions, protest and pride",
+ "dur": 6,
+ "palette": [
+  "#1d1412",
+  "#c7b99c",
+  "#aa9d85",
+  "#82181c",
+  "#7d6d5d",
+  "#e1d2b3",
+  "#484036"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"mata-ni-pachedi\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Only black, deep red and unbleached cotton. A pillared shrine stands in the middle, with processions, riders, musicians and flowers packed in rows around it and block-printed borders.\nMotion: Black comes first, then the cloth is dipped and red blooms wherever the alum was painted. River water ripples through the cloth at the end.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

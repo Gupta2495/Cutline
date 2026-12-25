@@ -2,24 +2,24 @@
  "id": "exploded-machine",
  "name": "Take-apart 3D model",
  "family": "3D",
- "engine": "Forma + three.js",
+ "engine": "Sculta + three.js",
  "look": "A real solid object with believable metal, floating in clean space, its parts lifted apart along one axis with thin labels.",
  "motion": "Turn as one piece, open from the top down with a small stagger, hold while labels arrive, close with a click.",
  "use": "How it works, product launches, repair guides, teaching",
  "dur": 6,
  "palette": [
   "#dfe6e8",
-  "#999c9e",
-  "#e36955",
-  "#b35231",
+  "#989d9f",
+  "#e36b55",
+  "#b15130",
   "#212122",
-  "#e4a671",
+  "#dfa778",
   "#504d4c"
  ],
  "sources": [
   "cpp-3d-styles (MIT): #312 Javanese batik",
   "Cutline style library: #132 Finance chart",
-  "Library: Forma 0.4.6 (GPL-3.0, installed separately), three.js r162 (MIT), Teardown (idea: any machine as a take-apart model)"
+  "Library: Sculta 0.5.0 (GPL-3.0, installed separately), three.js r162 (MIT), Teardown (idea: any machine as a take-apart model)"
  ],
  "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"exploded-machine\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A real solid object with believable metal, floating in clean space, its parts lifted apart along one axis with thin labels.\nMotion: Turn as one piece, open from the top down with a small stagger, hold while labels arrive, close with a click.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
 }

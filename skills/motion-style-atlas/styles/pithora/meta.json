@@ -1,0 +1,24 @@
+{
+ "id": "pithora",
+ "name": "Pithora wall",
+ "family": "Culture",
+ "place": "Rathwa communities of Chhota Udepur, Gujarat",
+ "engine": "canvas + GLSL",
+ "look": "White-washed mud wall with rows of bold horses in orange, blue, green and red, outlined and speckled with white dots, inside a patterned border with an open gate. Sun, moon, trees, bees and farm life fill the gaps.",
+ "motion": "The border is stamped first, then horses arrive one row at a time and keep a proud walk on the spot. Dots are pressed on last, by fingertip.",
+ "use": "Gujarat and Madhya Pradesh tribal stories, vows, weddings, thanksgiving",
+ "dur": 5.5,
+ "palette": [
+  "#ddd5c2",
+  "#98212f",
+  "#c0b5a7",
+  "#c28529",
+  "#2b1d19",
+  "#526b4d",
+  "#40488b"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"pithora\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: White-washed mud wall with rows of bold horses in orange, blue, green and red, outlined and speckled with white dots, inside a patterned border with an open gate. Sun, moon, trees, bees and farm life fill the gaps.\nMotion: The border is stamped first, then horses arrive one row at a time and keep a proud walk on the spot. Dots are pressed on last, by fingertip.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

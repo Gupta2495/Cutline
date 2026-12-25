@@ -1,0 +1,24 @@
+{
+ "id": "sohrai",
+ "name": "Sohrai and Khovar",
+ "family": "Culture",
+ "place": "Hazaribagh, Jharkhand",
+ "engine": "canvas + GLSL",
+ "look": "A mud wall coated black, then creamy white, with animals and plants scraped out by a broken comb. Every form is made of parallel comb tracks, with ochre and red earth fills.",
+ "motion": "The white coat is smeared on by hand first. Then the comb pulls through while it is wet, several lines at once, and black appears behind it.",
+ "use": "Jharkhand, harvest, cattle, forest life, weddings, women artists",
+ "dur": 5.5,
+ "palette": [
+  "#c0b397",
+  "#a49881",
+  "#d7c9aa",
+  "#261b15",
+  "#8b6b4f",
+  "#584535",
+  "#c4804d"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"sohrai\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A mud wall coated black, then creamy white, with animals and plants scraped out by a broken comb. Every form is made of parallel comb tracks, with ochre and red earth fills.\nMotion: The white coat is smeared on by hand first. Then the comb pulls through while it is wet, several lines at once, and black appears behind it.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

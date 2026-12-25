@@ -10,7 +10,7 @@
 
 **Good for.** How it works, product launches, repair guides, teaching.
 
-**Palette.** `#dfe6e8` `#999c9e` `#e36955` `#b35231` `#212122` `#e4a671` `#504d4c`
+**Palette.** `#dfe6e8` `#989d9f` `#e36b55` `#b15130` `#212122` `#dfa778` `#504d4c`
 
 ## Render it
 
@@ -41,6 +41,6 @@ Adapt the style's own code, show me one still per scene first, then render the f
 
 - cpp-3d-styles (MIT): #312 Javanese batik
 - Cutline style library: #132 Finance chart
-- Library: Forma 0.4.6 (GPL-3.0, installed separately), three.js r162 (MIT), Teardown (idea: any machine as a take-apart model)
+- Library: Sculta 0.5.0 (GPL-3.0, installed separately), three.js r162 (MIT), Teardown (idea: any machine as a take-apart model)
 
 The code in this folder was written for this atlas. Nothing was copied from the sources above.

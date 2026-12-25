@@ -10,6 +10,8 @@
 
 **Good for.** Forest stories, wildlife, tribal legends of central India.
 
+**From.** Gond communities of Mandla and Dindori, Madhya Pradesh.
+
 **Palette.** `#f2ead8` `#232020` `#2e5e6c` `#929998` `#d36732` `#724b5c` `#e5b263`
 
 ## Render it

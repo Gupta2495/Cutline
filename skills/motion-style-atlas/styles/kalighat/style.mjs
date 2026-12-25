@@ -1,5 +1,5 @@
 // Kalighat: sweeping brush outlines with one-stroke shading.
-export default { id: 'kalighat', name: 'Kalighat brush', family: 'Culture', subject: 'fish', step: 12,
+export default { id: 'kalighat', name: 'Kalighat brush', family: 'Culture', place: 'Kolkata, West Bengal', subject: 'fish', step: 12,
   look: 'Confident brush outlines on plain mill paper, with shading made by one wet stroke that fades from dark edge to clear middle.',
   motion: 'Each outline lands in one sweep with visible speed. Shade follows in a single pass; the background stays empty.',
   use: 'Satire, cats and fish, city characters, quick portraits', refs: { cpp: [487] }, orig: true,

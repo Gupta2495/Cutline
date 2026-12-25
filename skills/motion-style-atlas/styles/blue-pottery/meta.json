@@ -2,6 +2,7 @@
  "id": "blue-pottery",
  "name": "Blue pottery tile",
  "family": "Culture",
+ "place": "Jaipur, Rajasthan",
  "engine": "canvas + GLSL",
  "look": "Cobalt and turquoise brushed on white tile, under a thick glassy glaze with fine crackle and soft window reflections.",
  "motion": "Paint in cobalt outline, then flood the colour, then fire it: the glaze gloss arrives last with a sweep of light.",

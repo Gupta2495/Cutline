@@ -10,6 +10,8 @@
 
 **Good for.** Krishna stories, court history, love poems, Puranic tales.
 
+**From.** Kangra and the Himachal hills.
+
 **Palette.** `#4b8357` `#89252b` `#8da36e` `#5a80a5` `#bbaf9d` `#dcab4a` `#f8f2e2`
 
 ## Render it

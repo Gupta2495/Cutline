@@ -1,0 +1,24 @@
+{
+ "id": "pichwai",
+ "name": "Pichwai",
+ "family": "Culture",
+ "place": "Nathdwara, Rajasthan",
+ "engine": "canvas + GLSL",
+ "look": "Deep green pond packed with pink lotuses, white cows with gold ornaments and dark lined eyes looking up, a kadamba tree, and a wide floral border edged in real-looking gold.",
+ "motion": "Lotuses open one after another from the water up. Cows lift their heads, leaves tremble, and a slow band of light runs over the gold.",
+ "use": "Krishna stories, temple festivals, wedding films, Sharad Purnima, calm luxury",
+ "dur": 6,
+ "palette": [
+  "#11322f",
+  "#771c25",
+  "#c8a6a1",
+  "#b15d6f",
+  "#ece5db",
+  "#4c794a",
+  "#af8b3c"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"pichwai\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Deep green pond packed with pink lotuses, white cows with gold ornaments and dark lined eyes looking up, a kadamba tree, and a wide floral border edged in real-looking gold.\nMotion: Lotuses open one after another from the water up. Cows lift their heads, leaves tremble, and a slow band of light runs over the gold.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

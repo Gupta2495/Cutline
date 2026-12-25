@@ -10,7 +10,7 @@ Which atlas style covers which idea from the collections that were studied. Name
 | Lemo-Opuscar | 99 | 91 | 8 | 0 |
 | Cutline library | 141 | 120 | 20 | 1 |
 
-Cinetic adds camera and scene techniques, and the motion library adds effects; both are folded into the styles that use them and credited on each style page. The atlas has 201 styles in all.
+Cinetic adds camera and scene techniques, and the motion library adds effects; both are folded into the styles that use them and credited on each style page. The atlas has 230 styles in all.
 
 ## cpp-3d-styles
 

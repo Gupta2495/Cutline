@@ -10,6 +10,8 @@
 
 **Good for.** Folk legends, nature, women’s art, festivals.
 
+**From.** Mithila, Bihar.
+
 **Palette.** `#eddcba` `#ab9c84` `#3f6c44` `#b53625` `#3e2c24` `#e0981c` `#28528a`
 
 ## Render it

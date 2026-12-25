@@ -1,6 +1,6 @@
 # Voice table
 
-Checked on 24 December 2026. "Run here" means the adapter in `scripts/say.py` was run on a plain Linux computer with no graphics card. "Not run here" means the adapter follows the service's own documents, but no key or no network path was available to try it.
+Checked on 24 and 25 December 2026. "Run here" means the adapter in `scripts/say.py` was run on a plain Linux computer with no graphics card. "Not run here" means the adapter follows the service's own documents, but no key or no network path was available to try it.
 
 ## On your own computer
 
@@ -12,7 +12,7 @@ Checked on 24 December 2026. "Run here" means the adapter in `scripts/say.py` wa
 | **Piper**, voices `pratham`, `priyamvada` | yes | Hindi | no, use `--words` | as above | about 60 MB a voice | free | Voice data CC BY-NC-SA 4.0. **Not for paid or promotional work** |
 | Chatterbox | no | 23, with Hindi | no | wants a graphics card | several GB | free | MIT. Adds an inaudible watermark |
 | Indic Parler-TTS | no | 21 Indian and English | no | wants a graphics card | several GB | free | Apache 2.0 |
-| Maya 2 Native | no | 11 Indian | no | needs Linux and an NVIDIA card with 10 to 12 GB | large | free | Apache 2.0 |
+| **Maya 2 Native** | no, needs a graphics card | 11 Indian and English, 20 voices | no, use `--words` | made for live use on a graphics card | about 5 GB, wants a 12 GB NVIDIA card on Linux | free | Model and code Apache 2.0, its audio codec CC BY 4.0. Paid work is fine with the notices kept |
 | indic-tiny-tts-hindi | no | Hindi | no | small model | small | free | CC BY 4.0. Worth trying next |
 
 ## Online, with your own account
@@ -27,6 +27,28 @@ Checked on 24 December 2026. "Run here" means the adapter in `scripts/say.py` wa
 | **Gradium** | no, blocked by this network | has a Hindi page, not confirmed by test | yes, in its SDK | not checked | not checked | Read its terms |
 
 Environment names: `SARVAM_API_KEY`, `ELEVENLABS_API_KEY`, `GOOGLE_TTS_API_KEY`, `AZURE_SPEECH_KEY` with `AZURE_SPEECH_REGION`, `GRADIUM_API_KEY`.
+
+## Maya 2 Native
+
+On VoiceArena, where people compare Hindi voices by ear, its makers report second place among live voices on 3 November 2026, ahead of Sarvam Bulbul v3, and seventh when every model is counted. That makes it the strongest open Hindi voice in this table on paper.
+
+It could not be run here: the engine asks for Linux and an NVIDIA card, and this test computer has none. The adapter in `scripts/say.py` follows its documents and was checked against a stand-in server. Our speech checker also listened to the makers' own Hindi, Marathi and English samples. Numbers and dates came through, but those are samples they picked, so it is not part of the test below.
+
+Hear it free in your browser first: https://huggingface.co/spaces/maya-research/maya2-native-studio
+
+On a Linux computer with a 12 GB or larger NVIDIA card and Python 3.10 to 3.12:
+
+```sh
+pip install "maya3[server] @ git+https://github.com/MayaResearch/maya2-native" --extra-index-url https://download.pytorch.org/whl/cu128
+python -m maya3.server --ckpt maya-research/maya2-native --host 127.0.0.1 --port 8080 --max-seats 1
+python scripts/say.py --engine maya --voice Ritvik --text "मेला सुबह 10 बजे शुरू होगा।" --out line.wav --words
+```
+
+- Hindi storytelling voices to try first: `Malini` or `Vasant` (mature narrators), `Anirban` (steady), `Ritvik`, `Vrinda` and `Ishwari` (trained on Hindi alone).
+- It reads numbers, dates and prices by itself. Give it whole phrases: one or two words alone are less steady.
+- Its server has no password. Keep it on 127.0.0.1.
+- It can copy a voice from a short clip. Only do that with the speaker's permission.
+- Malvi is not one of its languages. Malvi lines written in Devanagari would be read as Hindi, so listen closely.
 
 ## The Hindi test
 
@@ -50,4 +72,5 @@ Lines all or most voices missed (पैंतीस as "35", सात as "स�
 
 - Laghu: "Voice: Laghu TTS by Abhay2310, CC BY 4.0, trained on Rasa and IndicVoices-R, built on Pocket TTS by Kyutai."
 - Supertonic: "Voice: Supertonic 3 by Supertone."
+- Maya: "Voice: Maya 2 Native by Maya Research (Apache 2.0). Audio codec: Mimi by Kyutai, CC BY 4.0."
 - Piper: name the voice and its data set from the voice's MODEL_CARD.

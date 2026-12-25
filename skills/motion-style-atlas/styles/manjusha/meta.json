@@ -1,0 +1,24 @@
+{
+ "id": "manjusha",
+ "name": "Manjusha",
+ "family": "Culture",
+ "place": "Bhagalpur, Bihar",
+ "engine": "canvas + GLSL",
+ "look": "Three colours only, pink, green and yellow, with even dark green outlines on white. Snakes loop through every scene, figures have big almond eyes, and borders repeat leaves, waves and triangles.",
+ "motion": "Snakes travel first and draw the path; the boat, the champa flowers and the sun follow behind them. Borders tick along like a serpent's back.",
+ "use": "Bihar and Ang region legends, rivers, courage, serial stories, Shravan",
+ "dur": 5.5,
+ "palette": [
+  "#ede9dc",
+  "#ddb71c",
+  "#c8dbc8",
+  "#339453",
+  "#29502f",
+  "#c7346e",
+  "#918f27"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"manjusha\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Three colours only, pink, green and yellow, with even dark green outlines on white. Snakes loop through every scene, figures have big almond eyes, and borders repeat leaves, waves and triangles.\nMotion: Snakes travel first and draw the path; the boat, the champa flowers and the sun follow behind them. Borders tick along like a serpent's back.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

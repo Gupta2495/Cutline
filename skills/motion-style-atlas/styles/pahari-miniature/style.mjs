@@ -1,5 +1,5 @@
 // Pahari / Rajasthani miniature: jewel colours, fine line, flat space, gold border.
-export default { id: 'pahari-miniature', name: 'Pahari miniature', family: 'Culture', dur: 5,
+export default { id: 'pahari-miniature', name: 'Pahari miniature', family: 'Culture', place: 'Kangra and the Himachal hills', dur: 5,
   look: 'Flat jewel colours and hair-fine outlines on burnished paper. A pavilion, a patterned carpet, layered trees and a gold-flecked border.',
   motion: 'Almost still. Drift the clouds, let one lamp flicker, bring in one bird. Reveal by unrolling the border inward.',
   use: 'Krishna stories, court history, love poems, Puranic tales', refs: { cpp: [480, 249], own: ['Pandora Box look B'] }, orig: true,

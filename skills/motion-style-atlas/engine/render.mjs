@@ -40,15 +40,16 @@ export async function openStyle(id, o = {}) {
   return { st, E, W, H, frame, toCanvas, raw, close: () => gl && gl.stdin.end() };
 }
 export async function renderVideo(id, out, o = {}) {
-  const s = await openStyle(id, o), fps = o.fps || 24, dur = o.dur || s.st.dur || 4, n = Math.round(dur * fps);
+  const s = await openStyle(id, o), fps = o.fps || 24, dur = o.dur || s.st.dur || 4, n = Math.round(dur * fps); fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${s.W}x${s.H}`, '-r', fps, '-i', '-', ...(o.audio ? ['-i', o.audio, '-shortest', '-c:a', 'aac'] : []), '-c:v', 'libx264', '-preset', 'slow', '-crf', o.crf || 20, ...(o.maxrate ? ['-maxrate', o.maxrate, '-bufsize', o.maxrate] : []), '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-threads', '2', out], { stdio: ['pipe', 'inherit', 'inherit'] });
-  for (let i = 0; i < n; i++) { const b = s.raw(await s.frame(i / fps)); if (!ff.stdin.write(b)) await new Promise(r => ff.stdin.once('drain', r)); if (o.progress && i % fps == 0) process.stderr.write(`\r${s.st.id} ${i}/${n}`); }
-  ff.stdin.end(); await new Promise(r => ff.on('close', r)); s.close(); return n;
+  let bad = 0; const end = new Promise(r => { ff.on('close', c => { bad = c; r(); }); ff.on('error', () => { bad = -1; r(); }); }); ff.stdin.on('error', () => { });
+  for (let i = 0; i < n; i++) { const b = s.raw(await s.frame(i / fps)); if (bad) break; if (!ff.stdin.write(b)) await Promise.race([new Promise(r => ff.stdin.once('drain', r)), end]); if (o.progress && i % fps == 0) process.stderr.write(`\r${s.st.id} ${i}/${n}`); }
+  ff.stdin.end(); await end; s.close(); if (bad) throw new Error('ffmpeg stopped before the film was finished. Its message is above.'); return n;
 }
 if (process.argv[1] && fs.realpathSync(process.argv[1]) == fileURLToPath(import.meta.url)) {
   loadFonts(); const a = process.argv.slice(2), id = a.shift(), o = { text: {}, pal: {} };
   for (let i = 0; i < a.length; i += 2) { const k = a[i].slice(2), v = a[i + 1], m = k.match(/^(text|pal)\.(.+)/); if (m) o[m[1]][m[2]] = v; else o[k] = isNaN(v) ? v : +v; }
   if (!id) { console.log('styles:', fs.readdirSync(root + '/styles').join(' ')); process.exit(); }
-  if (o.still != null) { const s = await openStyle(id, o), b = (o.out || id).replace(/\.(png|jpg)$/, ''); const ts = String(o.still).split(',').map(Number); for (const t of ts) { const f = `${b}${ts.length > 1 ? '_' + t : ''}.jpg`; fs.writeFileSync(f, s.toCanvas(await s.frame(t)).toBuffer('image/jpeg', 92)); console.log(f); } s.close(); }
+  if (o.still != null) { const s = await openStyle(id, o), b = (o.out || id).replace(/\.(png|jpg)$/, ''); fs.mkdirSync(path.dirname(path.resolve(b)), { recursive: true }); const ts = String(o.still).split(',').map(Number); for (const t of ts) { const f = `${b}${ts.length > 1 ? '_' + t : ''}.jpg`; fs.writeFileSync(f, s.toCanvas(await s.frame(t)).toBuffer('image/jpeg', 92)); console.log(f); } s.close(); }
   else { const out = o.out || id + '.mp4'; const n = await renderVideo(id, out, { ...o, progress: true }); console.error(`\n${out} (${n} frames)`); }
 }

@@ -1,0 +1,24 @@
+{
+ "id": "kolam",
+ "name": "Kolam",
+ "family": "Culture",
+ "place": "Tamil Nadu",
+ "engine": "canvas + GLSL",
+ "look": "Unbroken white lines of rice flour looping around a grid of dots on wet dark ground, perfectly symmetrical, with soft powder edges and a red kaavi band.",
+ "motion": "Dots drop first, then each line flows without lifting, curving round the dots until it meets its own start. Early light creeps over the step.",
+ "use": "Tamil Nadu mornings, Pongal, patience, mathematics, rituals",
+ "dur": 6,
+ "palette": [
+  "#261a19",
+  "#40271d",
+  "#ecccb1",
+  "#bca494",
+  "#614e46",
+  "#7b757d",
+  "#9a7b62"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"kolam\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Unbroken white lines of rice flour looping around a grid of dots on wet dark ground, perfectly symmetrical, with soft powder edges and a red kaavi band.\nMotion: Dots drop first, then each line flows without lifting, curving round the dots until it meets its own start. Early light creeps over the step.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

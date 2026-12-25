@@ -1,8 +1,8 @@
-// Planetary gears cut as true involute solids in Forma (model.pipe -> model.glb), driven by their real ratios in three.js.
-export default { id: 'gear-train', name: 'Working gear model', family: '3D', engine: 'Forma + three.js', dur: 5, hero: 3.6, exposure: .92,
+// Planetary gears cut as true involute solids in Sculta (model.sculta -> model.glb), driven by their real ratios in three.js.
+export default { id: 'gear-train', name: 'Working gear model', family: '3D', engine: 'Sculta + three.js', dur: 5, hero: 3.6, exposure: .92,
   look: 'Machined parts in brass, steel and blued metal, correct tooth shapes, close camera, shallow light, dark bench.',
   motion: 'Everything turns at its true ratio, so the mesh reads as real. Start slow, reach speed, let the camera drift across it.',
-  use: 'Engineering, processes, precision, teamwork metaphors', refs: { cpp: [312], lib: ['Forma 0.4.6 (GPL-3.0, installed separately)', 'three.js r162 (MIT)'] },
+  use: 'Engineering, processes, precision, teamwork metaphors', refs: { cpp: [312], lib: ['Sculta 0.5.0 (GPL-3.0, installed separately)', 'three.js r162 (MIT)'] },
   async stage({ THREE, E, glb, studio }) {
     const s = new THREE.Scene(); s.background = new THREE.Color('#14161b'); s.fog = new THREE.Fog('#14161b', 9, 22); studio('#e8eefc', '#5c6677', '#17181c', .85); const cam = new THREE.PerspectiveCamera(E.tall ? 46 : 32, 1, .1, 100), g = await glb('model.glb'), K = 40; const get = n => { let r; g.traverse(o => { if (!r && o.isMesh && (o.name.startsWith(n) || o.parent?.name?.startsWith(n))) r = o; }); return r; }; const mk = o => { const q = new THREE.Group(), m = o.clone(); m.scale.multiplyScalar(K); m.position.multiplyScalar(K); m.castShadow = m.receiveShadow = true; q.add(m); s.add(q); return q; };
     const sun = mk(get('sun')), ring = mk(get('ring')), car = mk(get('carrier')), pl = [0, 1, 2].map(() => mk(get('planet'))); ring.rotation.y = Math.PI / 44; const bench = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({ color: '#1d2027', roughness: .55, metalness: .2 })); bench.rotation.x = -Math.PI / 2; bench.position.y = -.42; bench.receiveShadow = true; s.add(bench);

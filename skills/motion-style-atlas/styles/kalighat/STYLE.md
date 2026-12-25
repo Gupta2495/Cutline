@@ -10,6 +10,8 @@
 
 **Good for.** Satire, cats and fish, city characters, quick portraits.
 
+**From.** Kolkata, West Bengal.
+
 **Palette.** `#e6dabd` `#dacaa8` `#e8b545` `#1c1614` `#c05e2e` `#4f717d` `#7a4921`
 
 ## Render it

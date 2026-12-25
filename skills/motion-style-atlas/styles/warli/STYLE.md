@@ -10,6 +10,8 @@
 
 **Good for.** Village life, harvest, community, farming, counting stories.
 
+**From.** Palghar, Maharashtra.
+
 **Palette.** `#552716` `#68301c` `#411d11` `#8d7a6c` `#d3c7b7` `#ac9e90` `#785b4c`
 
 ## Render it

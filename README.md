@@ -6,7 +6,7 @@ Video skills for coding agents. The agent writes the film as code, so every fram
 
 ## Motion Style Atlas
 
-201 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
+230 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
 
 | | | |
 | --- | --- | --- |
@@ -44,15 +44,16 @@ Copy `skills/motion-style-atlas` into your agent's skills folder. For Claude Cod
 | Supertonic 3 | your computer | yes | none | yes, clearest in our Hindi test |
 | Laghu | your computer | yes | none | yes, tiny and fast, slurs some words |
 | Piper | your computer | yes | none | yes, some voices are not for paid work |
+| Maya 2 Native | your computer, NVIDIA card of 12 GB | yes | none | no, no graphics card here |
 | edge-tts | Microsoft, unofficial | yes | none | no, blocked by the test network |
 | Azure, Sarvam, ElevenLabs, Google | online | yes | your own | no key to test with |
 | Gradium | online | not confirmed | your own | no |
 
 Licences, prices, speed and the full test: [voices.md](skills/cutline-voices/references/voices.md).
 
-## 3D objects with Forma
+## 3D objects with Sculta
 
-[`skills/forma-3d`](skills/forma-3d) explains [Forma](https://github.com/wrong-nebula/forma), a script-based 3D modeller written in Rust, with four tested examples and the path from model to moving picture in three.js. Forma is GPL-3.0 and is installed separately; none of its code is here.
+[`skills/sculta-3d`](skills/sculta-3d) explains [Sculta](https://github.com/wrong-nebula/sculta), called Forma until December 2026, a script-based 3D modeller written in Rust, with five tested examples and the path from model to moving picture in three.js. Sculta is GPL-3.0 and is installed separately; none of its code is here.
 
 ## MCP server
 
@@ -67,7 +68,7 @@ Claude Code: `claude mcp add --transport http cutline https://cutline-skills-mcp
 
 ## Status
 
-Complete: 201 styles with code, clip and sheet, the gallery, the voices and Forma skills, and the read-only MCP server.
+Complete: 230 styles with code, clip and sheet, the gallery, the voices and Sculta skills, and the read-only MCP server.
 
 Not every idea in the studied collections became a style. The [coverage map](skills/motion-style-atlas/references/coverage.md) shows what is covered, what is close, and what is not. Online voices are written from their documents and have not been run.
 

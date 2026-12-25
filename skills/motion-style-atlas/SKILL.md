@@ -14,6 +14,7 @@ styles/<id>/STYLE.md     look, motion rule, palette, knobs, prompt, sources
 styles/<id>/sheet.jpg    wide and vertical frames, five moments, palette
 styles/<id>/clip.mp4     the sample
 references/styles.md     one line per style, by family
+references/indian-arts.md  Indian art forms by state, and how to use them with respect
 references/coverage.md   which style covers which idea from the source collections
 references/engine.md     drawing helpers, shader helpers, how to add a style
 references/film.md       beats, rhythm, joining shots, launch films, sound
@@ -42,7 +43,7 @@ node engine/render.mjs split-flap --w 1080 --h 1920 --text.rows "PUNE  07:10  ON
 node engine/render.mjs linocut --subject peacock --pal.main "#0b5d4e"
 ```
 
-Subjects: temple, elephant, peacock, diya, lotus, fish, boat, tree, hut, woman, kite, chai, rocket, auto, bird. Scenes: ghat, village, jungle, sky.
+Subjects: temple, elephant, peacock, diya, lotus, fish, boat, tree, hut, woman, kite, chai, rocket, auto, bird, cow, horse, rider, deer, tiger, dancer. Scenes: ghat, village, jungle, sky.
 
 ## Rules that keep it good
 
@@ -57,4 +58,4 @@ Subjects: temple, elephant, peacock, diya, lotus, fish, boat, tree, hut, woman, 
 
 Node 20 or later, ffmpeg, and for shader styles Python 3 with `moderngl` and an OpenGL 3.3 driver (Mesa software rendering is enough: `apt install libegl1 libgl1-mesa-dri libgbm1`). No browser, no GPU, no account, no network after install.
 
-Styles marked three.js also need the optional `gl` package (installed by `npm install`) and, on Linux, `apt install xvfb`. Styles marked anime.js and particles.js need nothing extra. The Forma styles ship with their finished models; install Forma only to change a model (see the `forma-3d` skill beside this one). For narration and word timing, see `cutline-voices`.
+Styles marked three.js also need the optional `gl` package (installed by `npm install`) and, on Linux, `apt install xvfb`. Styles marked anime.js and particles.js need nothing extra. The Sculta styles ship with their finished models; install Sculta only to change a model (see the `sculta-3d` skill beside this one). For narration and word timing, see `cutline-voices`.

@@ -10,6 +10,8 @@
 
 **Good for.** Malwa and Rajasthan stories, Diwali, episode frames.
 
+**From.** Rajasthan and Malwa, Madhya Pradesh.
+
 **Palette.** `#933c21` `#dfd2c3` `#b6816b` `#c49e8a` `#d5c0b0` `#ece2d2` `#a55c44`
 
 ## Render it

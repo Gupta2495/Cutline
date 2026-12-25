@@ -2,6 +2,7 @@
  "id": "block-print",
  "name": "Hand block print (Bagh)",
  "family": "Culture",
+ "place": "Bagh, Madhya Pradesh",
  "engine": "canvas + GLSL",
  "look": "Madder red and iron black stamped on cotton in a tight repeat. Each stamp lands slightly differently, with starved edges.",
  "motion": "Stamp the repeat unit by unit with a tiny drop and thud, outline block first, colour block second.",

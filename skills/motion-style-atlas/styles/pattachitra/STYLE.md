@@ -10,6 +10,8 @@
 
 **Good for.** Mythology, temple stories, Odisha, festivals, scroll storytelling.
 
+**From.** Raghurajpur, Odisha.
+
 **Palette.** `#181512` `#832d1a` `#1d495e` `#68827b` `#336d37` `#bb9138` `#c6a394`
 
 ## Render it

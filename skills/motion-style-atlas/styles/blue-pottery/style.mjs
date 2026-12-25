@@ -1,5 +1,5 @@
 // Jaipur-style blue pottery tile: cobalt and turquoise under glass glaze.
-export default { id: 'blue-pottery', name: 'Blue pottery tile', family: 'Culture', subject: 'fish',
+export default { id: 'blue-pottery', name: 'Blue pottery tile', family: 'Culture', place: 'Jaipur, Rajasthan', subject: 'fish',
   look: 'Cobalt and turquoise brushed on white tile, under a thick glassy glaze with fine crackle and soft window reflections.',
   motion: 'Paint in cobalt outline, then flood the colour, then fire it: the glaze gloss arrives last with a sweep of light.',
   use: 'Craft, homeware, Rajasthan stories, elegant patterns', refs: { cpp: [607, 342, 398, 39, 22] }, orig: true,

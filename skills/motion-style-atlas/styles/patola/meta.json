@@ -1,0 +1,24 @@
+{
+ "id": "patola",
+ "name": "Patola double ikat",
+ "family": "Culture",
+ "place": "Patan, Gujarat",
+ "engine": "canvas + GLSL",
+ "look": "Stepped elephants, dancers and flowers in a grid of red, green, yellow, white and black silk. Every edge is slightly feathered where dyed threads drift.",
+ "motion": "Pre-dyed warp threads hang in blurred stripes. The shuttle flies, and as each weft row is beaten in the picture snaps into focus from the bottom up.",
+ "use": "Gujarat weddings, precision craft, heritage luxury, data made textile",
+ "dur": 6,
+ "palette": [
+  "#2e1c1f",
+  "#bdac50",
+  "#ae2f37",
+  "#429974",
+  "#9da291",
+  "#c6c2b7",
+  "#826c43"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"patola\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Stepped elephants, dancers and flowers in a grid of red, green, yellow, white and black silk. Every edge is slightly feathered where dyed threads drift.\nMotion: Pre-dyed warp threads hang in blurred stripes. The shuttle flies, and as each weft row is beaten in the picture snaps into focus from the bottom up.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

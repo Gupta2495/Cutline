@@ -2,7 +2,7 @@
  "id": "gear-train",
  "name": "Working gear model",
  "family": "3D",
- "engine": "Forma + three.js",
+ "engine": "Sculta + three.js",
  "look": "Machined parts in brass, steel and blued metal, correct tooth shapes, close camera, shallow light, dark bench.",
  "motion": "Everything turns at its true ratio, so the mesh reads as real. Start slow, reach speed, let the camera drift across it.",
  "use": "Engineering, processes, precision, teamwork metaphors",
@@ -11,14 +11,14 @@
   "#1e2334",
   "#060408",
   "#8d98ad",
+  "#be292c",
   "#a7833b",
-  "#8e171d",
-  "#d02f2f",
+  "#6b0a0b",
   "#6b6b7c"
  ],
  "sources": [
   "cpp-3d-styles (MIT): #312 Javanese batik",
-  "Library: Forma 0.4.6 (GPL-3.0, installed separately), three.js r162 (MIT)"
+  "Library: Sculta 0.5.0 (GPL-3.0, installed separately), three.js r162 (MIT)"
  ],
  "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"gear-train\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Machined parts in brass, steel and blued metal, correct tooth shapes, close camera, shallow light, dark bench.\nMotion: Everything turns at its true ratio, so the mesh reads as real. Start slow, reach speed, let the camera drift across it.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
 }

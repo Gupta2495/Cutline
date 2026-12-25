@@ -87,6 +87,15 @@ def edge(a):
     return words
 
 
+def maya(a):
+    """Maya 2 Native, 11 Indian languages and English, 20 voices. Runs on your own NVIDIA card (12 GB or more). Start its server first, see references/voices.md. MAYA_URL if it is not at 127.0.0.1:8080."""
+    base = os.environ.get("MAYA_URL", "http://127.0.0.1:8080").rstrip("/")
+    try: pcm = post(base + "/v1/audio/speech", {}, {"model": "maya3", "input": a.text, "language": a.lang[:2], "voice": a.voice or "Ritvik", "response_format": "pcm", "normalize": True}, raw=True)
+    except OSError as e: sys.exit(f"No Maya server answered at {base} ({getattr(e, 'reason', e)}). Start it with: python -m maya3.server --ckpt maya-research/maya2-native --host 127.0.0.1 --port 8080 --max-seats 1")
+    import wave  # raw 24 kHz mono 16-bit; the wav the server streams may carry no length, so the header is written here
+    with wave.open(a.out, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm[:len(pcm) // 2 * 2])
+
+
 def sarvam(a):
     """Sarvam Bulbul, 10 Indian languages and Indian English. Needs SARVAM_API_KEY."""
     r = post("https://api.sarvam.ai/text-to-speech", {"api-subscription-key": key("SARVAM_API_KEY")},
@@ -136,7 +145,7 @@ def gradium(a):
     return [{"w": t.text, "s": t.start_s, "e": t.stop_s} for t in r.text_with_timestamps]
 
 
-ENGINES = {f.__name__: f for f in (laghu, piper, supertonic, edge, sarvam, elevenlabs, google, azure, gradium)}
+ENGINES = {f.__name__: f for f in (laghu, piper, supertonic, maya, edge, sarvam, elevenlabs, google, azure, gradium)}
 
 
 def word_times(path, text, lang):

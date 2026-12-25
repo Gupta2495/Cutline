@@ -1,0 +1,24 @@
+{
+ "id": "pietra-dura",
+ "name": "Parchin kari stone inlay",
+ "family": "Culture",
+ "place": "Agra, Uttar Pradesh",
+ "engine": "canvas + GLSL",
+ "look": "Milky white marble with grey veins, inlaid with thin slices of real stone: lapis, malachite, carnelian, jasper and mother of pearl, in tulips, irises and scrolling stems with a cusped border.",
+ "motion": "Grooves are cut first as faint shadows. Each stone slides in and seats with a tiny settle, then the slab is polished and evening light glows through the marble and the carnelian.",
+ "use": "Agra and Mughal gardens, weddings, hotels, jewellery, calm premium titles",
+ "dur": 6,
+ "palette": [
+  "#cfbeaf",
+  "#a59f9f",
+  "#0c1121",
+  "#3a5047",
+  "#9a3414",
+  "#b38043",
+  "#e04412"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"pietra-dura\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Milky white marble with grey veins, inlaid with thin slices of real stone: lapis, malachite, carnelian, jasper and mother of pearl, in tulips, irises and scrolling stems with a cusped border.\nMotion: Grooves are cut first as faint shadows. Each stone slides in and seats with a tiny settle, then the slab is polished and evening light glows through the marble and the carnelian.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

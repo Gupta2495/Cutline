@@ -1,8 +1,8 @@
-// 3D-print time-lapse: a solid from Forma (model.pipe -> model.glb) grown layer by layer with a clipping plane.
-export default { id: 'print-layers', name: '3D-print time-lapse', family: '3D', engine: 'Forma + three.js', dur: 6, hero: 4.1, exposure: .95,
+// 3D-print time-lapse: a solid from Sculta (model.sculta -> model.glb) grown layer by layer with a clipping plane.
+export default { id: 'print-layers', name: '3D-print time-lapse', family: '3D', engine: 'Sculta + three.js', dur: 6, hero: 4.1, exposure: .95,
   look: 'Matte plastic with visible layer lines on a gridded bed, a brass nozzle, warm light on a dark workshop.',
   motion: 'The object rises at a constant rate while the nozzle runs round the current layer. Speed up in the middle, end on a clean turn.',
-  use: 'Makers, prototypes, progress, growth stories', refs: { cpp: [312, 42], lib: ['Forma 0.4.6 (GPL-3.0, installed separately)', 'three.js r162 (MIT)'] },
+  use: 'Makers, prototypes, progress, growth stories', refs: { cpp: [312, 42], lib: ['Sculta 0.5.0 (GPL-3.0, installed separately)', 'three.js r162 (MIT)'] },
   async stage({ THREE, E, glb, tex, studio, renderer }) {
     renderer.localClippingEnabled = true; const s = new THREE.Scene(); s.background = new THREE.Color('#1a1d26'); s.fog = new THREE.Fog('#1a1d26', 10, 26); studio('#dfe8ff', '#5a6478', '#1c1c22', .8); const cam = new THREE.PerspectiveCamera(E.tall ? 40 : 30, 1, .1, 100); const l = new THREE.SpotLight('#ffe3bd', 260, 40, .5, .7); l.position.set(-5, 8, 5); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); l.shadow.bias = -.0006; l.shadow.normalBias = .015; l.shadow.radius = 5; const l2 = new THREE.DirectionalLight('#5a8cff', 1.3); l2.position.set(5, 3, -4); s.add(l, l.target, l2);
     const bed = new THREE.Mesh(new THREE.BoxGeometry(5, .12, 5), new THREE.MeshStandardMaterial({ roughness: .75, map: tex(1024, 1024, (c, a, b) => { E.fill(c, E.rect(-a, -b, 100, 100), '#2a2f3c'); for (let i = -10; i <= 10; i++) { E.stroke(c, [[i * 5, -b], [i * 5, b]], i % 5 ? '#3b4254' : '#59637c', .25); E.stroke(c, [[-a, i * 5], [a, i * 5]], i % 5 ? '#3b4254' : '#59637c', .25); } }) })); bed.position.y = -.06; bed.receiveShadow = true; s.add(bed);

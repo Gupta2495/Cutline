@@ -1,0 +1,24 @@
+{
+ "id": "sanja",
+ "name": "Sanja (Malwa)",
+ "family": "Culture",
+ "place": "Malwa, Madhya Pradesh",
+ "engine": "canvas + GLSL",
+ "look": "Fat rolls of fresh cow dung pressed on a mud wall into a fort with one gate, filled with sun, moon, swastik, ladder and bullock cart, then studded with petals and scraps of shiny foil.",
+ "motion": "The fort wall is pinched on roll by roll. Each day's motif is pressed in with a small bounce, petals land in rows, and foil winks as the evening lamp moves.",
+ "use": "Malwa and Nimar stories, Pitru Paksha, girls' songs, village evenings",
+ "dur": 6,
+ "palette": [
+  "#967e4e",
+  "#b19551",
+  "#7e683c",
+  "#a6926f",
+  "#573d15",
+  "#c2beb1",
+  "#c35b93"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"sanja\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Fat rolls of fresh cow dung pressed on a mud wall into a fort with one gate, filled with sun, moon, swastik, ladder and bullock cart, then studded with petals and scraps of shiny foil.\nMotion: The fort wall is pinched on roll by roll. Each day's motif is pressed in with a small bounce, petals land in rows, and foil winks as the evening lamp moves.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

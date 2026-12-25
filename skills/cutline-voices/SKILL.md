@@ -1,6 +1,6 @@
 ---
 name: cutline-voices
-description: Pick and run a narration voice for a video, get the time of every word for captions and cuts, and find sound effects that are free to use. Covers free voices on your own computer (Laghu, Piper, Supertonic) and online services (edge-tts, Azure, Sarvam, ElevenLabs, Google, Gradium). Use for voiceover, Hindi or multi-language narration, text to speech, word timings, captions timing, sound effects and music sourcing.
+description: Pick and run a narration voice for a video, get the time of every word for captions and cuts, and find sound effects that are free to use. Covers free voices on your own computer (Laghu, Piper, Supertonic, Maya) and online services (edge-tts, Azure, Sarvam, ElevenLabs, Google, Gradium). Use for voiceover, Hindi or multi-language narration, text to speech, word timings, captions timing, sound effects and music sourcing.
 license: MIT
 ---
 
@@ -12,7 +12,8 @@ license: MIT
 2. **Hindi, on your computer, when speed or size matters.** Laghu. It is tiny and starts speaking almost at once, but it slurs some words, so check every line.
 3. **Private or unpaid Hindi work.** Piper with the `rohan` or `priyamvada` voice. Read the licence row in `references/voices.md` before anything public.
 4. **English or many languages on your computer.** Supertonic 3 or Piper.
-5. **The most natural result, with your own paid account.** Sarvam for Indian languages, ElevenLabs or Azure for the rest.
+5. **You have a 12 GB NVIDIA card.** Maya 2 Native. Highly rated for Hindi, covers 11 Indian languages, and is free for paid work. It was not run in our test, so compare a few lines first.
+6. **The most natural result, with your own paid account.** Sarvam for Indian languages, ElevenLabs or Azure for the rest.
 
 `references/voices.md` has the full table: languages, word times, speed, price, licence, and which ones were really run.
 

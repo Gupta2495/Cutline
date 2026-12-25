@@ -1,0 +1,24 @@
+{
+ "id": "saura",
+ "name": "Saura ikon",
+ "family": "Culture",
+ "place": "Saura communities of southern Odisha",
+ "engine": "canvas + GLSL",
+ "look": "White paste on red earth. A thick patterned frame is filled inward with rows of tiny stick people, horses, elephants, monkeys, trees, sun and moon, like a net pulled tight.",
+ "motion": "Work from the frame to the middle, row by row. Once placed, every small figure keeps its own beat: dancers sway, horses trot, a sun turns.",
+ "use": "Odisha stories, community, offerings, crowds, data told with people",
+ "dur": 5.5,
+ "palette": [
+  "#692213",
+  "#561b0f",
+  "#c0b3a3",
+  "#7a5144",
+  "#d5c9b7",
+  "#90695a",
+  "#ab9788"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"saura\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: White paste on red earth. A thick patterned frame is filled inward with rows of tiny stick people, horses, elephants, monkeys, trees, sun and moon, like a net pulled tight.\nMotion: Work from the frame to the middle, row by row. Once placed, every small figure keeps its own beat: dancers sway, horses trot, a sun turns.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

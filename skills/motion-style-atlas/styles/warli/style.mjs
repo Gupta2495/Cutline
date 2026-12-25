@@ -1,5 +1,5 @@
 // Warli: white rice-paste figures made of two triangles, dancing in a spiral on a mud wall.
-export default { id: 'warli', name: 'Warli', family: 'Culture', step: 12, dur: 5,
+export default { id: 'warli', name: 'Warli', family: 'Culture', place: 'Palghar, Maharashtra', step: 12, dur: 5,
   look: 'White rice paste on a red-brown mud wall. People are two triangles and a dot, animals are combs of lines, and everything sits around a spiral dance.',
   motion: 'The spiral turns one step at a time, each figure bending a beat after the one before. Fields, trees and huts draw on with a twig.',
   use: 'Village life, harvest, community, farming, counting stories', refs: {}, orig: true,

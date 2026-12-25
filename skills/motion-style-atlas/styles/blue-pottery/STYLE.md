@@ -10,6 +10,8 @@
 
 **Good for.** Craft, homeware, Rajasthan stories, elegant patterns.
 
+**From.** Jaipur, Rajasthan.
+
 **Palette.** `#f2f5f3` `#9bc9e4` `#37afb7` `#295fab` `#a19c92` `#5b84c4` `#e6b33c`
 
 ## Render it

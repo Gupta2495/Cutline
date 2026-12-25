@@ -1,0 +1,24 @@
+{
+ "id": "rogan",
+ "name": "Rogan art",
+ "family": "Culture",
+ "place": "Nirona in Kutch, Gujarat",
+ "engine": "canvas + GLSL",
+ "look": "Raised, shiny threads of oil colour on dark cloth: a perfectly mirrored tree of life in yellow, red, green, blue and white, with tiny dots and comb-like leaves.",
+ "motion": "A thick thread of paint falls from a metal rod and draws only one half. The cloth folds across the middle, opens again, and the other half is there.",
+ "use": "Kutch craft films, symmetry reveals, weddings, tree of life, product stories",
+ "dur": 6.5,
+ "palette": [
+  "#2f070e",
+  "#c69617",
+  "#7e5f12",
+  "#488560",
+  "#9c2521",
+  "#2d69ae",
+  "#99b69c"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"rogan\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Raised, shiny threads of oil colour on dark cloth: a perfectly mirrored tree of life in yellow, red, green, blue and white, with tiny dots and comb-like leaves.\nMotion: A thick thread of paint falls from a metal rod and draws only one half. The cloth folds across the middle, opens again, and the other half is there.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

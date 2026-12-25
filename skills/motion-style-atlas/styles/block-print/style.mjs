@@ -1,5 +1,5 @@
 // Hand block-printed cotton (Bagh / Bagru): repeat units, imperfect stamps.
-export default { id: 'block-print', name: 'Hand block print (Bagh)', family: 'Culture', subject: 'elephant',
+export default { id: 'block-print', name: 'Hand block print (Bagh)', family: 'Culture', place: 'Bagh, Madhya Pradesh', subject: 'elephant',
   look: 'Madder red and iron black stamped on cotton in a tight repeat. Each stamp lands slightly differently, with starved edges.',
   motion: 'Stamp the repeat unit by unit with a tiny drop and thud, outline block first, colour block second.',
   use: 'Textile heritage, Malwa and Rajasthan stories, brand patterns', refs: { cpp: [312, 335, 575, 607], cin: ['Blockprint'], vsr: ['Pattern animation'] }, orig: true,

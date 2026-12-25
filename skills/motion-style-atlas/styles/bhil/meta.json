@@ -1,0 +1,24 @@
+{
+ "id": "bhil",
+ "name": "Bhil painting",
+ "family": "Culture",
+ "place": "Bhil communities of Jhabua, Madhya Pradesh",
+ "engine": "canvas + GLSL",
+ "look": "Flat bright animals and trees covered in even rows of round dots. The rows follow the body, and every painter keeps a dot pattern of their own.",
+ "motion": "Shapes slide in flat, then dots pop on row by row like seeds dropped in a line. Colour bands ripple along the body.",
+ "use": "Jhabua and Malwa tribal stories, forests, ancestors, seasons",
+ "dur": 5,
+ "palette": [
+  "#e3d6bb",
+  "#cbc2a9",
+  "#2c734a",
+  "#c24339",
+  "#98ae4b",
+  "#2f5b99",
+  "#3a1e14"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"bhil\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Flat bright animals and trees covered in even rows of round dots. The rows follow the body, and every painter keeps a dot pattern of their own.\nMotion: Shapes slide in flat, then dots pop on row by row like seeds dropped in a line. Colour bands ripple along the body.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

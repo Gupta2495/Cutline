@@ -2,23 +2,23 @@
  "id": "print-layers",
  "name": "3D-print time-lapse",
  "family": "3D",
- "engine": "Forma + three.js",
+ "engine": "Sculta + three.js",
  "look": "Matte plastic with visible layer lines on a gridded bed, a brass nozzle, warm light on a dark workshop.",
  "motion": "The object rises at a constant rate while the nozzle runs round the current layer. Speed up in the middle, end on a clean turn.",
  "use": "Makers, prototypes, progress, growth stories",
  "dur": 6,
  "palette": [
-  "#1a1d27",
+  "#1b1d26",
   "#383c4e",
-  "#582214",
-  "#a04c34",
-  "#cc6a45",
-  "#ec8c59",
-  "#fac49a"
+  "#642818",
+  "#a54d30",
+  "#e17f51",
+  "#b9614b",
+  "#f9b483"
  ],
  "sources": [
   "cpp-3d-styles (MIT): #312 Javanese batik, #42 Prismatic lantern glass",
-  "Library: Forma 0.4.6 (GPL-3.0, installed separately), three.js r162 (MIT)"
+  "Library: Sculta 0.5.0 (GPL-3.0, installed separately), three.js r162 (MIT)"
  ],
  "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"print-layers\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Matte plastic with visible layer lines on a gridded bed, a brass nozzle, warm light on a dark workshop.\nMotion: The object rises at a constant rate while the nozzle runs round the current layer. Speed up in the middle, end on a clean turn.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
 }

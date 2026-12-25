@@ -10,7 +10,7 @@
 
 **Good for.** Makers, prototypes, progress, growth stories.
 
-**Palette.** `#1a1d27` `#383c4e` `#582214` `#a04c34` `#cc6a45` `#ec8c59` `#fac49a`
+**Palette.** `#1b1d26` `#383c4e` `#642818` `#a54d30` `#e17f51` `#b9614b` `#f9b483`
 
 ## Render it
 
@@ -38,6 +38,6 @@ Adapt the style's own code, show me one still per scene first, then render the f
 ## Where the idea comes from
 
 - cpp-3d-styles (MIT): #312 Javanese batik, #42 Prismatic lantern glass
-- Library: Forma 0.4.6 (GPL-3.0, installed separately), three.js r162 (MIT)
+- Library: Sculta 0.5.0 (GPL-3.0, installed separately), three.js r162 (MIT)
 
 The code in this folder was written for this atlas. Nothing was copied from the sources above.

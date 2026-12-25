@@ -1,0 +1,24 @@
+{
+ "id": "ajrakh",
+ "name": "Ajrakh",
+ "family": "Culture",
+ "place": "Kutch, Gujarat and Barmer, Rajasthan",
+ "engine": "canvas + GLSL",
+ "look": "Deep indigo and madder red cotton printed on both sides with interlocking stars and medallions, white resist lines, black outlines and tiny dots, all on one strict grid.",
+ "motion": "Printed blocks land row by row in pale paste. The cloth sinks into the vat, comes up green, and turns blue in the air while red wakes in the wash.",
+ "use": "Kutch and Barmer craft, slow fashion, desert nights, geometry, product backdrops",
+ "dur": 6,
+ "palette": [
+  "#0a112e",
+  "#771411",
+  "#97776d",
+  "#695f60",
+  "#b1a192",
+  "#3b3c49",
+  "#d4c5b1"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"ajrakh\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Deep indigo and madder red cotton printed on both sides with interlocking stars and medallions, white resist lines, black outlines and tiny dots, all on one strict grid.\nMotion: Printed blocks land row by row in pale paste. The cloth sinks into the vat, comes up green, and turns blue in the air while red wakes in the wash.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

@@ -1,4 +1,4 @@
-# 201 styles
+# 230 styles
 
 ## Print
 
@@ -51,18 +51,47 @@
 
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
+| [`aipan`](../styles/aipan/STYLE.md) | Aipan (Kumaon) | Uttarakhand, Diwali, home blessings, welcome scenes, invitations | canvas + GLSL |
+| [`ajrakh`](../styles/ajrakh/STYLE.md) | Ajrakh | Kutch and Barmer craft, slow fashion, desert nights, geometry, product backdrops | canvas + GLSL |
+| [`bandhani`](../styles/bandhani/STYLE.md) | Bandhani tie-dye | Gujarat and Rajasthan weddings, festivals, reveals, sari and fashion films | canvas + GLSL |
+| [`bhil`](../styles/bhil/STYLE.md) | Bhil painting | Jhabua and Malwa tribal stories, forests, ancestors, seasons | canvas + GLSL |
+| [`bidri`](../styles/bidri/STYLE.md) | Bidri silver inlay | Deccan stories, premium products, night titles, awards, before and after reveals | canvas + GLSL |
 | [`blue-pottery`](../styles/blue-pottery/STYLE.md) | Blue pottery tile | Craft, homeware, Rajasthan stories, elegant patterns | canvas + GLSL |
+| [`cheriyal`](../styles/cheriyal/STYLE.md) | Cheriyal scroll | Telangana village life, folk epics, step by step stories, children | canvas + GLSL |
+| [`chittara`](../styles/chittara/STYLE.md) | Chittara | Karnataka stories, weddings, geometry, weaving, architecture titles | canvas + GLSL |
+| [`dokra`](../styles/dokra/STYLE.md) | Dokra lost-wax brass | Bastar and Bengal craft stories, tribal legends, making-of films, logos in metal, heritage shops | raymarched GLSL |
 | [`folk-night`](../styles/folk-night/STYLE.md) | Folk night (Pandora Box A) | Festivals, temples, night rituals told by Dadi | canvas |
 | [`gond`](../styles/gond/STYLE.md) | Gond | Forest stories, wildlife, tribal legends of central India | canvas + GLSL |
 | [`block-print`](../styles/block-print/STYLE.md) | Hand block print (Bagh) | Textile heritage, Malwa and Rajasthan stories, brand patterns | canvas + GLSL |
 | [`illuminated`](../styles/illuminated/STYLE.md) | Illuminated manuscript | Origin myths, chapter openings, book trailers | canvas + GLSL |
+| [`kalamkari`](../styles/kalamkari/STYLE.md) | Kalamkari | Andhra and Telangana stories, textiles, nature, epics, slow craft films | canvas + GLSL |
 | [`kalighat`](../styles/kalighat/STYLE.md) | Kalighat brush | Satire, cats and fish, city characters, quick portraits | canvas + GLSL |
+| [`kantha`](../styles/kantha/STYLE.md) | Kantha running stitch | Bengal, mothers and memory, recycling, lullabies, gentle family stories | canvas + GLSL |
+| [`kathputli`](../styles/kathputli/STYLE.md) | Kathputli puppets | Rajasthan, children, comedy, folk songs, opening acts, brand mascots | canvas + GLSL |
+| [`kavad`](../styles/kavad/STYLE.md) | Kavad story box | Rajasthan storytellers, chapters, family histories, reveals, countdowns | canvas + GLSL |
+| [`kerala-mural`](../styles/kerala-mural/STYLE.md) | Kerala mural | Kerala temples, Onam, Thrissur Pooram, Ayurveda, epic portraits | canvas + GLSL |
+| [`kolam`](../styles/kolam/STYLE.md) | Kolam | Tamil Nadu mornings, Pongal, patience, mathematics, rituals | canvas + GLSL |
+| [`lippan`](../styles/lippan/STYLE.md) | Lippan mud and mirror | Kutch, desert homes, festivals of light, interiors, logo and title reveals | canvas + GLSL |
 | [`madhubani`](../styles/madhubani/STYLE.md) | Madhubani | Folk legends, nature, women’s art, festivals | canvas + GLSL |
 | [`mandana`](../styles/mandana/STYLE.md) | Mandana wall art | Malwa and Rajasthan stories, Diwali, episode frames | canvas + GLSL |
+| [`manjusha`](../styles/manjusha/STYLE.md) | Manjusha | Bihar and Ang region legends, rivers, courage, serial stories, Shravan | canvas + GLSL |
+| [`mata-ni-pachedi`](../styles/mata-ni-pachedi/STYLE.md) | Mata ni Pachedi | Gujarat, Navratri, goddess stories, processions, protest and pride | canvas + GLSL |
 | [`pahari-miniature`](../styles/pahari-miniature/STYLE.md) | Pahari miniature | Krishna stories, court history, love poems, Puranic tales | canvas + GLSL |
+| [`pietra-dura`](../styles/pietra-dura/STYLE.md) | Parchin kari stone inlay | Agra and Mughal gardens, weddings, hotels, jewellery, calm premium titles | canvas + GLSL |
+| [`patola`](../styles/patola/STYLE.md) | Patola double ikat | Gujarat weddings, precision craft, heritage luxury, data made textile | canvas + GLSL |
 | [`pattachitra`](../styles/pattachitra/STYLE.md) | Pattachitra | Mythology, temple stories, Odisha, festivals, scroll storytelling | canvas + GLSL |
+| [`phad`](../styles/phad/STYLE.md) | Phad scroll | Rajasthan heroes, epics, long journeys, night storytelling | canvas + GLSL |
+| [`phulkari`](../styles/phulkari/STYLE.md) | Phulkari | Punjab weddings, Baisakhi, grandmothers' trousseaus, warm titles, textile brands | canvas + GLSL |
+| [`pichwai`](../styles/pichwai/STYLE.md) | Pichwai | Krishna stories, temple festivals, wedding films, Sharad Purnima, calm luxury | canvas + GLSL |
+| [`pithora`](../styles/pithora/STYLE.md) | Pithora wall | Gujarat and Madhya Pradesh tribal stories, vows, weddings, thanksgiving | canvas + GLSL |
 | [`rangoli`](../styles/rangoli/STYLE.md) | Rangoli | Diwali, Pongal, weddings, greetings, countdowns | canvas + GLSL |
+| [`rogan`](../styles/rogan/STYLE.md) | Rogan art | Kutch craft films, symmetry reveals, weddings, tree of life, product stories | canvas + GLSL |
+| [`sanja`](../styles/sanja/STYLE.md) | Sanja (Malwa) | Malwa and Nimar stories, Pitru Paksha, girls' songs, village evenings | canvas + GLSL |
+| [`sanjhi`](../styles/sanjhi/STYLE.md) | Sanjhi paper cutting | Krishna and Braj stories, invitations, quiet openings, temple crafts | canvas + GLSL |
+| [`saura`](../styles/saura/STYLE.md) | Saura ikon | Odisha stories, community, offerings, crowds, data told with people | canvas + GLSL |
 | [`shadow-puppet`](../styles/shadow-puppet/STYLE.md) | Shadow puppet theatre | Ramayana and Mahabharata episodes, battles, night stories | canvas + GLSL |
+| [`sohrai`](../styles/sohrai/STYLE.md) | Sohrai and Khovar | Jharkhand, harvest, cattle, forest life, weddings, women artists | canvas + GLSL |
+| [`tanjore`](../styles/tanjore/STYLE.md) | Tanjore gold relief | Festivals, wedding invitations, jewellery, devotional intros, luxury titles | canvas + GLSL |
 | [`truck-art`](../styles/truck-art/STYLE.md) | Truck art | Road trips, food, humour, small business, India city stories | canvas + GLSL |
 | [`warli`](../styles/warli/STYLE.md) | Warli | Village life, harvest, community, farming, counting stories | canvas + GLSL |
 | [`parchment-folk`](../styles/parchment-folk/STYLE.md) | Warm parchment (Pandora Box C) | Food, farming, places, history told with a local character | canvas + GLSL |
@@ -220,7 +249,7 @@
 
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
-| [`print-layers`](../styles/print-layers/STYLE.md) | 3D-print time-lapse | Makers, prototypes, progress, growth stories | Forma + three.js |
+| [`print-layers`](../styles/print-layers/STYLE.md) | 3D-print time-lapse | Makers, prototypes, progress, growth stories | Sculta + three.js |
 | [`vinyl-mascot`](../styles/vinyl-mascot/STYLE.md) | Chibi vinyl mascot | Brand mascots, stickers, apps, kids, festivals | raymarched GLSL |
 | [`claymation`](../styles/claymation/STYLE.md) | Claymation | Children, comedy, food, gentle public messages | raymarched GLSL |
 | [`clockwork`](../styles/clockwork/STYLE.md) | Clockwork mechanism | Time, history, systems, cause and effect | raymarched GLSL |
@@ -238,13 +267,13 @@
 | [`white-model`](../styles/white-model/STYLE.md) | Projection-mapped model | Architecture, urban plans, data on a place, launches | raymarched GLSL |
 | [`concrete`](../styles/concrete/STYLE.md) | Raw concrete | Architecture, power, silence, city history, serious titles | raymarched GLSL |
 | [`soap-film`](../styles/soap-film/STYLE.md) | Soap bubbles | Childhood, fragility, physics, beauty, dream scenes | GLSL |
-| [`exploded-machine`](../styles/exploded-machine/STYLE.md) | Take-apart 3D model | How it works, product launches, repair guides, teaching | Forma + three.js |
+| [`exploded-machine`](../styles/exploded-machine/STYLE.md) | Take-apart 3D model | How it works, product launches, repair guides, teaching | Sculta + three.js |
 | [`tilt-shift`](../styles/tilt-shift/STYLE.md) | Tilt-shift miniature | City stories, traffic, logistics, tourism | canvas + GLSL |
 | [`toon-3d`](../styles/toon-3d/STYLE.md) | Toon-shaded 3D | Games, vehicles, kids, comic ads | raymarched GLSL |
 | [`brick-toy`](../styles/brick-toy/STYLE.md) | Toy brick build | Kids, engineering, step-by-step builds, nostalgia | raymarched GLSL |
 | [`voxel-world`](../styles/voxel-world/STYLE.md) | Voxel world | Games, maps, kids, city data | raymarched GLSL |
 | [`wooden-toy`](../styles/wooden-toy/STYLE.md) | Wooden toys | Preschool, slow living, craft shops, bedtime | raymarched GLSL |
-| [`gear-train`](../styles/gear-train/STYLE.md) | Working gear model | Engineering, processes, precision, teamwork metaphors | Forma + three.js |
+| [`gear-train`](../styles/gear-train/STYLE.md) | Working gear model | Engineering, processes, precision, teamwork metaphors | Sculta + three.js |
 
 ## Science
 

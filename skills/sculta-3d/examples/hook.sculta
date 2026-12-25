@@ -1,0 +1,13 @@
+# Wall hook: a filleted plate, two counterbored screw holes, and an arm blended into it.
+units("mm")
+def cbore(r1, r2, d, h, eps=0.5) = cyl(r1, h + 2*eps, z0=-eps) | add(cyl(r2, d + 2*eps, z0=h - d))
+_plate = rect2d(40, 90) | fillet2d(8) | extrude2d(0, 6)
+_arm = sweep(circle2d(6), bezier([(0,-15,3), (0,-15,40), (0,5,55), (0,22,44)], segs=28), cap="round")
+hook = _plate
+  | smooth_add(_arm, 5, voxel_size=0.8)
+  | cut(cbore(2.2, 4.5, 2.5, 6), at=[(0,32,0), (0,-36,0)])
+  | mat("powder_coat", color=(0.89,0.36,0.22), metallic=0.1, roughness=0.55)
+screw = cyl(2, 13, segs=32, z0=-9.2, at=(0,32,0)) | add(cyl(4, 2, segs=32, z0=3.7, at=(0,32,0)))
+  | mat("steel", color=(0.7,0.72,0.75), metallic=1, roughness=0.3)
+assert size_x(hook) <= 41, "plate too wide"
+assert clearance(hook, screw) > 0.1, "screw rubs"

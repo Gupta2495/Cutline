@@ -2,6 +2,7 @@
  "id": "gond",
  "name": "Gond",
  "family": "Culture",
+ "place": "Gond communities of Mandla and Dindori, Madhya Pradesh",
  "engine": "canvas + GLSL",
  "look": "Bold animal shapes filled edge to edge with rows of tiny dots and dashes that flow along the body, with trees growing out of antlers or backs.",
  "motion": "March the dots along their rows so the still animal seems to breathe. Grow branches outward from the body.",

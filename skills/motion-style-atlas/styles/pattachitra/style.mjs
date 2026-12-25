@@ -1,6 +1,6 @@
 // Pattachitra: Odisha cloth painting, flat mineral colour, black brush line, and a border that never stops.
 const pet = (E, c, x, y, r, a, n, c1, c2) => { for (let i = 0; i < n; i++) E.fill(c, E.xf(E.P('M0 0 C-2.4 -2 -2 -5 0 -6.4 C2 -5 2.4 -2 0 0 Z')[0], x, y, r / 6.4, a + i / n * 6.283), i % 2 && c2 ? c2 : c1); E.fill(c, E.ell(x, y, r * .24), '#e9b52c'); };
-export default { id: 'pattachitra', name: 'Pattachitra', family: 'Culture', step: 12, sdf: true, dur: 5,
+export default { id: 'pattachitra', name: 'Pattachitra', family: 'Culture', place: 'Raghurajpur, Odisha', step: 12, sdf: true, dur: 5,
   look: 'Flat stone colours on coated cloth, a deep red ground, confident black outline with a white echo, and rows of flower borders framing the scene.',
   motion: 'Borders bloom flower by flower, then figures sway in small mirrored moves. Nothing leaves the frame; the pattern does the travelling.',
   use: 'Mythology, temple stories, Odisha, festivals, scroll storytelling', refs: {}, orig: true,

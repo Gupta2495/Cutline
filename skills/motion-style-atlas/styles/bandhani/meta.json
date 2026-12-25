@@ -1,0 +1,24 @@
+{
+ "id": "bandhani",
+ "name": "Bandhani tie-dye",
+ "family": "Culture",
+ "place": "Gujarat and Rajasthan",
+ "engine": "canvas + GLSL",
+ "look": "Thousands of tiny square-ish rings, yellow and white with a dark dot inside, drawing elephants, flowers and big medallions on crimson silk that stays puckered from the knots.",
+ "motion": "The cloth starts knotted and tight. Thread is pulled, knots snap open in a wave with a small bounce, and the silk relaxes and ripples.",
+ "use": "Gujarat and Rajasthan weddings, festivals, reveals, sari and fashion films",
+ "dur": 6,
+ "palette": [
+  "#8e0612",
+  "#ab1124",
+  "#9a5659",
+  "#a8908b",
+  "#ba9e28",
+  "#9d5913",
+  "#c1bab5"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"bandhani\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Thousands of tiny square-ish rings, yellow and white with a dark dot inside, drawing elephants, flowers and big medallions on crimson silk that stays puckered from the knots.\nMotion: The cloth starts knotted and tight. Thread is pulled, knots snap open in a wave with a small bounce, and the silk relaxes and ripples.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

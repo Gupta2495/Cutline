@@ -1,0 +1,24 @@
+{
+ "id": "dokra",
+ "name": "Dokra lost-wax brass",
+ "family": "Culture",
+ "place": "Bastar, Chhattisgarh and Bankura, West Bengal",
+ "engine": "raymarched GLSL",
+ "look": "A chunky cast-brass elephant whose whole surface is wound thread: rings on the legs, coils on the flanks, beads and braids, with dark patina in the grooves and worn gold on the ridges.",
+ "motion": "Wax thread winds on from tail to trunk. Heat climbs from the feet as metal replaces the wax, the glow fades, and the finished brass turns slowly in the light.",
+ "use": "Bastar and Bengal craft stories, tribal legends, making-of films, logos in metal, heritage shops",
+ "dur": 6,
+ "palette": [
+  "#371509",
+  "#602c12",
+  "#986a40",
+  "#82552e",
+  "#c19531",
+  "#d8bf65",
+  "#e6d27e"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"dokra\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A chunky cast-brass elephant whose whole surface is wound thread: rings on the legs, coils on the flanks, beads and braids, with dark patina in the grooves and worn gold on the ridges.\nMotion: Wax thread winds on from tail to trunk. Heat climbs from the feet as metal replaces the wax, the glow fades, and the finished brass turns slowly in the light.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

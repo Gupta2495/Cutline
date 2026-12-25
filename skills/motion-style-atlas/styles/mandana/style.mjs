@@ -1,5 +1,5 @@
 // Mandana: white chalk-lime fingers on red ochre walls (Malwa, Rajasthan).
-export default { id: 'mandana', name: 'Mandana wall art', family: 'Culture',
+export default { id: 'mandana', name: 'Mandana wall art', family: 'Culture', place: 'Rajasthan and Malwa, Madhya Pradesh',
   look: 'White lime lines drawn by finger on a red-ochre mud wall: squares inside squares, stepped triangles, lattices and paired peacocks.',
   motion: 'Draw it the way a hand would: centre diamond first, then outward ring by ring, corners last. The line has a pulse, thick then thin.',
   use: 'Malwa and Rajasthan stories, Diwali, episode frames', refs: { own: ['Pandora Box Mandana test', 'Pandora Box frame band'] }, orig: true,

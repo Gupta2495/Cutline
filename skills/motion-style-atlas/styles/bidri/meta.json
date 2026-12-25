@@ -1,0 +1,24 @@
+{
+ "id": "bidri",
+ "name": "Bidri silver inlay",
+ "family": "Culture",
+ "place": "Bidar, Karnataka",
+ "engine": "canvas + GLSL",
+ "look": "Satin jet-black metal with bright silver set flush into it: poppies, curling vines and a leaf border, sharp as ink, with soft moving reflections.",
+ "motion": "A chisel cuts grey metal, silver wire is hammered in line by line, then dark soil paste is wiped across and the ground turns black while the silver stays bright.",
+ "use": "Deccan stories, premium products, night titles, awards, before and after reveals",
+ "dur": 6,
+ "palette": [
+  "#06060a",
+  "#48494d",
+  "#9fa2a8",
+  "#6d6f74",
+  "#b9bcc2",
+  "#85878d",
+  "#212226"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"bidri\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Satin jet-black metal with bright silver set flush into it: poppies, curling vines and a leaf border, sharp as ink, with soft moving reflections.\nMotion: A chisel cuts grey metal, silver wire is hammered in line by line, then dark soil paste is wiped across and the ground turns black while the silver stays bright.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

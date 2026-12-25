@@ -10,7 +10,7 @@
 
 **Good for.** Engineering, processes, precision, teamwork metaphors.
 
-**Palette.** `#1e2334` `#060408` `#8d98ad` `#a7833b` `#8e171d` `#d02f2f` `#6b6b7c`
+**Palette.** `#1e2334` `#060408` `#8d98ad` `#be292c` `#a7833b` `#6b0a0b` `#6b6b7c`
 
 ## Render it
 
@@ -38,6 +38,6 @@ Adapt the style's own code, show me one still per scene first, then render the f
 ## Where the idea comes from
 
 - cpp-3d-styles (MIT): #312 Javanese batik
-- Library: Forma 0.4.6 (GPL-3.0, installed separately), three.js r162 (MIT)
+- Library: Sculta 0.5.0 (GPL-3.0, installed separately), three.js r162 (MIT)
 
 The code in this folder was written for this atlas. Nothing was copied from the sources above.

@@ -1,5 +1,5 @@
 // Madhubani / Mithila: double outlines filled with fine hatching, no empty space.
-export default { id: 'madhubani', name: 'Madhubani', family: 'Culture', step: 12,
+export default { id: 'madhubani', name: 'Madhubani', family: 'Culture', place: 'Mithila, Bihar', step: 12,
   look: 'Double black outlines with the gap ticked by fine lines, flat plant colours, and flowers or leaves filling every empty patch.',
   motion: 'Outline first, then hatch, then colour, then fill the background with flowers. Living parts swim or sway inside a fixed border.',
   use: 'Folk legends, nature, women’s art, festivals', refs: { cut: [92] }, orig: true,

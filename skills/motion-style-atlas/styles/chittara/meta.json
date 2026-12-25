@@ -1,0 +1,24 @@
+{
+ "id": "chittara",
+ "name": "Chittara",
+ "family": "Culture",
+ "place": "Deewaru community of Shivamogga, Karnataka",
+ "engine": "canvas + GLSL",
+ "look": "Ruled white, black and ochre lines on a red earth wall. Ladders, lattices and interlaced borders build a tall wedding chariot, with tiny comb-like people and birds.",
+ "motion": "Every element is made of repeated straight strokes, so it grows like counting: verticals, then rungs, then crossings. Nothing curves, nothing hurries.",
+ "use": "Karnataka stories, weddings, geometry, weaving, architecture titles",
+ "dur": 5.5,
+ "palette": [
+  "#7a2514",
+  "#621f10",
+  "#b7aa99",
+  "#988776",
+  "#7d582e",
+  "#cec4b2",
+  "#aa7733"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"chittara\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Ruled white, black and ochre lines on a red earth wall. Ladders, lattices and interlaced borders build a tall wedding chariot, with tiny comb-like people and birds.\nMotion: Every element is made of repeated straight strokes, so it grows like counting: verticals, then rungs, then crossings. Nothing curves, nothing hurries.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

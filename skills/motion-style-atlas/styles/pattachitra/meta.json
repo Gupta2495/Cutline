@@ -2,6 +2,7 @@
  "id": "pattachitra",
  "name": "Pattachitra",
  "family": "Culture",
+ "place": "Raghurajpur, Odisha",
  "engine": "canvas + GLSL",
  "look": "Flat stone colours on coated cloth, a deep red ground, confident black outline with a white echo, and rows of flower borders framing the scene.",
  "motion": "Borders bloom flower by flower, then figures sway in small mirrored moves. Nothing leaves the frame; the pattern does the travelling.",

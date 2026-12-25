@@ -1,0 +1,24 @@
+{
+ "id": "aipan",
+ "name": "Aipan (Kumaon)",
+ "family": "Culture",
+ "place": "Kumaon, Uttarakhand",
+ "engine": "canvas + GLSL",
+ "look": "White rice paste on a smooth deep red geru floor: a seat of nested stars and lotus petals, dots, vasudhara drips and a row of tiny Lakshmi footprints.",
+ "motion": "Fingers trail wet paste from the centre outward, dots last. The paste starts watery and turns bright as it dries, and footprints walk in at the end.",
+ "use": "Uttarakhand, Diwali, home blessings, welcome scenes, invitations",
+ "dur": 5.5,
+ "palette": [
+  "#7a1d0f",
+  "#63170c",
+  "#874d41",
+  "#cfc4b7",
+  "#e5ddcf",
+  "#b99d8f",
+  "#9d766a"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"aipan\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: White rice paste on a smooth deep red geru floor: a seat of nested stars and lotus petals, dots, vasudhara drips and a row of tiny Lakshmi footprints.\nMotion: Fingers trail wet paste from the centre outward, dots last. The paste starts watery and turns bright as it dries, and footprints walk in at the end.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

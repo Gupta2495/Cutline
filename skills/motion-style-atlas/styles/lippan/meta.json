@@ -1,0 +1,24 @@
+{
+ "id": "lippan",
+ "name": "Lippan mud and mirror",
+ "family": "Culture",
+ "place": "Kutch, Gujarat",
+ "engine": "canvas + GLSL",
+ "look": "Thin raised ropes of white-washed clay in circles, diamonds and rows of tiny cones, studded with round and diamond mirrors on a smooth white mud wall.",
+ "motion": "Clay ropes roll outward ring by ring, mirrors are pressed in with a wink, then lamplight walks across and each mirror flares at its own moment.",
+ "use": "Kutch, desert homes, festivals of light, interiors, logo and title reveals",
+ "dur": 6,
+ "palette": [
+  "#a79a8c",
+  "#bfb4a4",
+  "#8d8075",
+  "#675f5f",
+  "#423a39",
+  "#d3c9bb",
+  "#2a4a76"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"lippan\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Thin raised ropes of white-washed clay in circles, diamonds and rows of tiny cones, studded with round and diamond mirrors on a smooth white mud wall.\nMotion: Clay ropes roll outward ring by ring, mirrors are pressed in with a wink, then lamplight walks across and each mirror flares at its own moment.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}
