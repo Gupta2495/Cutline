@@ -10,7 +10,7 @@
 
 **Good for.** Longing, youth, journeys, opening titles.
 
-**Palette.** `#fbf8f1` `#adc6ef` `#4c9068` `#437cd9` `#422a3a` `#e9b791` `#de493e`
+**Palette.** `#529571` `#faf8f1` `#abc6ef` `#437cd9` `#402f3c` `#e9b791` `#de493e`
 
 ## Render it
 

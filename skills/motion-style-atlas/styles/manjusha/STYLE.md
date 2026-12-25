@@ -12,7 +12,7 @@
 
 **From.** Bhagalpur, Bihar.
 
-**Palette.** `#ede9dc` `#ddb71c` `#c8dbc8` `#339453` `#29502f` `#c7346e` `#918f27`
+**Palette.** `#ede9dc` `#ddb71b` `#c8dbc8` `#339353` `#29502f` `#c7346e` `#908f27`
 
 ## Render it
 

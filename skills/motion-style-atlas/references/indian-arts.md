@@ -1,4 +1,4 @@
-# Indian art forms, 38 styles
+# Indian art forms, 41 styles
 
 Each one is an original drawing in the manner of a living tradition. In a film, say the art and its place by name. When the budget allows, commission an artist from that place: this library is for motion studies and small channels, not for passing off as their hand work. Keep sacred images respectful, and check local meaning before you turn a ritual drawing into an advert.
 
@@ -6,6 +6,7 @@ Each one is an original drawing in the manner of a living tradition. In a film, 
 | --- | --- | --- |
 | Srikalahasti and Machilipatnam, Andhra Pradesh | [Kalamkari](../styles/kalamkari/STYLE.md) `kalamkari` | Andhra and Telangana stories, textiles, nature, epics, slow craft films |
 | Bengal | [Kantha running stitch](../styles/kantha/STYLE.md) `kantha` | Bengal, mothers and memory, recycling, lullabies, gentle family stories |
+| Surguja, Chhattisgarh and Mithila, Bihar | [Godna tattoo painting](../styles/godna/STYLE.md) `godna` | Tribal and village stories, women's histories, identity, memory, tattoo studios, music videos |
 | Mithila, Bihar | [Madhubani](../styles/madhubani/STYLE.md) `madhubani` | Folk legends, nature, women’s art, festivals |
 | Bhagalpur, Bihar | [Manjusha](../styles/manjusha/STYLE.md) `manjusha` | Bihar and Ang region legends, rivers, courage, serial stories, Shravan |
 | Kutch, Gujarat | [Lippan mud and mirror](../styles/lippan/STYLE.md) `lippan` | Kutch, desert homes, festivals of light, interiors, logo and title reveals |
@@ -34,9 +35,11 @@ Each one is an original drawing in the manner of a living tradition. In a film, 
 | Bhilwara and Shahpura, Rajasthan | [Phad scroll](../styles/phad/STYLE.md) `phad` | Rajasthan heroes, epics, long journeys, night storytelling |
 | Nathdwara, Rajasthan | [Pichwai](../styles/pichwai/STYLE.md) `pichwai` | Krishna stories, temple festivals, wedding films, Sharad Purnima, calm luxury |
 | Saura communities of southern Odisha | [Saura ikon](../styles/saura/STYLE.md) `saura` | Odisha stories, community, offerings, crowds, data told with people |
+| Ladakh, Sikkim and the Himachal valleys | [Thangka scroll](../styles/thangka/STYLE.md) `thangka` | Himalayan travel, monasteries, meditation, prayer, Losar, slow and quiet stories |
 | Tamil Nadu | [Kolam](../styles/kolam/STYLE.md) `kolam` | Tamil Nadu mornings, Pongal, patience, mathematics, rituals |
 | Thanjavur, Tamil Nadu | [Tanjore gold relief](../styles/tanjore/STYLE.md) `tanjore` | Festivals, wedding invitations, jewellery, devotional intros, luxury titles |
 | Cheriyal, Telangana | [Cheriyal scroll](../styles/cheriyal/STYLE.md) `cheriyal` | Telangana village life, folk epics, step by step stories, children |
+| Jaipur, Rajasthan and Varanasi, Uttar Pradesh | [Meenakari enamel](../styles/meenakari/STYLE.md) `meenakari` | Jewellery, weddings, Rajasthan stories, luxury products, festive titles, craft films |
 | Agra, Uttar Pradesh | [Parchin kari stone inlay](../styles/pietra-dura/STYLE.md) `pietra-dura` | Agra and Mughal gardens, weddings, hotels, jewellery, calm premium titles |
 | Mathura and Vrindavan, Uttar Pradesh | [Sanjhi paper cutting](../styles/sanjhi/STYLE.md) `sanjhi` | Krishna and Braj stories, invitations, quiet openings, temple crafts |
 | Kumaon, Uttarakhand | [Aipan (Kumaon)](../styles/aipan/STYLE.md) `aipan` | Uttarakhand, Diwali, home blessings, welcome scenes, invitations |

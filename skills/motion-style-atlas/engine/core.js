@@ -24,18 +24,21 @@ export const mixc = (a, b, k) => { a = hex(a); b = hex(b); return '#' + a.map((v
 // ---- polyline geometry -------------------------------------------------
 // P('M x y L.. C.. Q.. Z') -> array of polylines (absolute commands only)
 export function P(d, n = 14) {
-  const tk = d.match(/[MLCQZHV]|-?\d*\.?\d+/g), out = []; let i = 0, cur = null, x = 0, y = 0, cmd = '';
-  const f = () => parseFloat(tk[i++]);
+  const tk = d.match(/[MLCQSTZHVmlcqstzhv]|-?\d*\.?\d+/g), out = []; let i = 0, cur = null, x = 0, y = 0, cmd = '', rel = false, cx = 0, cy = 0, was = '';
+  if (/[aA]/.test(d) && !d.includes('NaN')) throw new Error('E.P has no arc command. Use E.ell for circles and arcs: ' + d.slice(0, 60));
+  const f = () => parseFloat(tk[i++]), fx = () => f() + (rel ? x : 0), fy = () => f() + (rel ? y : 0);
   while (i < tk.length) {
-    if (/[A-Z]/.test(tk[i])) cmd = tk[i++];
-    if (cmd == 'M') { x = f(); y = f(); cur = [[x, y]]; out.push(cur); cmd = 'L'; }
-    else if (cmd == 'L') { x = f(); y = f(); cur.push([x, y]); }
-    else if (cmd == 'H') { x = f(); cur.push([x, y]); }
-    else if (cmd == 'V') { y = f(); cur.push([x, y]); }
-    else if (cmd == 'Q') { const a = f(), b = f(), c = f(), e = f(); for (let k = 1; k <= n; k++) { const u = k / n, v = 1 - u; cur.push([v * v * x + 2 * v * u * a + u * u * c, v * v * y + 2 * v * u * b + u * u * e]); } x = c; y = e; }
-    else if (cmd == 'C') { const a = f(), b = f(), c = f(), e = f(), g = f(), h = f(); for (let k = 1; k <= n; k++) { const u = k / n, v = 1 - u; cur.push([v * v * v * x + 3 * v * v * u * a + 3 * v * u * u * c + u * u * u * g, v * v * v * y + 3 * v * v * u * b + 3 * v * u * u * e + u * u * u * h]); } x = g; y = h; }
-    else if (cmd == 'Z') { cur.push([cur[0][0], cur[0][1]]); cur.closed = true; cmd = ''; }
+    if (/[A-Za-z]/.test(tk[i])) { rel = tk[i] > 'Z'; cmd = tk[i++].toUpperCase(); }
+    const smooth = cmd == 'S' ? 'CS'.includes(was || '-') : cmd == 'T' ? 'QT'.includes(was || '-') : false, rx = smooth ? 2 * x - cx : x, ry = smooth ? 2 * y - cy : y, done = cmd;
+    if (cmd == 'M') { [x, y] = [fx(), fy()]; cur = [[x, y]]; out.push(cur); cmd = 'L'; }
+    else if (cmd == 'L') { [x, y] = [fx(), fy()]; cur.push([x, y]); }
+    else if (cmd == 'H') { x = fx(); cur.push([x, y]); }
+    else if (cmd == 'V') { y = fy(); cur.push([x, y]); }
+    else if (cmd == 'Q' || cmd == 'T') { const a = cmd == 'T' ? rx : fx(), b = cmd == 'T' ? ry : fy(), c = fx(), e = fy(); for (let k = 1; k <= n; k++) { const u = k / n, v = 1 - u; cur.push([v * v * x + 2 * v * u * a + u * u * c, v * v * y + 2 * v * u * b + u * u * e]); } x = c; y = e; cx = a; cy = b; }
+    else if (cmd == 'C' || cmd == 'S') { const a = cmd == 'S' ? rx : fx(), b = cmd == 'S' ? ry : fy(), c = fx(), e = fy(), g = fx(), h = fy(); for (let k = 1; k <= n; k++) { const u = k / n, v = 1 - u; cur.push([v * v * v * x + 3 * v * v * u * a + 3 * v * u * u * c + u * u * u * g, v * v * v * y + 3 * v * v * u * b + 3 * v * u * u * e + u * u * u * h]); } x = g; y = h; cx = c; cy = e; }
+    else if (cmd == 'Z') { cur.push([cur[0][0], cur[0][1]]); cur.closed = true; [x, y] = cur[0]; cmd = ''; }
     else i++;
+    was = done;
   }
   return out;
 }

@@ -1,0 +1,24 @@
+{
+ "id": "godna",
+ "name": "Godna tattoo painting",
+ "family": "Culture",
+ "place": "Surguja, Chhattisgarh and Mithila, Bihar",
+ "engine": "canvas + GLSL",
+ "look": "Lampblack dots and double lines on paper washed with cow dung, with small touches of madder, leaf green and turmeric. Rings of people, horses, elephants and birds circle a tree.",
+ "motion": "Everything is pricked, never brushed: dots land in quick clusters like a needle, then join into a line. Rings fill one after another from the middle out, and slowly turn.",
+ "use": "Tribal and village stories, women's histories, identity, memory, tattoo studios, music videos",
+ "dur": 6.5,
+ "palette": [
+  "#c1a56c",
+  "#aa8f5d",
+  "#221912",
+  "#483e27",
+  "#796942",
+  "#9f472b",
+  "#ce9420"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"godna\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Lampblack dots and double lines on paper washed with cow dung, with small touches of madder, leaf green and turmeric. Rings of people, horses, elephants and birds circle a tree.\nMotion: Everything is pricked, never brushed: dots land in quick clusters like a needle, then join into a line. Rings fill one after another from the middle out, and slowly turn.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

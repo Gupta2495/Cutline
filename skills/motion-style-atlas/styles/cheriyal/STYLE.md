@@ -12,7 +12,7 @@
 
 **From.** Cheriyal, Telangana.
 
-**Palette.** `#8e2617` `#1b4580` `#b9832c` `#362117` `#bd857a` `#2f6b44` `#d3cbba`
+**Palette.** `#8e2617` `#1b4581` `#b9832c` `#362117` `#bd857a` `#2e6a45` `#d3cbba`
 
 ## Render it
 

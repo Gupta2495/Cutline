@@ -12,7 +12,7 @@
 
 **From.** Rajasthan.
 
-**Palette.** `#361529` `#8a211f` `#d78629` `#215434` `#d8af83` `#66646b` `#fceed0`
+**Palette.** `#371529` `#8c221f` `#d7852a` `#215434` `#d8af83` `#66646b` `#fceed0`
 
 ## Render it
 

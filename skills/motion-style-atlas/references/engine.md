@@ -23,6 +23,8 @@ export default {
 
 The short side of the frame is always 100 units. The origin is the centre, y points down. `E.hw` and `E.hh` are the half width and half height, so the visible area is `-E.hw…E.hw` by `-E.hh…E.hh`. `E.tall` is true for vertical frames. `E.u` is pixels per unit.
 
+`E.P` reads the SVG commands M L H V C S Q T Z, capital (absolute) or small (relative). It has no arc command: use `E.ell` for circles and arcs.
+
 ## Drawing helpers on `E`
 
 | Group | Helpers |

@@ -1,4 +1,4 @@
-# 230 styles
+# 233 styles
 
 ## Print
 
@@ -61,6 +61,7 @@
 | [`chittara`](../styles/chittara/STYLE.md) | Chittara | Karnataka stories, weddings, geometry, weaving, architecture titles | canvas + GLSL |
 | [`dokra`](../styles/dokra/STYLE.md) | Dokra lost-wax brass | Bastar and Bengal craft stories, tribal legends, making-of films, logos in metal, heritage shops | raymarched GLSL |
 | [`folk-night`](../styles/folk-night/STYLE.md) | Folk night (Pandora Box A) | Festivals, temples, night rituals told by Dadi | canvas |
+| [`godna`](../styles/godna/STYLE.md) | Godna tattoo painting | Tribal and village stories, women's histories, identity, memory, tattoo studios, music videos | canvas + GLSL |
 | [`gond`](../styles/gond/STYLE.md) | Gond | Forest stories, wildlife, tribal legends of central India | canvas + GLSL |
 | [`block-print`](../styles/block-print/STYLE.md) | Hand block print (Bagh) | Textile heritage, Malwa and Rajasthan stories, brand patterns | canvas + GLSL |
 | [`illuminated`](../styles/illuminated/STYLE.md) | Illuminated manuscript | Origin myths, chapter openings, book trailers | canvas + GLSL |
@@ -76,6 +77,7 @@
 | [`mandana`](../styles/mandana/STYLE.md) | Mandana wall art | Malwa and Rajasthan stories, Diwali, episode frames | canvas + GLSL |
 | [`manjusha`](../styles/manjusha/STYLE.md) | Manjusha | Bihar and Ang region legends, rivers, courage, serial stories, Shravan | canvas + GLSL |
 | [`mata-ni-pachedi`](../styles/mata-ni-pachedi/STYLE.md) | Mata ni Pachedi | Gujarat, Navratri, goddess stories, processions, protest and pride | canvas + GLSL |
+| [`meenakari`](../styles/meenakari/STYLE.md) | Meenakari enamel | Jewellery, weddings, Rajasthan stories, luxury products, festive titles, craft films | canvas + GLSL |
 | [`pahari-miniature`](../styles/pahari-miniature/STYLE.md) | Pahari miniature | Krishna stories, court history, love poems, Puranic tales | canvas + GLSL |
 | [`pietra-dura`](../styles/pietra-dura/STYLE.md) | Parchin kari stone inlay | Agra and Mughal gardens, weddings, hotels, jewellery, calm premium titles | canvas + GLSL |
 | [`patola`](../styles/patola/STYLE.md) | Patola double ikat | Gujarat weddings, precision craft, heritage luxury, data made textile | canvas + GLSL |
@@ -92,6 +94,7 @@
 | [`shadow-puppet`](../styles/shadow-puppet/STYLE.md) | Shadow puppet theatre | Ramayana and Mahabharata episodes, battles, night stories | canvas + GLSL |
 | [`sohrai`](../styles/sohrai/STYLE.md) | Sohrai and Khovar | Jharkhand, harvest, cattle, forest life, weddings, women artists | canvas + GLSL |
 | [`tanjore`](../styles/tanjore/STYLE.md) | Tanjore gold relief | Festivals, wedding invitations, jewellery, devotional intros, luxury titles | canvas + GLSL |
+| [`thangka`](../styles/thangka/STYLE.md) | Thangka scroll | Himalayan travel, monasteries, meditation, prayer, Losar, slow and quiet stories | canvas + GLSL |
 | [`truck-art`](../styles/truck-art/STYLE.md) | Truck art | Road trips, food, humour, small business, India city stories | canvas + GLSL |
 | [`warli`](../styles/warli/STYLE.md) | Warli | Village life, harvest, community, farming, counting stories | canvas + GLSL |
 | [`parchment-folk`](../styles/parchment-folk/STYLE.md) | Warm parchment (Pandora Box C) | Food, farming, places, history told with a local character | canvas + GLSL |

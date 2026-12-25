@@ -10,7 +10,7 @@
 
 **Good for.** Luxury, night stories, Asia, tea, craft, chapter cards.
 
-**Palette.** `#2c0908` `#9c8a46` `#aa3014` `#79622c` `#5c3112` `#a79f7e` `#c3c0b7`
+**Palette.** `#2c0908` `#9c8a46` `#aa3014` `#79622c` `#5c3212` `#a79f7e` `#c3c0b7`
 
 ## Render it
 
