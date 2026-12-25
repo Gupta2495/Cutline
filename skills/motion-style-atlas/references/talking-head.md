@@ -55,6 +55,19 @@ Take the times from the spoken words. Whisper (`pip install faster-whisper`) lis
 
 In a plan, `freeze-sticker` and `freeze-notes` hold the picture while the voice runs on, so nothing slips out of time.
 
+## Captions
+
+Add `--captions words.json` to one effect or to a plan. The words come up two or three at a time: the one being said is bright, the next ones are dim, and any word with `"hi": true` is yellow.
+
+```json
+[{ "w": "Day", "s": 0.0, "e": 0.22 }, { "w": "one", "s": 0.24, "e": 0.42, "hi": true }]
+```
+
+- Whisper gives you the words and their times, but read them against the recording first. Names, numbers and a stumble at the start are where it goes wrong. Leave out what you are not sure of rather than guess.
+- Captions step aside while `chips`, `glass-bar`, `spotlight` or `serif-build` already show the words. Put `"captions": true` on that part of the plan to keep them.
+- Hindi works. The text switches to a Devanagari font by itself.
+- They sit above the band where phone apps put their buttons. `--capy 40` moves them, in units from the middle of the picture.
+
 ## Options
 
 - `--values "3,5,8"` gives `stack` your own bars. Without it the bars are only an example, so never leave them in a finished film.
