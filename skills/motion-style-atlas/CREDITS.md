@@ -11,6 +11,8 @@ All render code, shaders, drawings and sample clips in this folder were written 
 | [brag](https://github.com/latent-spaces/brag) | latent-spaces | MIT | The idea of building a short launch film from the project itself |
 | [HTML Anime](https://github.com/blixvip/html-anime) | blixvip | MIT | Ideas for the cel anime style |
 | [Teardown](https://github.com/elvarofficial/teardown), [Anatomy](https://github.com/wheresryan22/anatomy), [Hairline](https://github.com/lucasmarkes/hairline) | Their authors | MIT | Ideas for exploded and cutaway views |
+| Instagram reels by @tenfoldmarc, @ankuruncovers, @storyfelted, @twentyai.xyz, @prompting.atlas and @uimukaram | Their authors | All rights theirs | Ideas for the talking-head effects, the gold path, joins between shots and the realism method. No footage, artwork, characters or code used |
+| [Natural Earth](https://www.naturalearthdata.com) | Natural Earth | Public domain | The outline of India in `gold-path`, India point of view edition |
 | Cutline style library | Nikhilesh Gupta | Own work | Style names and ideas |
 
 `sources/index.json` lists the names of the source styles so each one can be traced.
@@ -21,6 +23,6 @@ The font files in `engine/fonts/` are open fonts packaged by Fontsource, under t
 
 ## Libraries
 
-[@napi-rs/canvas](https://github.com/Brooooooklyn/canvas) (MIT), [moderngl](https://github.com/moderngl/moderngl) (MIT) and [FFmpeg](https://ffmpeg.org) are installed separately and are not included here. So are [three.js](https://github.com/mrdoob/three.js) r162 (MIT), [headless-gl](https://github.com/stackgl/headless-gl) (BSD-2-Clause), [anime.js](https://github.com/juliangarnier/anime) 4 by Julian Garnier (MIT) and [particles.js](https://github.com/VincentGarreau/particles.js) by Vincent Garreau (MIT).
+[@napi-rs/canvas](https://github.com/Brooooooklyn/canvas) (MIT), [moderngl](https://github.com/moderngl/moderngl) (MIT) and [FFmpeg](https://ffmpeg.org) are installed separately and are not included here. `tools/matte.py` uses [rembg](https://github.com/danielgatis/rembg) (MIT) and downloads a U2-Net model (Apache-2.0) on first use. So are [three.js](https://github.com/mrdoob/three.js) r162 (MIT), [headless-gl](https://github.com/stackgl/headless-gl) (BSD-2-Clause), [anime.js](https://github.com/juliangarnier/anime) 4 by Julian Garnier (MIT) and [particles.js](https://github.com/VincentGarreau/particles.js) by Vincent Garreau (MIT).
 
 The models in `exploded-machine`, `gear-train` and `print-layers` were written for this atlas and built with [Sculta](https://github.com/wrong-nebula/sculta), called Forma until December 2026 (GPL-3.0-or-later). Sculta itself is not included.

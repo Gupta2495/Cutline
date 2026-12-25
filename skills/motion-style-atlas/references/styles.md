@@ -1,4 +1,4 @@
-# 233 styles
+# 240 styles
 
 ## Print
 
@@ -57,6 +57,7 @@
 | [`bhil`](../styles/bhil/STYLE.md) | Bhil painting | Jhabua and Malwa tribal stories, forests, ancestors, seasons | canvas + GLSL |
 | [`bidri`](../styles/bidri/STYLE.md) | Bidri silver inlay | Deccan stories, premium products, night titles, awards, before and after reveals | canvas + GLSL |
 | [`blue-pottery`](../styles/blue-pottery/STYLE.md) | Blue pottery tile | Craft, homeware, Rajasthan stories, elegant patterns | canvas + GLSL |
+| [`katha-cart`](../styles/katha-cart/STYLE.md) | Bullock cart journey | Katha and folk tale series, journeys, pilgrimages, Dadi stories, chapter openings | canvas + GLSL |
 | [`cheriyal`](../styles/cheriyal/STYLE.md) | Cheriyal scroll | Telangana village life, folk epics, step by step stories, children | canvas + GLSL |
 | [`chittara`](../styles/chittara/STYLE.md) | Chittara | Karnataka stories, weddings, geometry, weaving, architecture titles | canvas + GLSL |
 | [`dokra`](../styles/dokra/STYLE.md) | Dokra lost-wax brass | Bastar and Bengal craft stories, tribal legends, making-of films, logos in metal, heritage shops | raymarched GLSL |
@@ -95,6 +96,7 @@
 | [`sohrai`](../styles/sohrai/STYLE.md) | Sohrai and Khovar | Jharkhand, harvest, cattle, forest life, weddings, women artists | canvas + GLSL |
 | [`tanjore`](../styles/tanjore/STYLE.md) | Tanjore gold relief | Festivals, wedding invitations, jewellery, devotional intros, luxury titles | canvas + GLSL |
 | [`thangka`](../styles/thangka/STYLE.md) | Thangka scroll | Himalayan travel, monasteries, meditation, prayer, Losar, slow and quiet stories | canvas + GLSL |
+| [`tholu-bommalata`](../styles/tholu-bommalata/STYLE.md) | Tholu bommalata leather puppets | Ramayana and Mahabharata tales, night fairs, Andhra and Telangana stories, dance, drama hooks | canvas + GLSL |
 | [`truck-art`](../styles/truck-art/STYLE.md) | Truck art | Road trips, food, humour, small business, India city stories | canvas + GLSL |
 | [`warli`](../styles/warli/STYLE.md) | Warli | Village life, harvest, community, farming, counting stories | canvas + GLSL |
 | [`parchment-folk`](../styles/parchment-folk/STYLE.md) | Warm parchment (Pandora Box C) | Food, farming, places, history told with a local character | canvas + GLSL |
@@ -103,6 +105,8 @@
 
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
+| [`cardboard`](../styles/cardboard/STYLE.md) | Cardboard theatre | School projects, handmade brands, kids, recycling, “behind the scenes” stories, playful openers | three.js |
+| [`arch-trace`](../styles/arch-trace/STYLE.md) | Folk art traced on a photo | Your own temple, haveli and fort photos, festival posts, heritage walks, wedding venues, travel reels | canvas + GLSL |
 | [`brass-repousse`](../styles/brass-repousse/STYLE.md) | Hammered brass | Royal history, awards, festival metalware, titles | canvas + GLSL |
 | [`lacquer`](../styles/lacquer/STYLE.md) | Lacquer and eggshell | Luxury, night stories, Asia, tea, craft, chapter cards | canvas + GLSL |
 | [`plasticine`](../styles/plasticine/STYLE.md) | Plasticine relief | Kids’ rhymes, playful explainers, food | canvas + GLSL |
@@ -171,6 +175,7 @@
 | [`arc-globe`](../styles/arc-globe/STYLE.md) | Data globe with arcs | Logistics, networks, travel, launches, global numbers | three.js |
 | [`data-story`](../styles/data-story/STYLE.md) | Data storytelling | Reports, climate, money, journalism | canvas |
 | [`exploded-view`](../styles/exploded-view/STYLE.md) | Exploded view | Products, repairs, anatomy, recipes | canvas |
+| [`gold-path`](../styles/gold-path/STYLE.md) | Gold path over India | Temple circuits, yatra stories, journeys, history on a map, travel reels | three.js |
 | [`manual-art`](../styles/manual-art/STYLE.md) | Instruction manual | How-to, DIY, safety, jokes about furniture | canvas |
 | [`isometric`](../styles/isometric/STYLE.md) | Isometric infographic | Supply chains, cities, how a service works | canvas |
 | [`node-graph`](../styles/node-graph/STYLE.md) | Node graph | Ideas, decisions, social ties, AI and knowledge | canvas |
@@ -198,6 +203,7 @@
 | [`glass-ui`](../styles/glass-ui/STYLE.md) | Frosted glass interface | Assistants, weather, health, OS-style product films | canvas + GLSL |
 | [`hologram-hud`](../styles/hologram-hud/STYLE.md) | Hologram HUD | Future tech, briefings, games, product internals | canvas + GLSL |
 | [`led-wall`](../styles/led-wall/STYLE.md) | LED dot board | Stations, scores, tickers, event signage | canvas + GLSL |
+| [`pixel-diorama`](../styles/pixel-diorama/STYLE.md) | Pixel diorama | Games, folk quests, bedtime stories, festival nights, nostalgic explainers | three.js |
 | [`split-flap`](../styles/split-flap/STYLE.md) | Split-flap board | Travel, countdowns, lists, reveals | canvas + GLSL |
 | [`spreadsheet`](../styles/spreadsheet/STYLE.md) | Spreadsheet film | Work humour, finance, data confessions | canvas |
 | [`ui-reel`](../styles/ui-reel/STYLE.md) | UI component reel | Design systems, product teasers, app stores, portfolios | canvas |
@@ -299,6 +305,7 @@
 
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
+| [`light-table`](../styles/light-table/STYLE.md) | Archive light table | History, family archives, case studies, documentaries, “then and now”, photographer portfolios | canvas + GLSL |
 | [`news-package`](../styles/news-package/STYLE.md) | Broadcast news graphics | News, sport, live streams, updates | canvas |
 | [`cinematic-title`](../styles/cinematic-title/STYLE.md) | Cinematic title | Film titles, trailers, chapter cards, brand films | canvas + GLSL |
 | [`film-countdown`](../styles/film-countdown/STYLE.md) | Film leader countdown | Openers, launches, countdowns, sync marks | canvas + GLSL |

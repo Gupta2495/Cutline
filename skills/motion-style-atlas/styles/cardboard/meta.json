@@ -1,0 +1,23 @@
+{
+ "id": "cardboard",
+ "name": "Cardboard theatre",
+ "family": "Craft",
+ "engine": "three.js",
+ "look": "A little town cut from brown boxes: marker outlines, a few dabs of poster paint, wavy corrugation on every cut edge, tape, and fold-out props holding it up.",
+ "motion": "Pieces fold up from the table in turn and overshoot by a few degrees. The camera walks round to the back, so the tape and struts become the punchline.",
+ "use": "School projects, handmade brands, kids, recycling, “behind the scenes” stories, playful openers",
+ "dur": 7,
+ "palette": [
+  "#d8b890",
+  "#d9a056",
+  "#d6522e",
+  "#8b4b2f",
+  "#60873b",
+  "#2f251b",
+  "#365d66"
+ ],
+ "sources": [
+  "Library: three.js r162 (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"cardboard\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A little town cut from brown boxes: marker outlines, a few dabs of poster paint, wavy corrugation on every cut edge, tape, and fold-out props holding it up.\nMotion: Pieces fold up from the table in turn and overshoot by a few degrees. The camera walks round to the back, so the tape and struts become the punchline.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

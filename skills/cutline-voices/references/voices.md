@@ -68,6 +68,8 @@ First words: Laghu missed 1 of 13 with the female voice (बारिश) and 2 
 
 Lines all or most voices missed (पैंतीस as "35", सात as "साथ", प्याज as "प्यास") are the recogniser's habit and are not counted.
 
+**Supertonic is no longer maintained.** Its GitHub project was archived by its owner on 9 September 2026, so expect no more fixes. The voice still installs and runs. The model's OpenRAIL-M licence allows paid work but lists uses it forbids, such as passing a voice off as a real person; read it once.
+
 ## Credits to carry
 
 - Laghu: "Voice: Laghu TTS by Abhay2310, CC BY 4.0, trained on Rasa and IndicVoices-R, built on Pocket TTS by Kyutai."

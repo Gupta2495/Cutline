@@ -1,10 +1,11 @@
-# Indian art forms, 41 styles
+# Indian art forms, 43 styles
 
 Each one is an original drawing in the manner of a living tradition. In a film, say the art and its place by name. When the budget allows, commission an artist from that place: this library is for motion studies and small channels, not for passing off as their hand work. Keep sacred images respectful, and check local meaning before you turn a ritual drawing into an advert.
 
 | From | Style | Good for |
 | --- | --- | --- |
 | Srikalahasti and Machilipatnam, Andhra Pradesh | [Kalamkari](../styles/kalamkari/STYLE.md) `kalamkari` | Andhra and Telangana stories, textiles, nature, epics, slow craft films |
+| Nimmalakunta, Andhra Pradesh | [Tholu bommalata leather puppets](../styles/tholu-bommalata/STYLE.md) `tholu-bommalata` | Ramayana and Mahabharata tales, night fairs, Andhra and Telangana stories, dance, drama hooks |
 | Bengal | [Kantha running stitch](../styles/kantha/STYLE.md) `kantha` | Bengal, mothers and memory, recycling, lullabies, gentle family stories |
 | Surguja, Chhattisgarh and Mithila, Bihar | [Godna tattoo painting](../styles/godna/STYLE.md) `godna` | Tribal and village stories, women's histories, identity, memory, tattoo studios, music videos |
 | Mithila, Bihar | [Madhubani](../styles/madhubani/STYLE.md) `madhubani` | Folk legends, nature, women’s art, festivals |
@@ -34,6 +35,7 @@ Each one is an original drawing in the manner of a living tradition. In a film, 
 | Bassi, Rajasthan | [Kavad story box](../styles/kavad/STYLE.md) `kavad` | Rajasthan storytellers, chapters, family histories, reveals, countdowns |
 | Bhilwara and Shahpura, Rajasthan | [Phad scroll](../styles/phad/STYLE.md) `phad` | Rajasthan heroes, epics, long journeys, night storytelling |
 | Nathdwara, Rajasthan | [Pichwai](../styles/pichwai/STYLE.md) `pichwai` | Krishna stories, temple festivals, wedding films, Sharad Purnima, calm luxury |
+| Rajasthan and Malwa | [Bullock cart journey](../styles/katha-cart/STYLE.md) `katha-cart` | Katha and folk tale series, journeys, pilgrimages, Dadi stories, chapter openings |
 | Saura communities of southern Odisha | [Saura ikon](../styles/saura/STYLE.md) `saura` | Odisha stories, community, offerings, crowds, data told with people |
 | Ladakh, Sikkim and the Himachal valleys | [Thangka scroll](../styles/thangka/STYLE.md) `thangka` | Himalayan travel, monasteries, meditation, prayer, Losar, slow and quiet stories |
 | Tamil Nadu | [Kolam](../styles/kolam/STYLE.md) `kolam` | Tamil Nadu mornings, Pongal, patience, mathematics, rituals |

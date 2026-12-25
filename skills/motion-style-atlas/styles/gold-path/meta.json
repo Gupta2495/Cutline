@@ -1,0 +1,23 @@
+{
+ "id": "gold-path",
+ "name": "Gold path over India",
+ "family": "Data",
+ "engine": "three.js",
+ "look": "India at dusk as raised land on a dark globe. A ribbon of gold light jumps from temple to temple, each with a small lit spire, a name tag and a running distance.",
+ "motion": "The camera rides just behind the light, drops at each stop for a breath, streaks away in gold to the next, then climbs until the whole country and the finished path are in frame.",
+ "use": "Temple circuits, yatra stories, journeys, history on a map, travel reels",
+ "dur": 8,
+ "palette": [
+  "#0b0817",
+  "#221f47",
+  "#4b3455",
+  "#7f6245",
+  "#f2d49a",
+  "#c68e67",
+  "#99827c"
+ ],
+ "sources": [
+  "Library: three.js r162 (MIT), Natural Earth 1:10m, India point of view edition (public domain)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"gold-path\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: India at dusk as raised land on a dark globe. A ribbon of gold light jumps from temple to temple, each with a small lit spire, a name tag and a running distance.\nMotion: The camera rides just behind the light, drops at each stop for a breath, streaks away in gold to the next, then climbs until the whole country and the finished path are in frame.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

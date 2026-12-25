@@ -1,6 +1,6 @@
 ---
 name: motion-style-atlas
-description: Make a short video in a named visual style by drawing it in code. Holds a library of distinct motion styles (print, paint, Indian folk art, craft, textile, paper, graphic, data, screen, retro, cartoon, light, 3D, science, editorial), each with working render code, a reference sheet, a sample clip and a prompt. Use when someone asks for a video, reel, animation or motion graphic "in the style of" a material, art form, era or medium, wants to compare looks before choosing one, or names a style from the atlas. Not for editing existing footage.
+description: Make a short video in a named visual style by drawing it in code. Holds a library of distinct motion styles (print, paint, Indian folk art, craft, textile, paper, graphic, data, screen, retro, cartoon, light, 3D, science, editorial), each with working render code, a reference sheet, a sample clip and a prompt. Use when someone asks for a video, reel, animation or motion graphic "in the style of" a material, art form, era or medium, wants to compare looks before choosing one, or names a style from the atlas. Also puts 15 talking-head effects on a clip of someone speaking, and films one subject in many styles. Not a video editor.
 license: MIT
 ---
 
@@ -17,8 +17,12 @@ references/styles.md     one line per style, by family
 references/indian-arts.md  Indian art forms by state, and how to use them with respect
 references/coverage.md   which style covers which idea from the source collections
 references/engine.md     drawing helpers, shader helpers, how to add a style
-references/film.md       beats, rhythm, joining shots, launch films, sound
+references/film.md       beats, rhythm, joining shots, launch films, captions, sound
+references/talking-head.md  15 effects for footage of someone talking
+references/realism.md    how to make a three.js scene look real, one step at a time
 tools/check.mjs          measures a finished film: shots, stillness, loudness
+tools/talk.mjs           puts talking-head effects on a clip; tools/matte.py cuts the person out
+tools/many.mjs           one subject in many styles, in one film
 ```
 
 ## Workflow

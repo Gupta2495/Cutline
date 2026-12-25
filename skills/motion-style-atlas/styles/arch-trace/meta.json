@@ -1,0 +1,23 @@
+{
+ "id": "arch-trace",
+ "name": "Folk art traced on a photo",
+ "family": "Craft",
+ "engine": "canvas + GLSL",
+ "look": "A real carved doorway in evening light, with hot pink scallops, white buds and small folk tiles drawn flat on top of it, following every edge of the arch.",
+ "motion": "The line starts at the crown and runs down both sides together. Buds pop behind it, door panels fill with tiles that blink on the beat, and lotuses walk along the sill last.",
+ "use": "Your own temple, haveli and fort photos, festival posts, heritage walks, wedding venues, travel reels",
+ "dur": 6.5,
+ "palette": [
+  "#b9714a",
+  "#d79153",
+  "#52402e",
+  "#ebe2d4",
+  "#ccb4ae",
+  "#2a4db3",
+  "#19b8a6"
+ ],
+ "sources": [
+  "Drawn for this atlas, from the living tradition itself."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"arch-trace\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A real carved doorway in evening light, with hot pink scallops, white buds and small folk tiles drawn flat on top of it, following every edge of the arch.\nMotion: The line starts at the crown and runs down both sides together. Buds pop behind it, door panels fill with tiles that blink on the beat, and lotuses walk along the sill last.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

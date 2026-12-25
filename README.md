@@ -6,7 +6,7 @@ Video skills for coding agents. The agent writes the film as code, so every fram
 
 ## Motion Style Atlas
 
-233 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
+240 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
 
 | | | |
 | --- | --- | --- |
@@ -34,6 +34,12 @@ You need Node 20 or later, ffmpeg and Python 3. On a Linux server without a grap
 Copy `skills/motion-style-atlas` into your agent's skills folder. For Claude Code that is `~/.claude/skills/motion-style-atlas`. Then ask for a video:
 
 > Use the Motion Style Atlas skill, style "gond". Make a 20-second 9:16 video about how our village lake came back.
+
+## Effects for someone talking
+
+`tools/talk.mjs` puts fifteen effects on footage of a person speaking: type behind the head, a freeze-frame sticker, a blackout with one lit word, note tags, a paper cut-out and more. `tools/matte.py` cuts the person out on your own computer. The list, options and what was tested are in [talking-head.md](skills/motion-style-atlas/references/talking-head.md).
+
+`tools/many.mjs` films one subject in many styles, ending on a wall where all of them move together.
 
 ## Voices and sound
 
@@ -68,7 +74,7 @@ Claude Code: `claude mcp add --transport http cutline https://cutline-skills-mcp
 
 ## Status
 
-Complete: 233 styles with code, clip and sheet, the gallery, the voices and Sculta skills, and the read-only MCP server.
+Complete: 240 styles with code, clip and sheet, the gallery, the voices and Sculta skills, and the read-only MCP server.
 
 Not every idea in the studied collections became a style. The [coverage map](skills/motion-style-atlas/references/coverage.md) shows what is covered, what is close, and what is not. Online voices are written from their documents and have not been run.
 

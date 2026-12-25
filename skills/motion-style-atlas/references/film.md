@@ -38,6 +38,36 @@ Every boundary should carry one thing across: a shape, a colour, a position, a d
 3. Script it in 15 to 25 seconds: the need, the product doing it once at reading speed, three more results quickly, a stop, the name and where to get it.
 4. `launch-film`, `ui-reel`, `app-walkthrough` and `node-graph` are good starting points.
 
+## Joins and openings worth trying
+
+Each of these carries something across the cut. Use one per film, not all of them.
+
+- **Tile flip.** A thin 8 by 6 grid lies over the picture and the tiles turn over to the next shot in a stair or a spiral.
+- **Growing slot title.** Black, a thin title, and behind it a narrow window that is taller after every hard cut, until the picture fills the frame.
+- **Glowing slant.** A bright slanted line wipes old to new. Best for before and after. `node tools/talk.mjs before-after` does it to footage.
+- **Frame breakout.** Someone steps out of a framed picture on a wall, and their shadow falls on the wall.
+- **Step into the object.** A lantern, a slide or a window stands on a dark stage. The camera goes in, and what it shows fills the screen. `katha-cart` does this with a window.
+- **One object, many pictures.** The same object opens a face, then an eye, then becomes a phone. One new picture per sentence.
+- **Hero carried through.** One object stays still in the centre while everything about it changes: clay, wireframe, painted, finished.
+- **Path as wipe.** A line of light is the route on the map and also the cut to the next place, as in `gold-path`.
+
+## One scene, many styles
+
+The same subject at the same moment in a dozen looks, names ticked off at the side, ending on a wall where all of them move together.
+
+```sh
+node tools/many.mjs --subject elephant --out many.mp4
+node tools/many.mjs --subject peacock --styles gond,mosaic,felt,engraving,blueprint,knit --w 720 --h 1280 --out tall.mp4
+```
+
+It works with every style that takes `--subject`. Put looks that differ in material next to each other: ink, glass, thread, stone. `--text.blueprint.title "Elephant, side elevation"` changes the words inside one style.
+
+## Captions
+
+- One or two words at a time. Words still to come are grey, the one being said is white.
+- One word in a line may have a colour or a tilted pill. Not two.
+- Handwriting is for asides, never for the main line.
+
 ## Sound
 
 - Pick one room for everything: the same reverb, the same distance. Mixed rooms are what makes home-made sound tracks feel cheap.

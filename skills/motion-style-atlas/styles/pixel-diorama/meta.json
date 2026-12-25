@@ -1,0 +1,23 @@
+{
+ "id": "pixel-diorama",
+ "name": "Pixel diorama",
+ "family": "Screen",
+ "engine": "three.js",
+ "look": "A tiny ghat town of pixel-textured blocks under real light: flat sprites with long shadows, warm lamps, dark water with moving glints, and a lens that keeps only a narrow band sharp.",
+ "motion": "Sprites move on 8 frames a second while the camera glides smoothly, which is the whole trick. Lamps flicker, the boy walks to the water, a lamp floats away, then the text box types.",
+ "use": "Games, folk quests, bedtime stories, festival nights, nostalgic explainers",
+ "dur": 7,
+ "palette": [
+  "#1e2032",
+  "#611d20",
+  "#8e6158",
+  "#a43b2b",
+  "#d07b4e",
+  "#e0ae81",
+  "#f4e9d2"
+ ],
+ "sources": [
+  "Library: three.js r162 (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"pixel-diorama\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A tiny ghat town of pixel-textured blocks under real light: flat sprites with long shadows, warm lamps, dark water with moving glints, and a lens that keeps only a narrow band sharp.\nMotion: Sprites move on 8 frames a second while the camera glides smoothly, which is the whole trick. Lamps flicker, the boy walks to the water, a lamp floats away, then the text box types.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}
