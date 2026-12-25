@@ -27,13 +27,43 @@ node tools/talk.mjs type-wall --in talk.mp4 --matte matte.mp4 --words "SAY IT ON
 | `paper-cut` | The speaker becomes a torn paper cut-out, moving on twos | matte |
 | `before-after` | A glowing slanted line wipes the raw picture into the graded one | clip |
 
+## Several effects over one clip
+
+Write a plan and run the clip once. Outside the parts you name, the clip plays untouched, the sound is kept, and each effect fades back to the plain picture.
+
+```json
+[
+  { "fx": "type-wall", "at": 0,    "len": 3.5, "words": "DAILY NEWS|DAY ONE" },
+  { "fx": "blackout",  "at": 15.9, "len": 2.5, "words": "TWICE" }
+]
+```
+
+```sh
+node tools/talk.mjs plan.json --in talk.mp4 --matte matte.mp4 --out done.mp4
+```
+
+Take the times from the spoken words. Whisper (`pip install faster-whisper`) lists the time of every word in a recording, on your own computer. Most effects need a short run-up before their word lands, so start them early:
+
+| Effect | The word appears after |
+| --- | --- |
+| `blackout` | 0.8 s |
+| `spotlight` | 0.5 s, the second word after 1.1 s |
+| `chips` | 0.3 s, then one every 0.42 s |
+| `glass-bar` | 0.8 s, then 22 letters a second |
+| `sticky-label` | 0.2 s |
+| `freeze-sticker` | freezes at 1.2 s, the label lands at 1.5 s, gone by 3.2 s |
+
+In a plan, `freeze-sticker` and `freeze-notes` hold the picture while the voice runs on, so nothing slips out of time.
+
 ## Options
+
+- `--values "3,5,8"` gives `stack` your own bars. Without it the bars are only an example, so never leave them in a finished film.
 
 - `--words "one|two"` splits on `|`. In `freeze-notes` each part is `label, x, y`, with x from -50 to 50 and y from -28 to 28.
 - `--at` and `--len` in seconds pick the part of the clip. `--accent "#ff5a36"` sets the colour. `--still 2.4` makes one picture, so you can check before a long render.
 - `--key "#00b140"` replaces the matte when the speaker stands in front of a green screen.
 - `--w` and `--h` change the size. Vertical works: labels move below the chin.
-- `freeze-sticker` and `freeze-notes` add time, so they come out without sound. Cut them in your editor and let the voice run on.
+- On their own, `freeze-sticker` and `freeze-notes` add time and come out without sound. In a plan they keep the sound.
 
 ## Using them well
 
@@ -41,7 +71,7 @@ node tools/talk.mjs type-wall --in talk.mp4 --matte matte.mp4 --words "SAY IT ON
 - The word on screen should be the word being said, within two or three frames.
 - Behind the head is stronger than on top of it. Keep the eyes and mouth clear.
 - Go back to the plain picture between effects. The plain picture is what makes the next one land.
-- Mattes flicker at hair and fast hands. Look at the edges at full size before you publish. `--smooth 0.7` in `matte.py` helps, and a plain wall helps more.
+- Look at the edges at full size before you publish, hair and fast hands above all. `--smooth 0.7` in `matte.py` calms flicker.
 
 ## How speakers are framed
 
@@ -49,7 +79,12 @@ Four layouts that keep turning up: the head breaking the top edge of a rounded c
 
 ## Tested on
 
-Every effect was rendered wide and vertical on the drawn presenter that comes with the skill. `matte.py`, `type-wall`, `blackout` and `freeze-sticker` were also run on a photograph of a real person turned into a short clip, and the edges held. None of them has been run on long footage of someone talking. The head position is read from the matte, not from a face tracker, so a raised arm above the head will fool it.
+- Every effect, wide and vertical, on the drawn presenter that comes with the skill.
+- All fifteen on a real vertical phone clip of one person, hand-held, with a busy background. Seven of them ran together in one plan with the sound in place. The cut-out held at the hair, and its shape changed by about 0.3% from one picture to the next.
+
+That test changed five things: loose bits of the room are now dropped from the cut-out, words painted on a dark wall turn light, labels move above the head when there is no room beside it, long words stay inside the frame, and the prompt bar keeps one text size while it types.
+
+Expect about half a second a picture for the cut-out without a graphics card, so half a minute of film takes about seven minutes. A thin rim of the old wall's light can stay on the hair; `--tight 0.35` trims more. Not tried: several people, someone walking, very long clips. The head position is read from the cut-out, not from a face tracker, so an arm raised above the head will fool it.
 
 The person-cutting model is U2-Net human segmentation (Apache 2.0) through rembg (MIT). It is downloaded on first use and is not part of this repository.
 
