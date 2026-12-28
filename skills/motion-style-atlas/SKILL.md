@@ -1,6 +1,6 @@
 ---
 name: motion-style-atlas
-description: Make a short video in a named visual style by drawing it in code. Holds a library of distinct motion styles (print, paint, Indian folk art, craft, textile, paper, graphic, data, screen, retro, cartoon, light, 3D, science, editorial), each with working render code, a reference sheet, a sample clip and a prompt. Use when someone asks for a video, reel, animation or motion graphic "in the style of" a material, art form, era or medium, wants to compare looks before choosing one, or names a style from the atlas. Also puts 15 talking-head effects on a clip of someone speaking, films one subject in many styles, links several styles into one film, and makes a "how I made this" short. Not a video editor.
+description: Make a short video in a named visual style by drawing it in code. Holds a library of distinct motion styles (print, paint, Indian folk art, craft, textile, paper, graphic, data, screen, retro, cartoon, light, 3D, science, editorial), each with working render code, a reference sheet, a sample clip and a prompt. Use when someone asks for a video, reel, animation or motion graphic "in the style of" a material, art form, era or medium, wants to compare looks before choosing one, or names a style from the atlas. Also puts 15 talking-head effects on a clip of someone speaking, films one subject in many styles, joins styles, clips, photos and screenshots into one film cut to the beat of a song, adds camera moves, animated titles (Hindi and English), effects and sounds, films a product page from one screenshot, ends on a logo, and makes a "how I made this" short.
 license: MIT
 ---
 
@@ -18,12 +18,15 @@ references/indian-arts.md  Indian art forms by state, and how to use them with r
 references/coverage.md   which style covers which idea from the source collections
 references/engine.md     drawing helpers, shader helpers, how to add a style
 references/film.md       beats, rhythm, joining shots, launch films, captions, sound
+references/edit.md       camera moves, cutting to music, titles, effects, sound effects, films from a screenshot, logo endings
 references/talking-head.md  15 effects for footage of someone talking
 references/realism.md    how to make a three.js scene look real, one step at a time
-tools/check.mjs          measures a finished film: shots, joins, stillness, loudness
+tools/check.mjs          measures a finished film: shots, joins, stillness, beat, flashing, loudness
 tools/talk.mjs           puts talking-head effects on a clip; tools/matte.py cuts the person out
 tools/many.mjs           one subject in many styles, in one film
-tools/link.mjs           several styles in one film, with something carried across every join (examples/linked.json)
+tools/link.mjs           many scenes in one film: styles, clips, photos, screenshots, split screens; joins, music, voice, sounds
+tools/camera.mjs  titles.mjs  fx.mjs  page.mjs  logo.mjs    one scene with camera moves, titles, effects; a film from a screenshot; a logo ending
+tools/beat.mjs  tune.mjs  sfx.mjs                          finds the beat in a song; writes a free backing track; makes sound effects
 tools/making.mjs         "how I made this" for any style: sentence, lines, flat or clay, finished, moving
 ```
 
@@ -47,6 +50,15 @@ python3 -m pip install moderngl            # only for styles with a shader pass
 node engine/render.mjs stained-glass --out film.mp4
 node engine/render.mjs split-flap --w 1080 --h 1920 --text.rows "PUNE  07:10  ON TIME"
 node engine/render.mjs linocut --subject peacock --pal.main "#0b5d4e"
+```
+
+Works on any style, clip or photo (details in `references/edit.md`):
+
+```sh
+node tools/camera.mjs gond --moves "push@0+3:0,-6,1.4" --out a.mp4
+node tools/titles.mjs clip.mp4 --title "मेला आया" --kind stamp --out b.mp4
+node tools/link.mjs examples/beat.json --beat song.mp3 --out film.mp4
+node tools/page.mjs screenshot.png --sfx yes --out product.mp4
 ```
 
 Subjects: temple, elephant, peacock, diya, lotus, fish, boat, tree, hut, woman, kite, chai, rocket, auto, bird, cow, horse, rider, deer, tiger, dancer. Scenes: ghat, village, jungle, sky.

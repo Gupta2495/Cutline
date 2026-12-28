@@ -68,3 +68,7 @@ Build one `createTimeline({ autoplay: false })` inside `E.once`, animate plain o
 ## particles.js styles
 
 `openParticles(E, params, seed)` from `engine/particles.mjs` runs the library with a seeded random and 60 steps per second. `seek(t, mouse)` returns its canvas; `mouse(t)` moves a virtual pointer. See `particle-net`.
+
+## Setting maths
+
+`engine/maths.js` sets a line of algebra without LaTeX: `eq(E, c, 'a^2 + \\frac{1}{2} b', size)`, then `drawEq` to draw or write it and `morphEq` to move matching symbols into the next line. `\\c1{…}` to `\\c4{…}` colour a part. `styles/maths-lesson/style.mjs` shows all of it in use.

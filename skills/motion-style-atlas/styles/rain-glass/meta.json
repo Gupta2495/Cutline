@@ -1,0 +1,23 @@
+{
+ "id": "rain-glass",
+ "name": "Rain on the window",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "A dark street of soft round lights seen through wet glass. Each drop holds a tiny sharp, upside-down copy of the lights; mist covers the rest.",
+ "motion": "Small drops sit and tremble. Big ones let go, run down in stops and starts, and leave a clear trail that mists over again. A word can be wiped into the mist with a finger.",
+ "use": "Rainy evenings, longing, music, late-night talk, quotes, monsoon stories",
+ "dur": 6,
+ "palette": [
+  "#242842",
+  "#3f3e5a",
+  "#5f596b",
+  "#84787e",
+  "#b08d8c",
+  "#cfbbc1",
+  "#f7f3f0"
+ ],
+ "sources": [
+  "Seeing a street through a wet pane is an old film image. The drops are worked out here from scratch, one cell at a time."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"rain-glass\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A dark street of soft round lights seen through wet glass. Each drop holds a tiny sharp, upside-down copy of the lights; mist covers the rest.\nMotion: Small drops sit and tremble. Big ones let go, run down in stops and starts, and leave a clear trail that mists over again. A word can be wiped into the mist with a finger.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

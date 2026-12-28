@@ -1,0 +1,23 @@
+{
+ "id": "year-road",
+ "name": "Road of years",
+ "family": "Graphic",
+ "engine": "canvas",
+ "look": "Flat painted countryside at the end of the day, a grey road with a dashed line, and white kilometre stones with yellow tops, the kind seen on Indian highways, each carrying a year.",
+ "motion": "One forward ride that never cuts. The car slows as each stone comes near, holds long enough to read it, then picks up speed. Hills turn slowly behind, trees pass quickly.",
+ "use": "Histories, a company or family story, “how we got here”, anniversaries, exam revision",
+ "dur": 11,
+ "palette": [
+  "#5a5858",
+  "#efc080",
+  "#9a8e44",
+  "#f8f0dd",
+  "#c0a554",
+  "#2d2432",
+  "#a49c98"
+ ],
+ "sources": [
+  "Riding along a line of dates was noted in Video Shotcraft (Apache 2.0). The road, the stones, the drawing and the code are Cutline’s own."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"year-road\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Flat painted countryside at the end of the day, a grey road with a dashed line, and white kilometre stones with yellow tops, the kind seen on Indian highways, each carrying a year.\nMotion: One forward ride that never cuts. The car slows as each stone comes near, holds long enough to read it, then picks up speed. Hills turn slowly behind, trees pass quickly.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

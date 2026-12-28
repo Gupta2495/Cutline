@@ -1,0 +1,23 @@
+{
+ "id": "iron-fluid",
+ "name": "Magnetic liquid",
+ "family": "3D",
+ "engine": "raymarched GLSL",
+ "look": "Jet-black oil on a pale table. It rises into a crown of perfect cones that mirror two strips of light, one warm and one cool.",
+ "motion": "It swells on the beat, the cones grow from the middle outwards, lean, then melt back into a smooth drop. Nothing is ever still, nothing ever jerks.",
+ "use": "Tech, sound, power, perfume and car films, tension before a reveal, music videos",
+ "dur": 6,
+ "palette": [
+  "#beb2a5",
+  "#0a090a",
+  "#a79787",
+  "#907150",
+  "#4e3f34",
+  "#3b6182",
+  "#d8d8d7"
+ ],
+ "sources": [
+  "Ferrofluid is a real material. This is a drawn version of how it behaves, not a simulation."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"iron-fluid\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Jet-black oil on a pale table. It rises into a crown of perfect cones that mirror two strips of light, one warm and one cool.\nMotion: It swells on the beat, the cones grow from the middle outwards, lean, then melt back into a smooth drop. Nothing is ever still, nothing ever jerks.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

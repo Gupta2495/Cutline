@@ -1,0 +1,24 @@
+{
+ "id": "maths-lesson",
+ "name": "Moving maths lesson",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "Deep ink-green board with a faint number plane, cream lines and four quiet colours. Each colour means one quantity, in the drawing and in the algebra alike.",
+ "motion": "Nothing appears without a reason. Shapes slide or grow to make the point, and each symbol travels from its old place to its new one instead of being replaced.",
+ "use": "School lessons, exam help, proofs, physics, finance formulas, “why does this work” reels",
+ "dur": 15,
+ "palette": [
+  "#132e32",
+  "#63b8ab",
+  "#dca243",
+  "#40524f",
+  "#db745f",
+  "#babdaf",
+  "#eee8d6"
+ ],
+ "sources": [
+  "Library: Drawn on canvas, no maths package needed",
+  "Idea of showing maths by moving it, made popular by Manim (3b1b/manim and ManimCommunity, MIT). Own code, own layout and own colours."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"maths-lesson\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Deep ink-green board with a faint number plane, cream lines and four quiet colours. Each colour means one quantity, in the drawing and in the algebra alike.\nMotion: Nothing appears without a reason. Shapes slide or grow to make the point, and each symbol travels from its old place to its new one instead of being replaced.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

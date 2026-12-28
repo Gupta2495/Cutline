@@ -1,0 +1,23 @@
+{
+ "id": "haveli-projection",
+ "name": "Haveli light show",
+ "family": "Light",
+ "engine": "canvas + GLSL",
+ "look": "A carved stone front in the dark, lit only by moving light that knows where every arch, balcony and lattice is. Saffron, magenta, teal and white on sandstone, with real carving still showing through.",
+ "motion": "The light first finds the edges, then fills the arches one by one, then the whole wall seems to turn into tiles, flowers and falling water. Changes land together, like beats.",
+ "use": "Festivals, city events, heritage, brand nights, music, announcements",
+ "dur": 9,
+ "palette": [
+  "#deaf65",
+  "#583e49",
+  "#715ba3",
+  "#c45164",
+  "#d4d0b7",
+  "#1b121b",
+  "#48a286"
+ ],
+ "sources": [
+  "Projection mapping on buildings is a common light-show form; the wall here is an invented one."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"haveli-projection\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A carved stone front in the dark, lit only by moving light that knows where every arch, balcony and lattice is. Saffron, magenta, teal and white on sandstone, with real carving still showing through.\nMotion: The light first finds the edges, then fills the arches one by one, then the whole wall seems to turn into tiles, flowers and falling water. Changes land together, like beats.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

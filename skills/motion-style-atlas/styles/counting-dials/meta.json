@@ -1,0 +1,23 @@
+{
+ "id": "counting-dials",
+ "name": "Counting dials",
+ "family": "Data",
+ "engine": "canvas",
+ "look": "Green enamel panel with brass rims, cream number wheels that curve away at the edges, a red needle and a lit ring. Screws, scratches and one soft reflection.",
+ "motion": "Wheels spin fast and stop one after another from the left, each with a small click back. The needle overshoots and settles. The ring fills last.",
+ "use": "Milestones, finance, results, sports numbers, year in review, “this many people” hooks",
+ "dur": 5,
+ "palette": [
+  "#1e3d35",
+  "#435c4e",
+  "#e9dfc7",
+  "#665025",
+  "#a69e8c",
+  "#efca7b",
+  "#b28841"
+ ],
+ "sources": [
+  "Rolling digits and gauges are a common way to show a number; the idea was noted while going through Video Shotcraft (Apache 2.0). Own drawing and code."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"counting-dials\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Green enamel panel with brass rims, cream number wheels that curve away at the edges, a red needle and a lit ring. Screws, scratches and one soft reflection.\nMotion: Wheels spin fast and stop one after another from the left, each with a small click back. The needle overshoots and settles. The ring fills last.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

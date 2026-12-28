@@ -1,0 +1,23 @@
+{
+ "id": "app-moments",
+ "name": "App moments",
+ "family": "Screen",
+ "engine": "canvas",
+ "look": "One interface part at a time, drawn big on a quiet coloured ground: white cards, wide round corners, one strong colour, soft long shadows and plenty of air.",
+ "motion": "Every part answers a touch. Things grow from where the finger was, settle with one small overshoot, and then wait long enough to be read.",
+ "use": "App launches, feature films, onboarding, product reels, pitch decks",
+ "dur": 14,
+ "palette": [
+  "#e9e4f8",
+  "#5b3df5",
+  "#332e44",
+  "#b3b0be",
+  "#777287",
+  "#a190f9",
+  "#ff7a59"
+ ],
+ "sources": [
+  "The list of moments worth showing came from going through Video Shotcraft (Apache 2.0). Every part here is Cutline’s own drawing and code."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"app-moments\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: One interface part at a time, drawn big on a quiet coloured ground: white cards, wide round corners, one strong colour, soft long shadows and plenty of air.\nMotion: Every part answers a touch. Things grow from where the finger was, settle with one small overshoot, and then wait long enough to be read.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

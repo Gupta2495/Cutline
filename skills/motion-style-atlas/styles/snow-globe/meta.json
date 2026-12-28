@@ -1,0 +1,23 @@
+{
+ "id": "snow-globe",
+ "name": "Snow globe",
+ "family": "Craft",
+ "engine": "canvas + GLSL",
+ "look": "A heavy glass ball on a turned wooden base with a brass plate. The scene inside bulges a little, snow settles on its floor, and a window is mirrored on the glass.",
+ "motion": "Someone has just shaken it: the ball rocks, snow swirls round hard, slows, and falls straight. The scene inside never moves faster than the snow.",
+ "use": "Memories, greetings, winter, gifts, “a small world of ours”, endings",
+ "dur": 7,
+ "palette": [
+  "#2c1610",
+  "#522b1b",
+  "#92b5d6",
+  "#f3f5f3",
+  "#758ea2",
+  "#a9523d",
+  "#c3a799"
+ ],
+ "sources": [
+  "A snow globe is an old souvenir form. Own drawing and glass."
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"snow-globe\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A heavy glass ball on a turned wooden base with a brass plate. The scene inside bulges a little, snow settles on its floor, and a window is mirrored on the glass.\nMotion: Someone has just shaken it: the ball rocks, snow swirls round hard, slows, and falls straight. The scene inside never moves faster than the snow.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

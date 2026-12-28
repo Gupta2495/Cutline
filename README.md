@@ -6,7 +6,7 @@ Video skills for coding agents. The agent writes the film as code, so every fram
 
 ## Motion Style Atlas
 
-242 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
+250 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
 
 | | | |
 | --- | --- | --- |
@@ -41,7 +41,22 @@ Copy `skills/motion-style-atlas` into your agent's skills folder. For Claude Cod
 
 `tools/many.mjs` films one subject in many styles, ending on a wall where all of them move together.
 
-`tools/link.mjs` joins several styles into one film so that something always carries across the cut, and `tools/check.mjs` scores each join. `tools/making.mjs` makes a vertical "how I made this" for any style.
+## Editing tools
+
+They work on any style and on your own clips, photos and screenshots. The guide is [edit.md](skills/motion-style-atlas/references/edit.md).
+
+| Tool | What it does |
+| --- | --- |
+| `link.mjs` | many scenes in one film, cut to the beat of a song, with 27 kinds of scene change, split screens, music, voice and sounds |
+| `camera.mjs` | 15 camera moves, freeze and slow motion |
+| `titles.mjs` | 33 animated titles, Hindi and English |
+| `fx.mjs` | 42 effects |
+| `page.mjs` | a product film from one screenshot |
+| `logo.mjs` | 8 endings on your own logo |
+| `beat.mjs`, `tune.mjs`, `sfx.mjs` | finds the beat, writes a free backing track, makes 27 sound effects |
+| `check.mjs` | measures a finished film: shots, joins, stillness, beat, flashing, loudness |
+
+ `tools/making.mjs` makes a vertical "how I made this" for any style.
 
 ## Voices and sound
 
@@ -76,7 +91,7 @@ Claude Code: `claude mcp add --transport http cutline https://cutline-skills-mcp
 
 ## Status
 
-Complete: 242 styles with code, clip and sheet, the gallery, the voices and Sculta skills, and the read-only MCP server.
+Complete: 250 styles with code, clip and sheet, the gallery, the voices and Sculta skills, and the read-only MCP server.
 
 Not every idea in the studied collections became a style. The [coverage map](skills/motion-style-atlas/references/coverage.md) shows what is covered, what is close, and what is not. Online voices are written from their documents and have not been run.
 

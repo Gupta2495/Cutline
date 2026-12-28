@@ -1,0 +1,3 @@
+{ "sfx": true, "scenes": [
+  { "page": "examples/assets/shop-page.png", "title": "haat.example", "len": 10.4, "camera": "stand@0+1.1:52; orbit@7.2+2.6:5", "do": "lift@1.7+1.6:76,196,960,190; scroll@4+1:1230; zoom@4.9+1.4:520,1340,400,560; click@8.2:980,3160,330,76; note@8.9+1.3:1145,3150\"One tap\"", "join": { "kind": "push", "dir": "up" } },
+  { "logo": "examples/assets/haat-logo.png", "kind": "draw", "text": "From the fair to your home", "len": 4 } ] }

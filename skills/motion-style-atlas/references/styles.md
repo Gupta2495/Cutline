@@ -1,4 +1,4 @@
-# 242 styles
+# 250 styles
 
 ## Print
 
@@ -111,6 +111,7 @@
 | [`lacquer`](../styles/lacquer/STYLE.md) | Lacquer and eggshell | Luxury, night stories, Asia, tea, craft, chapter cards | canvas + GLSL |
 | [`plasticine`](../styles/plasticine/STYLE.md) | Plasticine relief | Kids’ rhymes, playful explainers, food | canvas + GLSL |
 | [`sandstone-relief`](../styles/sandstone-relief/STYLE.md) | Sandstone relief | Temples, forts, archaeology, epics | canvas + GLSL |
+| [`snow-globe`](../styles/snow-globe/STYLE.md) | Snow globe | Memories, greetings, winter, gifts, “a small world of ours”, endings | canvas + GLSL |
 | [`stained-glass`](../styles/stained-glass/STYLE.md) | Stained glass | Devotional, festive and legend sequences | canvas + GLSL |
 | [`mosaic`](../styles/mosaic/STYLE.md) | Stone mosaic | Ancient history, religion, water themes | canvas + GLSL |
 | [`wood-marquetry`](../styles/wood-marquetry/STYLE.md) | Wood marquetry | Craft, furniture, heritage, calm brand stories | canvas + GLSL |
@@ -161,6 +162,7 @@
 | [`midcentury-titles`](../styles/midcentury-titles/STYLE.md) | Mid-century title sequence | Openers, crime and comedy, jazz, credits | canvas + GLSL |
 | [`one-dot`](../styles/one-dot/STYLE.md) | One dot, one take | Product stories, brand films, explainers, short essays | canvas |
 | [`op-art`](../styles/op-art/STYLE.md) | Op art | Trance, hypnosis, perception, music, transitions | GLSL |
+| [`year-road`](../styles/year-road/STYLE.md) | Road of years | Histories, a company or family story, “how we got here”, anniversaries, exam revision | canvas |
 | [`silhouette-rhythm`](../styles/silhouette-rhythm/STYLE.md) | Silhouette rhythm | Dance, sport, music, garba, upbeat promos | canvas |
 | [`letter-spring`](../styles/letter-spring/STYLE.md) | Spring lettering | Kids, snacks, stickers, playful openers, idents | anime.js |
 | [`stagger-grid`](../styles/stagger-grid/STYLE.md) | Staggered shape grid | Loops, brand patterns, loaders, stage screens, music | anime.js |
@@ -173,12 +175,14 @@
 | [`animated-map`](../styles/animated-map/STYLE.md) | Animated map | Travel, rivers, wars, trade routes, migrations | canvas + GLSL |
 | [`blueprint`](../styles/blueprint/STYLE.md) | Blueprint | Engineering, inventions, buildings, plans | canvas + GLSL |
 | [`topo-contour`](../styles/topo-contour/STYLE.md) | Contour lines | Trekking, terrain, sound, calm backgrounds | canvas + GLSL |
+| [`counting-dials`](../styles/counting-dials/STYLE.md) | Counting dials | Milestones, finance, results, sports numbers, year in review, “this many people” hooks | canvas |
 | [`arc-globe`](../styles/arc-globe/STYLE.md) | Data globe with arcs | Logistics, networks, travel, launches, global numbers | three.js |
 | [`data-story`](../styles/data-story/STYLE.md) | Data storytelling | Reports, climate, money, journalism | canvas |
 | [`exploded-view`](../styles/exploded-view/STYLE.md) | Exploded view | Products, repairs, anatomy, recipes | canvas |
 | [`gold-path`](../styles/gold-path/STYLE.md) | Gold path over India | Temple circuits, yatra stories, journeys, history on a map, travel reels | three.js |
 | [`manual-art`](../styles/manual-art/STYLE.md) | Instruction manual | How-to, DIY, safety, jokes about furniture | canvas |
 | [`isometric`](../styles/isometric/STYLE.md) | Isometric infographic | Supply chains, cities, how a service works | canvas |
+| [`maths-lesson`](../styles/maths-lesson/STYLE.md) | Moving maths lesson | School lessons, exam help, proofs, physics, finance formulas, “why does this work” reels | canvas |
 | [`node-graph`](../styles/node-graph/STYLE.md) | Node graph | Ideas, decisions, social ties, AI and knowledge | canvas |
 | [`math-object`](../styles/math-object/STYLE.md) | One-object maths | Maths, physics, algorithms | canvas |
 | [`data-physical`](../styles/data-physical/STYLE.md) | Physical data objects | Reports, classrooms, budgets, food and money stories | raymarched GLSL |
@@ -192,6 +196,7 @@
 | --- | --- | --- | --- |
 | [`onebit-dither`](../styles/onebit-dither/STYLE.md) | 1-bit dither | Old computers, mystery, indie games, posters | canvas + GLSL |
 | [`pixel-16bit`](../styles/pixel-16bit/STYLE.md) | 16-bit pixel art | Games, nostalgia, folk quests, playful lessons | canvas |
+| [`app-moments`](../styles/app-moments/STYLE.md) | App moments | App launches, feature films, onboarding, product reels, pitch decks | canvas |
 | [`app-walkthrough`](../styles/app-walkthrough/STYLE.md) | App walkthrough | App launches, onboarding, support, stores | canvas |
 | [`ascii-terminal`](../styles/ascii-terminal/STYLE.md) | ASCII terminal | Hackers, AI, old tech, dry humour | canvas + GLSL |
 | [`audio-visualizer`](../styles/audio-visualizer/STYLE.md) | Audio visualiser | Music, podcasts, lyric videos, audiograms | canvas + GLSL |
@@ -244,12 +249,14 @@
 | [`fireworks`](../styles/fireworks/STYLE.md) | Fireworks | Diwali, New Year, launches, finales | canvas + GLSL |
 | [`flow-field`](../styles/flow-field/STYLE.md) | Flow field | Wind, migration, markets, music visuals | canvas + GLSL |
 | [`grain-gradient`](../styles/grain-gradient/STYLE.md) | Grainy gradient | Backgrounds, meditation, music, premium openers | canvas + GLSL |
+| [`haveli-projection`](../styles/haveli-projection/STYLE.md) | Haveli light show | Festivals, city events, heritage, brand nights, music, announcements | canvas + GLSL |
 | [`infrared`](../styles/infrared/STYLE.md) | Infrared photograph | Dreams, memory, places without people, music films | canvas + GLSL |
 | [`cloud-tank`](../styles/cloud-tank/STYLE.md) | Ink in water | Titles, creation myths, mood, mystery | canvas + GLSL |
 | [`light-painting`](../styles/light-painting/STYLE.md) | Light painting | Wishes, festivals, signatures, music, night reveals | canvas + GLSL |
 | [`caustics`](../styles/caustics/STYLE.md) | Light through water | Summer, spas, sea life, calm titles | canvas + GLSL |
 | [`moire`](../styles/moire/STYLE.md) | Moiré interference | Music, science, tension, abstract loops, posters | canvas + GLSL |
 | [`neon-tubes`](../styles/neon-tubes/STYLE.md) | Neon tubes | Night food, music, street stories, hooks | canvas + GLSL |
+| [`rain-glass`](../styles/rain-glass/STYLE.md) | Rain on the window | Rainy evenings, longing, music, late-night talk, quotes, monsoon stories | canvas + GLSL |
 | [`ember-drift`](../styles/ember-drift/STYLE.md) | Rising embers | Festivals, remembrance, craft and fire, music beds, end cards | particles.js + GLSL |
 | [`sand-animation`](../styles/sand-animation/STYLE.md) | Sand animation | Life stories, tributes, legends told in one take | canvas + GLSL |
 | [`slit-scan`](../styles/slit-scan/STYLE.md) | Slit-scan corridor | Time travel, altered states, title openers, drops | GLSL |
@@ -269,6 +276,7 @@
 | [`inflatable-type`](../styles/inflatable-type/STYLE.md) | Inflatable lettering | Sales, birthdays, festivals, youth brands | canvas + GLSL |
 | [`cutaway-room`](../styles/cutaway-room/STYLE.md) | Isometric room diorama | Homes, interiors, habits, app stories, sleep and study themes | raymarched GLSL |
 | [`lowpoly-island`](../styles/lowpoly-island/STYLE.md) | Low-poly island | Travel, games, sustainability, onboarding | canvas |
+| [`iron-fluid`](../styles/iron-fluid/STYLE.md) | Magnetic liquid | Tech, sound, power, perfume and car films, tension before a reveal, music videos | raymarched GLSL |
 | [`marble-sculpture`](../styles/marble-sculpture/STYLE.md) | Marble sculpture | Luxury, art, history, brand marks, quotes | raymarched GLSL |
 | [`four-lights`](../styles/four-lights/STYLE.md) | One place, four lights | Temple and heritage stories, “a day in the life of a place”, openings, meditation, travel, festival evenings | three.js |
 | [`pin-screen`](../styles/pin-screen/STYLE.md) | Pin-art screen | Reveals, tactile tech, data as relief, idents | three.js |

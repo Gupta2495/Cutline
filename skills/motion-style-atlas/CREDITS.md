@@ -10,6 +10,8 @@ All render code, shaders, drawings and sample clips in this folder were written 
 | [onetake](https://github.com/feitangyuan/onetake) | feitangyuan | PolyForm Noncommercial 1.0.0 | Read for ideas only (uneven shot lengths, one element carried across scenes, measuring what survives a cut). No code or text was reused |
 | [Papercraft](https://github.com/xikhar/papercraft) | xikhar | MIT | The idea of hinged paper scenes under a close-up lens, in `paper-world`. No code or artwork used |
 | A Home Among the Bamboo | yuuki | Not stated | The idea of one building under several lights, in `four-lights`. Looked at only |
+| [Video Shotcraft](https://github.com/vincentwei1021/video-shotcraft) | Vincent Wei | Apache 2.0 | The list of shots worth having, behind `app-moments`, `counting-dials`, `year-road` and the tools for camera, titles, joins, effects, page films and logo endings. Own code, sounds and pictures |
+| [Manim](https://github.com/ManimCommunity/manim), [3b1b/manim](https://github.com/3b1b/manim) | The Manim Community; Grant Sanderson | MIT | The idea of moving maths, in `maths-lesson` and `engine/maths.js`. Own code and look |
 | MengTo's skills | Meng To | MIT | The idea of showing a picture's working steps, in `tools/making.mjs`. Own code |
 | [brag](https://github.com/latent-spaces/brag) | latent-spaces | MIT | The idea of building a short launch film from the project itself |
 | [HTML Anime](https://github.com/blixvip/html-anime) | blixvip | MIT | Ideas for the cel anime style |
