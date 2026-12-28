@@ -26,10 +26,11 @@ export async function openStyle(id, o = {}) {
   }
   const frame = async t => {
     if (st.step) t = Math.floor(t * st.step + 1e-6) / st.step;
-    if (three) { const raw = three(t); if (!layers.length) return { raw }; const cv = cvs[0], c = cv.getContext('2d'), im = c.createImageData(W, H); im.data.set(raw); c.setTransform(1, 0, 0, 1, 0, 0); c.putImageData(im, 0, 0); for (const f of layers) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.translate(W / 2, H / 2); c.scale(E.u, E.u); f(c, t, E); c.restore(); } return { canvas: cv }; }
+    if (three) { const raw = three(t); if (!layers.length || E.pass) return { raw }; const cv = cvs[0], c = cv.getContext('2d'), im = c.createImageData(W, H); im.data.set(raw); c.setTransform(1, 0, 0, 1, 0, 0); c.putImageData(im, 0, 0); for (const f of layers) { c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.translate(W / 2, H / 2); c.scale(E.u, E.u); f(c, t, E); c.restore(); } return { canvas: cv }; }
     const data = [];
     layers.forEach((f, i) => { const c = cvs[i].getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over'; c.filter = 'none'; c.clearRect(0, 0, W, H); c.save(); if (!st.px) { c.translate(W / 2, H / 2); c.scale(E.u, E.u); } f(c, t, E); c.restore(); });
     if (!gl) return { canvas: cvs[0] };
+    if (E.pass == 'flat') { const c = createCanvas(W, H), x = c.getContext('2d'); x.fillStyle = '#efe9de'; x.fillRect(0, 0, W, H); for (const q of cvs) x.drawImage(q, 0, 0); return { canvas: c }; }
     for (const c of cvs) data.push(c.getContext('2d').getImageData(0, 0, W, H).data);
     const T = Buffer.alloc(4); T.writeFloatLE(t); gl.stdin.write(T); for (const d of data) gl.stdin.write(Buffer.from(d.buffer, d.byteOffset, d.byteLength));
     if (st.sdf) gl.stdin.write(Buffer.from(edgeMap(data[st.sdfLayer || 0], W, H, sdw, sdh, E.u / 2)));

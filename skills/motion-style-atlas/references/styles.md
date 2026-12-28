@@ -1,4 +1,4 @@
-# 240 styles
+# 242 styles
 
 ## Print
 
@@ -132,6 +132,7 @@
 | id | Name | Good for | Drawn with |
 | --- | --- | --- | --- |
 | [`collage`](../styles/collage/STYLE.md) | Cut-out collage | Essays, absurd humour, music, history with attitude | canvas + GLSL |
+| [`paper-world`](../styles/paper-world/STYLE.md) | Folding paper world | Folk tales, episode openings, festivals, village stories, children, travel, “once upon a time” | three.js |
 | [`papercut-layers`](../styles/papercut-layers/STYLE.md) | Layered paper cut-out | Folk stories, explainers, kids, brand films | canvas + GLSL |
 | [`origami`](../styles/origami/STYLE.md) | Origami | Calm stories, peace, craft, transformations | canvas + GLSL |
 | [`paper-lightbox`](../styles/paper-lightbox/STYLE.md) | Paper lightbox | Bedtime stories, forests, quiet reveals | canvas + GLSL |
@@ -269,6 +270,7 @@
 | [`cutaway-room`](../styles/cutaway-room/STYLE.md) | Isometric room diorama | Homes, interiors, habits, app stories, sleep and study themes | raymarched GLSL |
 | [`lowpoly-island`](../styles/lowpoly-island/STYLE.md) | Low-poly island | Travel, games, sustainability, onboarding | canvas |
 | [`marble-sculpture`](../styles/marble-sculpture/STYLE.md) | Marble sculpture | Luxury, art, history, brand marks, quotes | raymarched GLSL |
+| [`four-lights`](../styles/four-lights/STYLE.md) | One place, four lights | Temple and heritage stories, “a day in the life of a place”, openings, meditation, travel, festival evenings | three.js |
 | [`pin-screen`](../styles/pin-screen/STYLE.md) | Pin-art screen | Reveals, tactile tech, data as relief, idents | three.js |
 | [`point-morph`](../styles/point-morph/STYLE.md) | Point-cloud morph | AI and data stories, idents, music, transitions between ideas | three.js |
 | [`ocean`](../styles/ocean/STYLE.md) | Procedural ocean | Epics, monsoon, trade, calm openers | GLSL |

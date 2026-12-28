@@ -6,7 +6,7 @@ Video skills for coding agents. The agent writes the film as code, so every fram
 
 ## Motion Style Atlas
 
-240 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
+242 distinct visual styles. Each one has its own drawing code, a reference sheet, a sample clip and a prompt you can copy.
 
 | | | |
 | --- | --- | --- |
@@ -41,6 +41,8 @@ Copy `skills/motion-style-atlas` into your agent's skills folder. For Claude Cod
 
 `tools/many.mjs` films one subject in many styles, ending on a wall where all of them move together.
 
+`tools/link.mjs` joins several styles into one film so that something always carries across the cut, and `tools/check.mjs` scores each join. `tools/making.mjs` makes a vertical "how I made this" for any style.
+
 ## Voices and sound
 
 [`skills/cutline-voices`](skills/cutline-voices) picks and runs a narration voice, writes the time of every word, and lists sound sources that are free to use.
@@ -74,7 +76,7 @@ Claude Code: `claude mcp add --transport http cutline https://cutline-skills-mcp
 
 ## Status
 
-Complete: 240 styles with code, clip and sheet, the gallery, the voices and Sculta skills, and the read-only MCP server.
+Complete: 242 styles with code, clip and sheet, the gallery, the voices and Sculta skills, and the read-only MCP server.
 
 Not every idea in the studied collections became a style. The [coverage map](skills/motion-style-atlas/references/coverage.md) shows what is covered, what is close, and what is not. Online voices are written from their documents and have not been run.
 

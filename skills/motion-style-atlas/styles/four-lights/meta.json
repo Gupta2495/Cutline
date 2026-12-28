@@ -1,0 +1,23 @@
+{
+ "id": "four-lights",
+ "name": "One place, four lights",
+ "family": "3D",
+ "engine": "three.js",
+ "look": "A sandstone temple court that never changes while its light does: pink haze, hard white noon, a burning sunset behind the tower, then a blue wet night where every lamp lies in the floor.",
+ "motion": "One slow walk forward that never cuts. The day turns underneath it: shadows sweep across the paving, clouds race, lamps catch one after another from the ground up, and rain rings break the reflections.",
+ "use": "Temple and heritage stories, “a day in the life of a place”, openings, meditation, travel, festival evenings",
+ "dur": 10,
+ "palette": [
+  "#0b0b18",
+  "#432417",
+  "#a95028",
+  "#ce7537",
+  "#78301d",
+  "#e2a359",
+  "#e4ca92"
+ ],
+ "sources": [
+  "Library: three.js r162 (MIT)"
+ ],
+ "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"four-lights\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A sandstone temple court that never changes while its light does: pink haze, hard white noon, a burning sunset behind the tower, then a blue wet night where every lamp lies in the floor.\nMotion: One slow walk forward that never cuts. The day turns underneath it: shadows sweep across the paving, clouds race, lamps catch one after another from the ground up, and rain rings break the reflections.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
+}

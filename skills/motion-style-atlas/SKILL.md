@@ -1,6 +1,6 @@
 ---
 name: motion-style-atlas
-description: Make a short video in a named visual style by drawing it in code. Holds a library of distinct motion styles (print, paint, Indian folk art, craft, textile, paper, graphic, data, screen, retro, cartoon, light, 3D, science, editorial), each with working render code, a reference sheet, a sample clip and a prompt. Use when someone asks for a video, reel, animation or motion graphic "in the style of" a material, art form, era or medium, wants to compare looks before choosing one, or names a style from the atlas. Also puts 15 talking-head effects on a clip of someone speaking, and films one subject in many styles. Not a video editor.
+description: Make a short video in a named visual style by drawing it in code. Holds a library of distinct motion styles (print, paint, Indian folk art, craft, textile, paper, graphic, data, screen, retro, cartoon, light, 3D, science, editorial), each with working render code, a reference sheet, a sample clip and a prompt. Use when someone asks for a video, reel, animation or motion graphic "in the style of" a material, art form, era or medium, wants to compare looks before choosing one, or names a style from the atlas. Also puts 15 talking-head effects on a clip of someone speaking, films one subject in many styles, links several styles into one film, and makes a "how I made this" short. Not a video editor.
 license: MIT
 ---
 
@@ -20,9 +20,11 @@ references/engine.md     drawing helpers, shader helpers, how to add a style
 references/film.md       beats, rhythm, joining shots, launch films, captions, sound
 references/talking-head.md  15 effects for footage of someone talking
 references/realism.md    how to make a three.js scene look real, one step at a time
-tools/check.mjs          measures a finished film: shots, stillness, loudness
+tools/check.mjs          measures a finished film: shots, joins, stillness, loudness
 tools/talk.mjs           puts talking-head effects on a clip; tools/matte.py cuts the person out
 tools/many.mjs           one subject in many styles, in one film
+tools/link.mjs           several styles in one film, with something carried across every join (examples/linked.json)
+tools/making.mjs         "how I made this" for any style: sentence, lines, flat or clay, finished, moving
 ```
 
 ## Workflow

@@ -38,6 +38,44 @@ Every boundary should carry one thing across: a shape, a colour, a position, a d
 3. Script it in 15 to 25 seconds: the need, the product doing it once at reading speed, three more results quickly, a stop, the name and where to get it.
 4. `launch-film`, `ui-reel`, `app-walkthrough` and `node-graph` are good starting points.
 
+### Let the tool make the join
+
+`tools/link.mjs` films several styles from one small plan and joins them so that something always carries over. No drawing code is needed.
+
+```sh
+node tools/link.mjs examples/linked.json --out linked.mp4
+node tools/link.mjs plan.json --w 1080 --h 1920 --audio voice.mp3 --out reel.mp4
+node tools/link.mjs plan.json --still 3.2,5 --out frames/join        # look at the joins first
+```
+
+| Join | What carries over | Use it for |
+| --- | --- | --- |
+| `hero` | the same subject stays put while its material changes around it | one thing in many looks |
+| `step` | a window, arch, box or diamond opens in scene A with scene B already moving inside; the camera goes through | going into a place, a memory, a picture |
+| `dot` | scene A closes to a dot of its own colour, which travels and opens on scene B | a change of topic |
+| `ribbon` | one line runs through both scenes and the camera follows it sideways | journeys, lists, before and after |
+| `cut` | nothing. A plain cut | surprise, or when nothing honest links the two |
+
+A scene in the plan is `{ "style", "len", "text", "subject", "pal", "from", "speed", "hold", "join" }`, and `join` is `{ "kind", "at": [x, y], "to": [x, y], "shape", "color" }`. Start from `examples/linked.json`. Two kinds of join in one film are plenty. The tool warns you when the scenes are all about the same length.
+
+`node tools/check.mjs film.mp4` then scores every boundary. Around 0.5 and above, something visibly continued. Near 0 the picture was simply replaced. Fades score 0 because both pictures are half there and neither is moving on. A low score is not a mistake if you wanted a hard cut; a film where every score is low will feel like a slideshow.
+
+## The place that stays while the light changes
+
+When the story is about time passing, keep the camera and the place and move only the sun: `four-lights`. It holds attention because the viewer compares each moment with the last. `--text.light dusk` holds one light for the whole shot, so the same place can return later in the film at another hour.
+
+## How it was made
+
+People like to watch a picture being built. `tools/making.mjs` does it for any style, from the typed sentence to the finished film:
+
+```sh
+node tools/making.mjs four-lights --w 1080 --h 1920 --out making.mp4
+node tools/making.mjs madhubani --ask "Two fish, the way they paint them in Mithila" --end "Two fish" --out making.mp4
+node tools/making.mjs gond --lines "One line.;Outlines first.;Then colour.;Then dots.;And it moves." --out making.mp4
+```
+
+3D styles show their real wire model and plain clay under the scene's own lights. Drawn styles show their outlines and the flat drawing before the surface shader. Styles written only as a shader have no drawing stage, so there the first two steps are worked out from the finished frame; do not call those steps working files. The number at the end is the real size of the style's code.
+
 ## Joins and openings worth trying
 
 Each of these carries something across the cut. Use one per film, not all of them.
@@ -81,4 +119,4 @@ It works with every style that takes `--subject`. Put looks that differ in mater
 node tools/check.mjs film.mp4
 ```
 
-It reports shot lengths, how unequal they are, how much of the film is still, black frames, and loudness. It measures; it does not judge. Look at a frame per beat yourself before you call it done.
+It reports shot lengths, how unequal they are, how much carries over at each join, how much of the film is still, black frames, and loudness. It measures; it does not judge. Look at a frame per beat yourself before you call it done.

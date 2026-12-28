@@ -1,0 +1,8 @@
+[
+  { "style": "engraving", "subject": "temple", "text": { "title": "The old temple", "plate": "" }, "len": 2.6, "from": 1, "join": { "kind": "step", "shape": "arch", "at": [0, 14], "color": "#f0c25a" } },
+  { "style": "gond", "subject": "elephant", "len": 1.4, "join": { "kind": "hero", "color": "#ffd98a" } },
+  { "style": "stained-glass", "subject": "elephant", "len": 0.7, "join": { "kind": "hero", "color": "#ffffff" } },
+  { "style": "embroidery", "subject": "elephant", "len": 1.6, "join": { "kind": "dot", "to": [0, 0], "color": "#e4572e" } },
+  { "style": "sanjhi", "len": 3.2, "join": { "kind": "ribbon", "at": [0, 30], "to": [0, 26], "color": "#f0c25a" } },
+  { "style": "gold-path", "len": 4.2, "from": 0 }
+]
