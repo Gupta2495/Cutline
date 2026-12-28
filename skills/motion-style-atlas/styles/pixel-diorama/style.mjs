@@ -2,7 +2,7 @@
 export default { id: 'pixel-diorama', name: 'Pixel diorama', family: 'Screen', engine: 'three.js', dur: 7, hero: 5.6, exposure: 1.15, ss: 1, text: { say: 'दीया लेने कौन आया?', who: 'दादी' },
   look: 'A tiny ghat town of pixel-textured blocks under real light: flat sprites with long shadows, warm lamps, dark water with moving glints, and a lens that keeps only a narrow band sharp.',
   motion: 'Sprites move on 8 frames a second while the camera glides smoothly, which is the whole trick. Lamps flicker, the boy walks to the water, a lamp floats away, then the text box types.',
-  use: 'Games, folk quests, bedtime stories, festival nights, nostalgic explainers', refs: { lib: ['three.js r162 (MIT)'], extra: ['Prompted by a pixel sprites in a 3D set look in the project owner\'s reference set. Every sprite and tile is drawn here in code.'] },
+  use: 'Games, folk quests, bedtime stories, festival nights, nostalgic explainers', refs: { lib: ['three.js r162 (MIT)'], extra: ['Prompted by a pixel sprites in a 3D set look seen in a reference picture. Every sprite and tile is drawn here in code.'] },
   stage({ THREE, E, toTex }) {
     const T = E.tall, s = new THREE.Scene(), bg = '#1a1d42'; s.background = new THREE.Color(bg); s.fog = new THREE.Fog(bg, 15, 34); const cam = new THREE.PerspectiveCamera(T ? 40 : 28, 1, .1, 80), add = o => (s.add(o), o), PX = 1 / 16;
     const px = (w, h, f, o = {}) => { const cv = E.canvas(w, h), c = cv.getContext('2d'); f((x, y, a, b, col) => { c.fillStyle = col; c.fillRect(x, y, a, b); }, c); const t = toTex(cv, { nearest: true, repeat: o.repeat }); t.generateMipmaps = false; t.minFilter = THREE.NearestFilter; return t; };

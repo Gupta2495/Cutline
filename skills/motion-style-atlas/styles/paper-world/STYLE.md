@@ -12,7 +12,7 @@
 
 **Note.** The order of the parts along the road is the story: a leaf frame, houses, a river, a palace window, the temple. Move, remove or repaint them in `road`, and keep each hinge opening about a second before the camera reaches it.
 
-**Palette.** `#8e2647` `#bc6740` `#a79a86` `#e8c7a1` `#daa567` `#35403f` `#e5292e`
+**Palette.** `#9b2f52` `#b2a894` `#ebcea4` `#ddab70` `#dd7c4a` `#b17459` `#466256`
 
 ## Render it
 
@@ -42,5 +42,6 @@ Adapt the style's own code, show me one still per scene first, then render the f
 ## Where the idea comes from
 
 - Library: three.js r162 (MIT)
+- Idea of hinged paper scenes with a close-up lens studied from Papercraft by xikhar (MIT). No code or artwork taken.
 
 The code in this folder was written for this atlas. Nothing was copied from the sources above.

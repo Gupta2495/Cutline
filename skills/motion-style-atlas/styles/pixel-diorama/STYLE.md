@@ -40,5 +40,6 @@ Adapt the style's own code, show me one still per scene first, then render the f
 ## Where the idea comes from
 
 - Library: three.js r162 (MIT)
+- Prompted by a pixel sprites in a 3D set look seen in a reference picture. Every sprite and tile is drawn here in code.
 
 The code in this folder was written for this atlas. Nothing was copied from the sources above.

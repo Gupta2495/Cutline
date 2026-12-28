@@ -18,7 +18,7 @@
   "#143a08"
  ],
  "sources": [
-  "Drawn for this atlas, from the living tradition itself."
+  "Prompted by a coloured shadow puppet look seen in a reel. Drawn fresh."
  ],
  "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"tholu-bommalata\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Large jointed puppets of see-through dyed leather against a lamp-lit cloth: red, green and amber glow like glass, thick black outlines, thousands of pin-holes sparkling as jewellery.\nMotion: Puppets slap flat on the cloth and turn sharp, pull back and go soft and huge. Arms swing from shoulder and elbow on sticks, and the whole screen breathes with the flame.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
 }

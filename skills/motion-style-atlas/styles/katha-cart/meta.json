@@ -18,7 +18,7 @@
   "#dfd3c3"
  ],
  "sources": [
-  "Drawn for this atlas, from the living tradition itself."
+  "Idea: a cart that stays centred while painted land scrolls, seen in a Hindi katha reel. Nothing copied."
  ],
  "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"katha-cart\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: Six painted cloth layers in deep green, indigo and old gold: hills, a fort, banana groves, a lotus pond and a flowering edge, all passing a small bullock cart with a flat-faced traveller.\nMotion: The cart barely moves, only sways. Each layer slides at its own speed, wheels turn exactly as far as the road goes, petals drift the other way. Then the view pushes softly into a carved window.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
 }

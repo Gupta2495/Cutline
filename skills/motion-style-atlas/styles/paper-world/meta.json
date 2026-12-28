@@ -8,16 +8,17 @@
  "use": "Folk tales, episode openings, festivals, village stories, children, travel, “once upon a time”",
  "dur": 9.6,
  "palette": [
-  "#8e2647",
-  "#bc6740",
-  "#a79a86",
-  "#e8c7a1",
-  "#daa567",
-  "#35403f",
-  "#e5292e"
+  "#9b2f52",
+  "#b2a894",
+  "#ebcea4",
+  "#ddab70",
+  "#dd7c4a",
+  "#b17459",
+  "#466256"
  ],
  "sources": [
-  "Library: three.js r162 (MIT)"
+  "Library: three.js r162 (MIT)",
+  "Idea of hinged paper scenes with a close-up lens studied from Papercraft by xikhar (MIT). No code or artwork taken."
  ],
  "prompt": "Use the Motion Style Atlas skill (https://github.com/Gupta2495/Cutline, folder skills/motion-style-atlas), style \"paper-world\".\nMake a 20-second 9:16 video about [YOUR TOPIC].\n\nLook: A village made only of printed card: box houses that fold up from flat nets, slotted trees, a river of cut strips and a stepped temple. Pale cut edges, plum-coloured shadows, and the narrow focus of a lens held very close.\nMotion: Nothing slides in. Every piece turns on a hinge, a little past upright, then settles. The camera goes forward through one cut-out frame after another, and each part opens just before it arrives.\n\nOpen with a hook in the first 2 seconds, tell it in 3 or 4 scenes, and end on [CALL TO ACTION].\nAdapt the style's own code, show me one still per scene first, then render the final MP4."
 }

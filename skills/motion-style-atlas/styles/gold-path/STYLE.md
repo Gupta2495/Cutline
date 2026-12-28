@@ -12,7 +12,7 @@
 
 **Note.** Change the stops with `--text.places "Name,lat,lon;Name,lat,lon;…"`. Distances are straight lines worked out from those coordinates, so say "as the crow flies". The outline is the India edition of Natural Earth, simplified. Hills are only suggested. Check the outline against the current Survey of India map before you publish anything official.
 
-**Palette.** `#0b0817` `#221f47` `#4b3455` `#7f6245` `#f2d49a` `#c68e67` `#99827c`
+**Palette.** `#19162a` `#0c0b1a` `#373764` `#6e5473` `#886b42` `#c29f82` `#f1d29b`
 
 ## Render it
 
@@ -42,5 +42,6 @@ Adapt the style's own code, show me one still per scene first, then render the f
 ## Where the idea comes from
 
 - Library: three.js r162 (MIT), Natural Earth 1:10m, India point of view edition (public domain)
+- Idea: a gold path that is route, wipe and map at once, after a reel by @ankuruncovers. Nothing copied.
 
 The code in this folder was written for this atlas. Nothing was copied from the sources above.

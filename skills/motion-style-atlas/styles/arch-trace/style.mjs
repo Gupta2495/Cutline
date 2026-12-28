@@ -2,7 +2,7 @@
 export default { id: 'arch-trace', name: 'Folk art traced on a photo', family: 'Craft', dur: 6.5, step: 12, hero: 5.4, text: { arch: '', tile: '' },
   look: 'A real carved doorway in evening light, with hot pink scallops, white buds and small folk tiles drawn flat on top of it, following every edge of the arch.',
   motion: 'The line starts at the crown and runs down both sides together. Buds pop behind it, door panels fill with tiles that blink on the beat, and lotuses walk along the sill last.',
-  use: 'Your own temple, haveli and fort photos, festival posts, heritage walks, wedding venues, travel reels', refs: { extra: ['Idea: drawing over a photo of an arched door, seen in a reel in the project owner\'s reference set. Nothing copied.'] },
+  use: 'Your own temple, haveli and fort photos, festival posts, heritage walks, wedding venues, travel reels', refs: { extra: ['Idea: drawing over a photo of an arched door, seen in a short reel. Nothing copied.'] },
   note: 'On your own photo, pass `--image door.jpg --text.arch "x,spring,half,crown,base"`: centre of the arch, the height where the curve begins, half its width, its top and its foot, all in canvas units (short side is 100, the centre is 0,0, y goes down). Check with `--still 5` and nudge the numbers until the pink line sits on the stone.',
   layers: [(c, t, E) => { const T = E.tall, W = E.hw, H = E.hh; if (E.image) { const k = Math.max(2 * W / E.image.width, 2 * H / E.image.height) * (1.02 + t * .004), w = E.image.width * k, h = E.image.height * k; c.drawImage(E.image, -w / 2, -h / 2, w, h); c.fillStyle = '#ff00ff'; c.fillRect(-W, -H, 1, 1); return; }
     // height map of a carved sandstone doorway: white is near, red channel only; green marks wood, blue marks deep opening

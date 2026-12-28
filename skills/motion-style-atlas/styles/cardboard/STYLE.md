@@ -40,5 +40,6 @@ Adapt the style's own code, show me one still per scene first, then render the f
 ## Where the idea comes from
 
 - Library: three.js r162 (MIT)
+- Prompted by a cardboard diorama look seen in a reference picture. Built fresh.
 
 The code in this folder was written for this atlas. Nothing was copied from the sources above.

@@ -2,7 +2,7 @@
 export default { id: 'cardboard', name: 'Cardboard theatre', family: 'Craft', engine: 'three.js', dur: 7, step: 12, hero: 3.3, exposure: 1.02, text: { title: 'ONCE IN A TOWN', back: 'this side up' },
   look: 'A little town cut from brown boxes: marker outlines, a few dabs of poster paint, wavy corrugation on every cut edge, tape, and fold-out props holding it up.',
   motion: 'Pieces fold up from the table in turn and overshoot by a few degrees. The camera walks round to the back, so the tape and struts become the punchline.',
-  use: 'School projects, handmade brands, kids, recycling, “behind the scenes” stories, playful openers', refs: { lib: ['three.js r162 (MIT)'], extra: ['Prompted by a cardboard diorama look in the project owner\'s reference set. Built fresh.'] },
+  use: 'School projects, handmade brands, kids, recycling, “behind the scenes” stories, playful openers', refs: { lib: ['three.js r162 (MIT)'], extra: ['Prompted by a cardboard diorama look seen in a reference picture. Built fresh.'] },
   stage({ THREE, E, tex, studio }) {
     const T = E.tall, s = new THREE.Scene(); s.background = new THREE.Color('#d9b48a'); s.fog = new THREE.Fog('#d9b48a', 16, 34); studio('#fff3df', '#e6cdb0', '#8f6844', .42); const cam = new THREE.PerspectiveCamera(T ? 46 : 32, 1, .05, 100); const add = (o, p = s) => (p.add(o), o);
     const K = '#c69764', TH = .09, edge = tex(512, 64, (c, a, b) => { E.fill(c, E.rect(-a, -b, 100, 2 * b), '#7a5230'); for (const y of [-b, b - 1.6]) E.fill(c, E.rect(-a, y, 100, 1.6), '#d9ad79'); for (const [w, col] of [[2.6, '#a87a4c'], [1.5, '#e2b985']]) { const p = []; for (let x = -52; x <= 52; x += .5) p.push([x, Math.sin(x / 100 * Math.PI * 2 * 8) * (b - 2.6)]); E.stroke(c, p, col, w); } }, { repeat: true });

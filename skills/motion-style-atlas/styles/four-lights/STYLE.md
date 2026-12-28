@@ -12,7 +12,7 @@
 
 **Note.** Hold a single light for the whole shot with `--text.light dawn`, `noon`, `dusk` or `rain`. The temple is a type (curved tower, stepped porch, lamp column), not a copy of a real one, so do not caption it with a real name.
 
-**Palette.** `#0b0b18` `#432417` `#a95028` `#ce7537` `#78301d` `#e2a359` `#e4ca92`
+**Palette.** `#090b1d` `#c48650` `#644a28` `#9c613a` `#3e2818` `#e0a96a` `#e8cb96`
 
 ## Render it
 
@@ -42,5 +42,6 @@ Adapt the style's own code, show me one still per scene first, then render the f
 ## Where the idea comes from
 
 - Library: three.js r162 (MIT)
+- Idea of one building shown under several kinds of light and weather, seen in “A Home Among the Bamboo” by yuuki. Looked at only; nothing copied.
 
 The code in this folder was written for this atlas. Nothing was copied from the sources above.
